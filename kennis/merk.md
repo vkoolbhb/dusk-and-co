@@ -45,6 +45,7 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 - Bestellingen worden zelf ingepakt in Nederland.
 - Parfumvrij (fragrance-free).
 - Het product wordt al ruim 2 jaar verkocht in Nederland onder het merk BHB.
+- **Made in the Netherlands**: bevestigd door de eigenaar (1 dec 2026) voor spray én badvlokken.
 - Er is een officieel CPSR en PIF, en het product staat in het EU-portaal CPNP.
 
 ### Extra productfeiten (overgenomen van de BHB-productpagina's, alleen feiten)
@@ -79,7 +80,7 @@ Controleer deze tegen het etiket en de PIF voordat ze live gaan:
 
 - Spray: 5–10 keer op voetzolen of benen sprayen en inmasseren, laten drogen.
 - Badvlokken: 250–500 g in een warm bad, of 50–100 g in een voetenbad; 20–30 minuten.
-- Waarschuwingen badvlokken: overnemen van etiket/CPSR (nog aanvullen).
+- Waarschuwingen badvlokken: overnemen van etiket/CPSR (eigenaar kijkt op het flesje/etiket; nog aanvullen).
 
 ## Verzending en retour
 
