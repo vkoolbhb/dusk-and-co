@@ -1,6 +1,6 @@
 # Dusk & Co.
 
-Website en marketing voor Dusk & Co., een merk van Building Healthy Bodies B.V.
+Website en marketing voor Dusk & Co., een zelfstandig merk; gemaakt en verkocht door Building Healthy Bodies B.V.
 De eigenaar spreekt Nederlands: antwoord in eenvoudig Nederlands.
 
 ## Mappen

@@ -3,6 +3,18 @@
 Dit is de bron van waarheid voor feiten over het merk. Zet niets op de website of in content
 dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 
+## Besluiten van de eigenaar
+
+- Dusk & Co. is een **zelfstandig merk** met eigen website, eigen Shopify-winkel en eigen Instagram.
+  BHB als merk speelt geen rol in de presentatie (geen BHB-huisstijl, geen links naar de BHB-shop).
+- **Verkoper en verantwoordelijke persoon** is wel Building Healthy Bodies B.V. Vermelding:
+  "Made and sold by Building Healthy Bodies B.V." met de bedrijfsgegevens hieronder
+  (footer, juridische pagina, etiket, facturen).
+- Doelmarkten: **Nederland, België en Duitsland** (talen: Nederlands, Duits, Engels; Frans voor
+  Wallonië later).
+- Dit concept is het sjabloon voor de volgende merken: wasmiddel, lampjes, deo's, tallow.
+  Elk krijgt een eigen merk, site, Shopify en Instagram.
+
 ## Bedrijf
 
 - **Merk:** Dusk & Co. (schrijfwijze in logo: `dusk & co.`)
