@@ -1,0 +1,63 @@
+# Merkgegevens Dusk & Co.
+
+Dit is de bron van waarheid voor feiten over het merk. Zet niets op de website of in content
+dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
+
+## Bedrijf
+
+- **Merk:** Dusk & Co. (schrijfwijze in logo: `dusk & co.`)
+- **Rechtspersoon / verantwoordelijke persoon (cosmetica):** Building Healthy Bodies B.V.
+- **Adres:** De Lelie 4, 0002, 4322 NP Scharendijke, Nederland
+- **KvK:** 42028038
+- **Btw:** NL856445071B01
+- **E-mail (officieel, retouren, privacy):** vragen@teambhb.nl
+- **Oprichters:** Gia & Virgil
+- **Zustermerk:** Building Healthy Bodies (buildinghealthybodies.shop)
+
+> Let op: in de algemene voorwaarden van BHB staat KvK-nummer **66212723**; overal elders
+> **42028038**. Eén van de twee is fout. Laat dit controleren voordat de voorwaarden voor
+> Dusk & Co. worden overgenomen.
+
+## Producten
+
+| Product | Inhoud | Prijs (incl. btw) | Verpakking |
+|---|---|---|---|
+| Magnesium Spray | 100 ml | €19,95 | Amberkleurig glas |
+| Magnesium Bath Flakes | 1 kg | €24,95 | Hersluitbare zak (kleur: kraft/crème, nog bevestigen) |
+
+### Feiten die we mogen gebruiken (onderbouwd door de eigenaar)
+
+- Magnesiumchloride wordt rechtstreeks ingekocht bij de Zechstein-bron in Nederland.
+- De spray wordt met de hand gemaakt en afgevuld, met Nederlands bronwater, in kleine batches.
+- Bestellingen worden zelf ingepakt in Nederland.
+- Parfumvrij (fragrance-free).
+- Het product wordt al ruim 2 jaar verkocht in Nederland onder het merk BHB.
+- Er is een officieel CPSR en PIF, en het product staat in het EU-portaal CPNP.
+
+### Ingrediënten (INCI)
+
+Controleer deze tegen het etiket en de PIF voordat ze live gaan:
+
+- **Spray:** Aqua, Magnesium Chloride
+- **Badvlokken:** Magnesium Chloride
+
+### Gebruik (controleren tegen etiket en PIF)
+
+- Spray: 5–10 keer op voetzolen of benen sprayen en inmasseren, laten drogen.
+- Badvlokken: 250–500 g in een warm bad, of 50–100 g in een voetenbad; 20–30 minuten.
+- Waarschuwingen badvlokken: overnemen van etiket/CPSR (nog aanvullen).
+
+## Verzending en retour
+
+- Verzendkosten Nederland: **€6,95**, **gratis vanaf €35**
+- Levertijd Nederland: 3–5 werkdagen
+- Bedenktijd: 14 dagen na ontvangst, daarna 14 dagen om terug te sturen
+- Retourkosten: voor de klant, behalve bij een verkeerd of beschadigd product
+- Retouradres: zie bedrijfsadres
+
+## Stijl en toon
+
+- Rustig, warm, avondsfeer, "ritueel". Kleuren: pruim (#38212e), crème (#fbf8f3), amber.
+- Lettertypes: serif voor koppen, schreefloos voor tekst.
+- Taal website: Engels (Nederlandse versie gewenst, nog te bepalen).
+- We beloven **sfeer en verzorging**, nooit een gezondheidseffect. Zie `regelgeving.md`.
