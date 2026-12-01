@@ -112,8 +112,8 @@
     const countryKey = 'dusk-co-country-v1';
     const shippingRates = {
       NL: { name: 'Netherlands', cost: 695, freeFrom: 3500, delivery: '3–5 working days' },
-      BE: { name: 'Belgium', cost: 995, freeFrom: 4995 },
-      DE: { name: 'Germany', cost: 995, freeFrom: 4995 }
+      BE: { name: 'Belgium', cost: 995, freeFrom: 4995, delivery: '3–7 working days' },
+      DE: { name: 'Germany', cost: 995, freeFrom: 4995, delivery: '3–7 working days' }
     };
     let country = readCountry();
 

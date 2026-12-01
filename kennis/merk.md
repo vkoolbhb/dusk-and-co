@@ -61,7 +61,7 @@ Controleer deze tegen het etiket en de PIF voordat ze live gaan:
 - Verzendkosten Nederland: **€6,95**, **gratis vanaf €35**
 - Verzendkosten België en Duitsland: **€9,95**, **gratis vanaf €49,95**
 - Levertijd Nederland: 3–5 werkdagen
-- Levertijd België en Duitsland: nog niet bekend (navragen bij eigenaar)
+- Levertijd België en Duitsland: 3–7 werkdagen (voorlopig, door eigenaar vastgesteld)
 - Bedenktijd: 14 dagen na ontvangst, daarna 14 dagen om terug te sturen
 - Retourkosten: voor de klant, behalve bij een verkeerd of beschadigd product
 - Retouradres: zie bedrijfsadres
