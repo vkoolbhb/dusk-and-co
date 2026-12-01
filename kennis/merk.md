@@ -47,6 +47,27 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 - Het product wordt al ruim 2 jaar verkocht in Nederland onder het merk BHB.
 - Er is een officieel CPSR en PIF, en het product staat in het EU-portaal CPNP.
 
+### Extra productfeiten (overgenomen van de BHB-productpagina's, alleen feiten)
+
+- Spray: 30–35% verzadigde magnesiumchloride-oplossing (ionisch magnesiumchloride).
+- Spray: 100 ml in donker (amber) glazen flesje met verstuiver.
+- Badvlokken: 1 kg; te gebruiken in bad of voetenbad.
+- De meeste producten worden met de hand gemaakt; verzending kan daardoor soms iets langer duren.
+- NIET overnemen van BHB: "aanbevolen dagelijkse hoeveelheid (ADH)", "magnesiumtekort aanvullen",
+  "snelle opname", "spieren", "stressverlichting", "herstel", "hoogste zuiverheid",
+  categorie "Supplementen & herstel". Dit zijn verboden of niet-onderbouwde claims voor cosmetica.
+
+### Bundels
+
+| Bundel | Inhoud | Prijs (incl. btw) | Status |
+|---|---|---|---|
+| The Evening Set | 1× Magnesium Spray + 1× Magnesium Bath Flakes | €39,95 (los €44,90) | Bevestigd (zelfde prijs als BHB-bundel) |
+| Bedside Duo | 2× Magnesium Spray | voorstel €34,95 (los €39,90) | Voorstel, wacht op eigenaar |
+| Bath Night Duo | 2× Magnesium Bath Flakes | voorstel €44,95 (los €49,90) | Voorstel, wacht op eigenaar |
+
+Een bundel is een eigen product met een eigen prijs. Vermeld "los €44,90" als vergelijking met de
+losse prijzen, niet als doorgestreepte "van"-prijs.
+
 ### Ingrediënten (INCI)
 
 Controleer deze tegen het etiket en de PIF voordat ze live gaan:
