@@ -35,9 +35,9 @@ Kerstperiode: noem nooit een "op tijd voor kerst"-datum. Noem alleen de levertij
 | Slide | Beeld | Tekst in beeld |
 |---|---|---|
 | 1 | hero.webp (bijgesneden 4:5) | Zo gebruik je de spray / So verwendest du das Spray |
-| 2 | Telefoonfoto: iemand zit in een stoel of op de bank met een plaid, sokken naast zich, fles in de hand, alleen voeten en handen in beeld (geen bed) | 1. Spray 5–10 keer op je voetzolen of benen / 5–10 Mal auf Fußsohlen oder Beine sprühen |
+| 2 | Telefoonfoto: iemand zit in een stoel of op de bank met een plaid, sokken naast zich, fles in de hand, alleen voeten en handen in beeld (geen bed) | 1. Spray 3–5 keer op je voetzolen of benen / 3–5 Mal auf Fußsohlen oder Beine sprühen |
 | 3 | Telefoonfoto: hand masseert voetzool, warm lamplicht, stoel of bank met plaid, sokken ernaast (geen bed) | 2. Masseer zachtjes in / Sanft einmassieren |
-| 4 | Telefoonfoto: fles terug op nachtkastje, sokken ernaast | 3. Laat drogen / Trocknen lassen |
+| 4 | Telefoonfoto: fles terug op nachtkastje, sokken ernaast | 3. Laat intrekken / Einziehen lassen |
 | 5 | spray.webp | Aqua, Magnesium Chloride · Parfumvrij / Parfümfrei |
 | 6 | Effen crème | 100 ml · €19,95 · Lees altijd het etiket / Etikett beachten |
 
@@ -52,10 +52,11 @@ en de ingrediëntenzin uit de caption halen.
 ```
 Drie stappen voor je avondritueel.
 
-1. Spray 5–10 keer op je voetzolen of benen.
+1. Spray 3–5 keer op je voetzolen of benen. Wissel van plek.
 2. Masseer zachtjes in.
-3. Laat drogen, daarna pas je sokken aan.
+3. Laat intrekken, daarna pas je sokken aan. Afspoelen na 20 minuten mag.
 
+Niet op droge huid of wondjes.
 Twee ingrediënten: Aqua en Magnesium Chloride. Parfumvrij. Lees voor gebruik altijd het etiket.
 Magnesium Spray, 100 ml: €19,95. Link in bio.
 
@@ -63,10 +64,11 @@ Magnesium Spray, 100 ml: €19,95. Link in bio.
 
 Drei Schritte für dein Abendritual.
 
-1. 5–10 Mal auf deine Fußsohlen oder Beine sprühen.
+1. 3–5 Mal auf deine Fußsohlen oder Beine sprühen. Wechsle die Stelle.
 2. Sanft einmassieren.
-3. Trocknen lassen, erst dann die Socken anziehen.
+3. Einziehen lassen, erst dann die Socken anziehen. Abspülen nach 20 Minuten ist möglich.
 
+Nicht auf trockener Haut oder kleinen Wunden.
 Zwei Zutaten: Aqua und Magnesium Chloride. Parfümfrei. Bitte vor der Anwendung das Etikett lesen.
 Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
 ```
@@ -79,7 +81,7 @@ Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
 | 1 | Repost carrousel | 3 stappen / 3 Schritte | — |
-| 2 | Effen pruim | Hoe vaak spray je? / Wie oft sprühst du? | **Quiz:** 1–2 keer / **5–10 keer** (juist) / 30 keer |
+| 2 | Effen pruim | Hoe vaak spray je? / Wie oft sprühst du? | **Quiz:** 1–2 keer / **3–5 keer** (juist) / 30 keer |
 | 3 | Telefoonfoto fles op nachtkastje | Waar staat jouw fles? / Wo steht deine Flasche? | **Poll:** "Nachtkastje / Nachttisch" vs "Badkamer / Badezimmer" |
 | 4 | spray.webp | €19,95 | **Link-sticker** "Shop de spray" → `vkoolbhb.github.io/dusk-and-co` |
 
@@ -309,7 +311,7 @@ Magnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.
 | 1 | Jullie vragen / Eure Fragen | — |
 | 2 | Waar komt het magnesiumchloride vandaan? / Woher kommt das Magnesiumchlorid? | Rechtstreeks van de Zechstein-bron in Nederland. / Direkt von der Zechstein-Quelle in den Niederlanden. |
 | 3 | Wat zit er in de spray? / Was ist im Spray? | Aqua en Magnesium Chloride. Parfumvrij. / Aqua und Magnesium Chloride. Parfümfrei. |
-| 4 | Hoe gebruik ik de spray? / Wie verwende ich das Spray? | 5–10 keer op voetzolen of benen, inmasseren, laten drogen. / 5–10 Mal auf Fußsohlen oder Beine, einmassieren, trocknen lassen. |
+| 4 | Hoe gebruik ik de spray? / Wie verwende ich das Spray? | 3–5 keer op voetzolen of benen, inmasseren, laten intrekken. Afspoelen na 20 minuten mag. / 3–5 Mal auf Fußsohlen oder Beine, einmassieren, einziehen lassen. Abspülen nach 20 Minuten ist möglich. |
 | 5 | Hoeveel badvlokken gebruik ik? / Wie viele Badeflocken? | Bad 250–500 g, voetenbad 50–100 g, 20–30 minuten. / Bad 250–500 g, Fußbad 50–100 g, 20–30 Minuten. |
 | 6 | Verzenden jullie naar België en Duitsland? / Versendet ihr nach Belgien und Deutschland? | Ja: €9,95, gratis vanaf €49,95, 3–7 werkdagen. NL: €6,95, gratis vanaf €35, 3–5 werkdagen. / Ja: 9,95 €, kostenlos ab 49,95 €, 3–7 Werktage. |
 | 7 | Kan ik retourneren? / Kann ich zurückgeben? | Ja, je hebt 14 dagen bedenktijd na ontvangst. Voorwaarden en uitzonderingen: link in bio. / Ja, 14 Tage Widerrufsfrist ab Erhalt. Bedingungen und Ausnahmen über den Link in der Bio. |

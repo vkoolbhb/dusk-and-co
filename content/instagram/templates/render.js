@@ -341,9 +341,9 @@ function pushStories(datum, dag, s, extra = {}) {
     src: 'spray.webp', fx: 58, fy: 30, z: 1.3, photoY: 420, fade: 260,
     html: nlde('Zo gebruik je de spray', 'So verwendest du das Spray', 84, 62)
   })));
-  f.push(add(`${d}_post-2.jpg`, W, FH, detail({ src: 'spray.webp', fx: 50, fy: 8, z: 1.75, html: step(1, 'Spray 5–10 keer op je voetzolen of benen', '5–10 Mal auf Fußsohlen oder Beine sprühen') })));
+  f.push(add(`${d}_post-2.jpg`, W, FH, detail({ src: 'spray.webp', fx: 50, fy: 8, z: 1.75, html: step(1, 'Spray 3–5 keer op je voetzolen of benen', '3–5 Mal auf Fußsohlen oder Beine sprühen') })));
   f.push(add(`${d}_post-3.jpg`, W, FH, solid({ theme: 'cream', html: MOON(110, 'margin-bottom:80px') + `<div style="text-align:center">${step(2, 'Masseer zachtjes in', 'Sanft einmassieren').replace(/font-size:62px/, 'font-size:84px').replace(/font-size:50px/, 'font-size:64px')}</div><div style="margin-top:120px">${BRAND(54, 'var(--plum)')}</div>` })));
-  f.push(add(`${d}_post-4.jpg`, W, FH, detail({ src: 'bron:hero-lamp.jpg', fx: 60, fy: 50, z: 1, html: step(3, 'Laat drogen', 'Trocknen lassen') })));
+  f.push(add(`${d}_post-4.jpg`, W, FH, detail({ src: 'bron:hero-lamp.jpg', fx: 60, fy: 50, z: 1, html: step(3, 'Laat intrekken', 'Einziehen lassen') })));
   const s5 = (inci) => band({
     src: 'spray.webp', fx: 50, fy: 46, photoH: 1030,
     html: inci ? `<p class="nl" style="font-size:62px">Aqua, Magnesium Chloride</p><p class="sub" style="font-size:40px;margin-top:16px;color:#efdfc6">Parfumvrij · <em>Parfümfrei</em></p>`
@@ -426,7 +426,7 @@ function pushStories(datum, dag, s, extra = {}) {
   const qa = [
     ['Waar komt het magnesiumchloride vandaan?', 'Woher kommt das Magnesiumchlorid?', 'Rechtstreeks van de Zechstein-bron in Nederland.', 'Direkt von der Zechstein-Quelle in den Niederlanden.'],
     ['Wat zit er in de spray?', 'Was ist im Spray?', 'Aqua en Magnesium Chloride. Parfumvrij.', 'Aqua und Magnesium Chloride. Parfümfrei.'],
-    ['Hoe gebruik ik de spray?', 'Wie verwende ich das Spray?', '5–10 keer op voetzolen of benen, inmasseren, laten drogen.', '5–10 Mal auf Fußsohlen oder Beine, einmassieren, trocknen lassen.'],
+    ['Hoe gebruik ik de spray?', 'Wie verwende ich das Spray?', '3–5 keer op voetzolen of benen, inmasseren, laten intrekken. Afspoelen na 20 minuten mag.', '3–5 Mal auf Fußsohlen oder Beine, einmassieren, einziehen lassen. Abspülen nach 20 Minuten ist möglich.'],
     ['Hoeveel badvlokken gebruik ik?', 'Wie viele Badeflocken?', 'Bad 250–500 g, voetenbad 50–100 g, 20–30 minuten.', 'Bad 250–500 g, Fußbad 50–100 g, 20–30 Minuten.'],
     ['Verzenden jullie naar België en Duitsland?', 'Versendet ihr nach Belgien und Deutschland?', 'Ja: €9,95, gratis vanaf €49,95, 3–7 werkdagen. NL: €6,95, gratis vanaf €35, 3–5 werkdagen.', 'Ja: 9,95 €, kostenlos ab 49,95 €, 3–7 Werktage.'],
     ['Kan ik retourneren?', 'Kann ich zurückgeben?', 'Ja, je hebt 14 dagen bedenktijd na ontvangst. Voorwaarden en uitzonderingen: link in bio.', 'Ja, 14 Tage Widerrufsfrist ab Erhalt. Bedingungen und Ausnahmen über den Link in der Bio.']
@@ -466,7 +466,7 @@ const storiesW2 = () => {
   // 14 dec
   let day = '2026-12-14', s = [];
   s.push({ f: addStory(day, 1, { nl: '3 stappen', de: '3 Schritte', card: { src: 'media:2026-12-14_ma_post-1.jpg', ratio: '4/5' } }), sticker: null, opm: REPOST });
-  s.push({ f: addStory(day, 2, { nl: 'Hoe vaak spray je?', de: 'Wie oft sprühst du?', moon: true, sticker: 'quiz' }), sticker: stickerInfo('quiz', { opties: ['1–2 keer', '5–10 keer', '30 keer'], juist: '5–10 keer' }) });
+  s.push({ f: addStory(day, 2, { nl: 'Hoe vaak spray je?', de: 'Wie oft sprühst du?', moon: true, sticker: 'quiz' }), sticker: stickerInfo('quiz', { opties: ['1–2 keer', '3–5 keer', '30 keer'], juist: '3–5 keer' }) });
   s.push({ f: addStory(day, 3, { nl: 'Waar staat jouw fles?', de: 'Wo steht deine Flasche?', photo: { src: 'bron:hero-fles.jpg', fx: 85, fy: 40, z: 1.05 }, sticker: 'poll' }), sticker: stickerInfo('poll', { opties: ['Nachtkastje / Nachttisch', 'Badkamer / Badezimmer'] }), opm: 'Plan: telefoonfoto fles op nachtkastje. Nu: uitsnede hero.webp. ' + AI });
   s.push({ f: addStory(day, 4, { nl: '€19,95', de: '', ns: 96, photo: { src: 'spray.webp', fx: 50, fy: 50 }, sticker: 'link' }), sticker: stickerInfo('link', { tekst: 'Shop de spray', url: SHOP }) });
   pushStories(day, 'maandag', s);

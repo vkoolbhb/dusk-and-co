@@ -50,7 +50,7 @@ cosmetica. Een claim die voor een supplement mag, mag hier dus nog steeds niet.
 - sfeer en ritueel: "the art of winding down", "call it a day", "voor je avondritueel"
 - zintuiglijk: "voelt fris aan", "trekt snel in", "lichte tinteling mogelijk"
 - verzorgend voor de huid: "verzorgt de huid" (cosmetische functie)
-- gebruiksinstructies: "spray 5–10 keer op voetzolen of benen en masseer in"
+- gebruiksinstructies: "spray 3–5 keer op voetzolen of benen, wissel van plek en laat intrekken"
 - feiten: inhoud, verpakking, herkomst, parfumvrij, handgemaakt
 
 ---

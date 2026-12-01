@@ -22,8 +22,8 @@
           introduction: 'Zechstein magnesium chloride and Dutch spring water, hand-filled in a dark glass bottle. A fragrance-free body spray to keep by your bedside.',
           details: [
             ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and Zechstein magnesium chloride. Fragrance-free.'],
-            ['How to use', 'Spray onto the soles of your feet or your legs and gently massage in. Use 5–10 sprays per application. Let the spray dry before putting on socks.'],
-            ['Things to know', 'For external use. Avoid eyes, broken or irritated skin, and freshly shaved areas. You may notice a tingling sensation. If your skin feels uncomfortable, rinse with water. Keep out of reach of children.'],
+            ['How to use', 'Use 3–5 sprays on the skin, for example on the soles of your feet or your legs. Switch spots. Let it absorb; rinse off after 20 minutes if you like.'],
+            ['Things to know', 'For external use only. Do not use on dry skin or small wounds. Keep out of reach of children. Store in a cool, dry place away from direct sunlight.'],
             ['Responsible person', responsible.en]
           ]
         },
@@ -83,8 +83,8 @@
           introduction: 'Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in een donkere glazen fles. Een parfumvrije bodyspray, voor op je nachtkastje.',
           details: [
             ['Ingrediënten', 'Aqua, Magnesium Chloride. Gemaakt met Nederlands bronwater en Zechstein-magnesiumchloride. Parfumvrij.'],
-            ['Gebruik', 'Spray op je voetzolen of benen en masseer zachtjes in. Gebruik 5–10 sprays per keer. Laat de spray drogen voordat je sokken aantrekt.'],
-            ['Goed om te weten', 'Voor uitwendig gebruik. Vermijd contact met de ogen, beschadigde of geïrriteerde huid en pas geschoren huid. Je kunt een lichte tinteling voelen. Voelt je huid onprettig aan, spoel dan af met water. Buiten bereik van kinderen bewaren.'],
+            ['Gebruik', '3–5 sprays op de huid, bijvoorbeeld op je voetzolen of benen. Wissel van plek. Laat intrekken; eventueel na 20 minuten afspoelen.'],
+            ['Goed om te weten', 'Alleen voor uitwendig gebruik. Niet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren. Koel, droog en buiten direct zonlicht bewaren.'],
             ['Verantwoordelijke persoon', responsible.nl]
           ]
         },
@@ -144,8 +144,8 @@
           introduction: 'Zechstein-Magnesiumchlorid und niederländisches Quellwasser, von Hand in eine dunkle Glasflasche abgefüllt. Ein unparfümiertes Körperspray für deinen Nachttisch.',
           details: [
             ['Inhaltsstoffe', 'Aqua, Magnesium Chloride. Hergestellt mit niederländischem Quellwasser und Zechstein-Magnesiumchlorid. Parfümfrei.'],
-            ['Anwendung', 'Auf die Fußsohlen oder Beine sprühen und sanft einmassieren. 5–10 Sprühstöße pro Anwendung. Das Spray trocknen lassen, bevor du Socken anziehst.'],
-            ['Gut zu wissen', 'Nur zur äußerlichen Anwendung. Kontakt mit den Augen, verletzter oder gereizter Haut und frisch rasierten Stellen vermeiden. Ein leichtes Kribbeln ist möglich. Fühlt sich deine Haut unangenehm an, mit Wasser abspülen. Außerhalb der Reichweite von Kindern aufbewahren.'],
+            ['Anwendung', '3–5 Sprühstöße auf die Haut, zum Beispiel auf die Fußsohlen oder Beine. Wechsle die Stelle. Einziehen lassen; bei Bedarf nach 20 Minuten abspülen.'],
+            ['Gut zu wissen', 'Nur zur äußerlichen Anwendung. Nicht auf trockener Haut oder kleinen Wunden anwenden. Außerhalb der Reichweite von Kindern aufbewahren. Kühl, trocken und vor direktem Sonnenlicht geschützt aufbewahren.'],
             ['Verantwortliche Person', responsible.de]
           ]
         },

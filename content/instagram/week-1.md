@@ -123,13 +123,13 @@ Let op bij frame 5: alleen antwoorden zonder claims delen (zie moderatie in `str
 ```
 Your evening ritual, in amber glass.
 
-Spray 5–10 keer op je voetzolen of benen, masseer zachtjes in en laat drogen. Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride. Met de hand afgevuld in amberkleurig glas. Parfumvrij.
+Spray 3–5 keer op je voetzolen of benen, masseer zachtjes in en laat intrekken; afspoelen na 20 minuten mag. Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride. Met de hand afgevuld in amberkleurig glas. Parfumvrij.
 
 Magnesium Spray, 100 ml: €19,95. Link in bio.
 
 — DE —
 
-Sprühe 5–10 Mal auf deine Fußsohlen oder Beine, massiere es sanft ein und lass es trocknen. Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid. Von Hand abgefüllt in Braunglas. Parfümfrei.
+Sprühe 3–5 Mal auf deine Fußsohlen oder Beine, massiere es sanft ein und lass es einziehen; Abspülen nach 20 Minuten ist möglich. Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid. Von Hand abgefüllt in Braunglas. Parfümfrei.
 
 Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
 ```

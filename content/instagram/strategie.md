@@ -46,7 +46,7 @@ Dit zijn geen contentkeuzes, maar dingen die de eigenaar moet regelen of bevesti
 |---|---|---|
 | Ritueel | Sfeer van de avond: lamp, bad, nachtkastje, "call it a day" | 30% |
 | Herkomst & handgemaakt | Zechstein-bron in Nederland, Nederlands bronwater, spray met de hand gemaakt en afgevuld in kleine batches, zelf ingepakt | 20% |
-| Product & gebruik | Inhoud, prijs, gebruik (spray 5–10 keer op voetzolen of benen; vlokken 250–500 g in bad of 50–100 g in voetenbad, 20–30 min.), parfumvrij | 25% |
+| Product & gebruik | Inhoud, prijs, gebruik (spray 3–5 keer op voetzolen of benen, wissel van plek, laten intrekken, afspoelen na 20 min. mag; vlokken 250–500 g in bad of 50–100 g in voetenbad, 20–30 min.), parfumvrij | 25% |
 | Achter de schermen | Afvullen, etiketten, inpakken, Gia & Virgil | 15% |
 | Community | Polls, vragen, jullie avondrituelen (alleen zonder claims) | 10% |
 

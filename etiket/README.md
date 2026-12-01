@@ -73,8 +73,15 @@ Magnesiumspray is een zoutoplossing en de badvlokken komen in de badkamer. Daaro
 
 1. **INCI-lijst tegen de PIF.** Spray: `AQUA, MAGNESIUM CHLORIDE`. Badvlokken: `MAGNESIUM CHLORIDE`.
    Klopt dit precies met de PIF (volgorde, spelling)?
-2. **Waarschuwingen tegen het CPSR.** De teksten komen van de goedgekeurde website-teksten.
-   Staan in het CPSR andere of extra waarschuwingen, dan moeten díe op het etiket.
+2. **Gebruik en waarschuwingen tegen het CPSR.** De spray-teksten komen nu van het bestaande BHB-etiket
+   (foto eigenaar, 1 december 2026, zie `kennis/merk.md`): 3–5 sprays, wissel van plek, laat intrekken,
+   eventueel na 20 minuten afspoelen; niet op droge huid of wondjes; buiten bereik van kinderen; koel, droog
+   en buiten direct zonlicht bewaren. "Dagelijks" staat er bewust niet op.
+   De oude website-waarschuwingen **"vermijd contact met de ogen"**, **"pas geschoren huid"** en
+   **"lichte tinteling mogelijk / spoel bij ongemak af met water"** zijn van het spray-etiket gehaald, omdat
+   ze niet door het CPSR of het bestaande etiket bevestigd zijn. Noemt het CPSR ze wel, dan kunnen (en moeten)
+   ze terug op het etiket en de website. Staan in het CPSR andere of extra waarschuwingen, dan moeten díe erop.
+   Let op: het infovlak is nu precies vol; extra tekst kan alleen als er elders iets korter wordt.
    Voor de **badvlokken** is dit extra belangrijk: de waarschuwingen zijn overgenomen van de website
    en moeten nog tegen het etiket/CPSR worden gecontroleerd (zie ook `kennis/merk.md`: "nog aanvullen").
 3. **Vertalingen** (Duits en Frans) laten nalezen door iemand die de taal goed kent.
@@ -89,8 +96,7 @@ Magnesiumspray is een zoutoplossing en de badvlokken komen in de badkamer. Daaro
    Bevestig hoe jullie het batchnummer aanbrengen (stempel, sticker of later meedrukken).
 7. **Recyclinglogo's** (bijv. glas, Triman voor Frankrijk, materiaalcode van de zak): nog niet op het
    etiket. Laat weten welke nodig zijn; er is weinig ruimte op het spray-etiket.
-8. **"Made in the Netherlands"**: staat op beide etiketten. Klopt dit volgens jullie (gemaakt en
-   afgevuld in Nederland)? Zo niet, dan weghalen.
+8. **"Made in the Netherlands"**: staat op beide etiketten en is door de eigenaar bevestigd (1 december 2026). Afgevinkt.
 9. **Adres**: "De Lelie 4, 0002" staat bij de KvK al aangepast, maar is daar nog niet zichtbaar.
 10. **CPNP**: Dusk & Co. is een nieuw merk; het product heeft waarschijnlijk een **eigen CPNP-melding**
     nodig en het nieuwe etiket hoort in de PIF (zie `kennis/regelgeving.md`).
