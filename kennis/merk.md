@@ -76,9 +76,26 @@ Controleer deze tegen het etiket en de PIF voordat ze live gaan:
 - **Spray:** Aqua, Magnesium Chloride
 - **Badvlokken:** Magnesium Chloride
 
-### Gebruik (controleren tegen etiket en PIF)
+### Gebruik en waarschuwingen spray (bron: bestaand BHB-etiket, foto eigenaar 1 dec 2026)
 
-- Spray: 5–10 keer op voetzolen of benen sprayen en inmasseren, laten drogen.
+Het bestaande etiket zegt: "Dagelijks 3-5 sprays op de huid. Geschikt voor verschillende plekken,
+wissel af. Niet gebruiken op droge huid of wondjes. Laat intrekken, eventueel na 20 min afspoelen."
+"Bewaar op een koele, droge plaats buiten direct zonlicht. Houd buiten bereik van kinderen."
+Ingrediënten: magnesiumchloride (Zechstein, Nederlandse bodem) en Nederlands bronwater; 30–35% magnesiumchloride.
+
+Te gebruiken voor Dusk & Co. (zonder "dagelijks", zonder claims):
+- **Gebruik spray:** 3–5 sprays op de huid, bijvoorbeeld op voetzolen of benen. Wissel van plek. Laat intrekken;
+  eventueel na 20 minuten afspoelen.
+- **Waarschuwingen spray:** niet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren.
+  (Extra site-teksten "vermijd contact met de ogen", "pas geschoren huid", "lichte tinteling mogelijk" staan
+  NIET op het etiket: alleen houden als ze in het CPSR staan. Eigenaar bevestigt.)
+- **Bewaren:** koel, droog, buiten direct zonlicht.
+- NIET overnemen: "voor maximale effectiviteit" (effectclaim), "100% natuurlijke oorsprong" (onderbouwing nodig),
+  "dagelijks" als dosis, tallow-tip (BHB-product).
+- Let op: het huidige BHB-etiket mist een INCI-lijst; Dusk & Co. gebruikt "Ingredients: AQUA, MAGNESIUM CHLORIDE".
+
+### Gebruik badvlokken (controleren tegen etiket en PIF)
+
 - Badvlokken: 250–500 g in een warm bad, of 50–100 g in een voetenbad; 20–30 minuten.
 - Waarschuwingen badvlokken: overnemen van etiket/CPSR (eigenaar kijkt op het flesje/etiket; nog aanvullen).
 
