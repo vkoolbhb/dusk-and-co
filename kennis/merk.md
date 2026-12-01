@@ -24,7 +24,7 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 - **Btw:** NL856445071B01
 - **E-mail (officieel, retouren, privacy):** vragen@teambhb.nl
 - **Oprichters:** Gia & Virgil
-- **Instagram:** @duskandcoeu (vrij op 1 dec 2026, door eigenaar te claimen)
+- **Instagram:** @duskandcoeu (aangemaakt door eigenaar op 1 dec 2026; posten via Meta Business Suite, later via Graph API)
 - **Domein:** voorlopig vkoolbhb.github.io/dusk-and-co; duskandco.nl is vrij; duskandco.com
   komt mogelijk begin januari 2027 vrij (redemption period)
 - **Merkcheck:** nog niet gedaan (TMview, klasse 3, EU/Benelux/DE)
