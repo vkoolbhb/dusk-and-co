@@ -20,15 +20,12 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 - **Merk:** Dusk & Co. (schrijfwijze in logo: `dusk & co.`)
 - **Rechtspersoon / verantwoordelijke persoon (cosmetica):** Building Healthy Bodies B.V.
 - **Adres:** De Lelie 4, 0002, 4322 NP Scharendijke, Nederland
-- **KvK:** 42028038
+- **KvK:** 42028038 (bevestigd door de eigenaar; adres De Lelie 4, 0002 is bij de KvK aangepast maar nog niet zichtbaar)
 - **Btw:** NL856445071B01
 - **E-mail (officieel, retouren, privacy):** vragen@teambhb.nl
 - **Oprichters:** Gia & Virgil
-- **Zustermerk:** Building Healthy Bodies (buildinghealthybodies.shop)
 
-> Let op: in de algemene voorwaarden van BHB staat KvK-nummer **66212723**; overal elders
-> **42028038**. Eén van de twee is fout. Laat dit controleren voordat de voorwaarden voor
-> Dusk & Co. worden overgenomen.
+> Het KvK-nummer 66212723 in de oude BHB-voorwaarden is fout. Niet overnemen.
 
 ## Producten
 
@@ -62,7 +59,9 @@ Controleer deze tegen het etiket en de PIF voordat ze live gaan:
 ## Verzending en retour
 
 - Verzendkosten Nederland: **€6,95**, **gratis vanaf €35**
+- Verzendkosten België en Duitsland: **€9,95**, **gratis vanaf €49,95**
 - Levertijd Nederland: 3–5 werkdagen
+- Levertijd België en Duitsland: nog niet bekend (navragen bij eigenaar)
 - Bedenktijd: 14 dagen na ontvangst, daarna 14 dagen om terug te sturen
 - Retourkosten: voor de klant, behalve bij een verkeerd of beschadigd product
 - Retouradres: zie bedrijfsadres
