@@ -109,11 +109,43 @@
         </div></div>`;
     }
 
-    const SHIPPING = 695;
-    const FREE_SHIPPING_FROM = 3500;
+    const countryKey = 'dusk-co-country-v1';
+    const shippingRates = {
+      NL: { name: 'Netherlands', cost: 695, freeFrom: 3500, delivery: '3–5 working days' },
+      BE: { name: 'Belgium', cost: 995, freeFrom: 4995 },
+      DE: { name: 'Germany', cost: 995, freeFrom: 4995 }
+    };
+    let country = readCountry();
+
+    function readCountry() {
+      try {
+        const stored = localStorage.getItem(countryKey);
+        return Object.hasOwn(shippingRates, stored) ? stored : 'NL';
+      } catch { return 'NL'; }
+    }
+
+    function saveCountry(code) {
+      if (!Object.hasOwn(shippingRates, code)) return;
+      country = code;
+      try { localStorage.setItem(countryKey, code); } catch { /* keep the choice for this visit only */ }
+    }
+
     function shippingCost() {
       const sub = totalCost();
-      return sub === 0 || sub >= FREE_SHIPPING_FROM ? 0 : SHIPPING;
+      const rate = shippingRates[country];
+      return sub === 0 || sub >= rate.freeFrom ? 0 : rate.cost;
+    }
+
+    function shippingLabel() {
+      const rate = shippingRates[country];
+      return rate.delivery ? `${rate.name}, ${rate.delivery}` : rate.name;
+    }
+
+    function countryPicker() {
+      const options = Object.entries(shippingRates).map(([code, rate]) =>
+        `<option value="${code}"${code === country ? ' selected' : ''}>${rate.name}</option>`).join('');
+      return `<div class="dusk-shop-country"><label for="dusk-shop-country">Ship to</label>
+        <select id="dusk-shop-country" data-shop-country>${options}</select></div>`;
     }
 
     function totalCost() {
@@ -151,10 +183,10 @@
         ? '<button type="button" class="dusk-shop-primary" data-shop-view="bag">Back to bag</button>'
         : '<button type="button" class="dusk-shop-primary" data-shop-view="checkout-preview">Preview checkout</button>';
       dialog.innerHTML = `${start}${update}${info}<ul class="dusk-shop-lines" aria-label="Products in bag">${cartItems(review)}</ul>
-        <div class="dusk-shop-totals"><p><span>Subtotal <small>(${count} ${count === 1 ? 'item' : 'items'})</small></span><strong>${money(totalCost())}</strong></p>
-        <p><span>Shipping <small>(NL, 3–5 working days)</small></span><strong>${shippingCost() ? money(shippingCost()) : 'Free'}</strong></p>
+        <div class="dusk-shop-totals">${review ? '' : countryPicker()}<p><span>Subtotal <small>(${count} ${count === 1 ? 'item' : 'items'})</small></span><strong>${money(totalCost())}</strong></p>
+        <p><span>Shipping <small>(${shippingLabel()})</small></span><strong>${shippingCost() ? money(shippingCost()) : 'Free'}</strong></p>
         <p><span>Total <small>(incl. VAT)</small></span><strong>${money(totalCost() + shippingCost())}</strong></p>
-        ${shippingCost() ? `<p class="dusk-shop-preview-note">Add ${money(FREE_SHIPPING_FROM - totalCost())} more for free shipping.</p>` : ''}${action}
+        ${shippingCost() ? `<p class="dusk-shop-preview-note">Add ${money(shippingRates[country].freeFrom - totalCost())} more for free shipping.</p>` : ''}${action}
         ${review ? '' : '<button type="button" class="dusk-shop-subtle" data-shop-browse>Continue shopping</button>'}</div></div>`;
     }
 
@@ -266,11 +298,22 @@
       }
     });
 
+    dialog.addEventListener('change', event => {
+      const select = event.target.closest?.('[data-shop-country]');
+      if (!select) return;
+      saveCountry(select.value);
+      justAdded = '';
+      renderBag(view === 'checkout-preview');
+      dialog.querySelector('[data-shop-country]')?.focus({preventScroll: true});
+      announcement.textContent = `Shipping to ${shippingRates[country].name}: ${shippingCost() ? money(shippingCost()) : 'free'}.`;
+    });
+
     dialog.addEventListener('cancel', event => { event.preventDefault(); closeShop(false); });
     window.addEventListener('hashchange', syncView);
     window.addEventListener('storage', event => {
-      if (event.key !== storageKey && event.key !== null) return;
+      if (event.key !== storageKey && event.key !== countryKey && event.key !== null) return;
       cart = readCart();
+      country = readCountry();
       syncBag();
       if (view === 'bag' || view === 'checkout-preview') { renderBag(view === 'checkout-preview'); focusTitle(); }
     });
