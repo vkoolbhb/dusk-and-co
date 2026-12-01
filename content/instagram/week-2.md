@@ -168,7 +168,7 @@ Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | Repost reel | Achter de schermen / Hinter den Kulissen | — |
+| 1 | Repost reel | Nieuwe reel / Neues Reel | — |
 | 2 | Telefoonfoto: rij flessen | Hoeveel ml zit er in een fles? / Wie viel ml? | **Quiz:** 50 ml / **100 ml** (juist) / 250 ml |
 | 3 | Telefoonvideo: doos dichtmaken | Wat wil je nog meer zien? / Was möchtest du noch sehen? | **Poll:** "Afvullen / Abfüllen" vs "Inpakken / Verpacken" |
 | 4 | spray.webp | Met de hand afgevuld · €19,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
@@ -220,7 +220,7 @@ Link in der Bio.
 |---|---|---|---|
 | 1 | Repost post | The Evening Set | — |
 | 2 | Effen crème | Voor wie zou jij The Evening Set kopen? / Für wen würdest du das Set kaufen? | **Poll:** "Voor mezelf / Für mich" vs "Als cadeau / Als Geschenk" |
-| 3 | Effen pruim | Verzending NL gratis (vanaf €35), 3–5 werkdagen · BE/DE €9,95 (gratis vanaf €49,95), 3–7 werkdagen / Versand BE/DE 9,95 € (kostenlos ab 49,95 €), 3–7 Werktage | **Link-sticker** "Verzending" → `vkoolbhb.github.io/dusk-and-co/legal.html` |
+| 3 | Effen pruim | Verzending NL €6,95, gratis vanaf €35, 3–5 werkdagen · BE/DE €9,95, gratis vanaf €49,95, 3–7 werkdagen / Versand NL 6,95 €, kostenlos ab 35 €, 3–5 Werktage · BE/DE 9,95 €, kostenlos ab 49,95 €, 3–7 Werktage | **Link-sticker** "Verzending" → `vkoolbhb.github.io/dusk-and-co/legal.html` |
 | 4 | Set-foto | The Evening Set · Spray + Bath Flakes · €39,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
 
 ---

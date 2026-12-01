@@ -1,0 +1,1595 @@
+{
+  "account": "@duskandcoeu",
+  "paden_relatief_aan": "content/instagram/",
+  "status": "concept, ronde 2: punten van de regelgeving-controleur (afkeuring ronde 1) verwerkt; wacht op nieuwe controle",
+  "formaten": {
+    "feed": "1080x1350 (4:5)",
+    "story_en_cover": "1080x1920 (9:16)",
+    "profiel": "1080x1080"
+  },
+  "profielfoto": "media/profiel.jpg",
+  "uitleg": {
+    "sticker_plek": "media/stories/sticker-plek/ (en media/optioneel/stories/sticker-plek/) bevat hulpversies met een gestippeld vak waar de sticker hoort. Upload de versie uit media/stories/ (zonder stippellijn).",
+    "optioneel": "media/optioneel/ = blokken [ALLEEN BIJ WINACTIE]; alleen gebruiken als de eigenaar daarvoor kiest.",
+    "varianten": "media/varianten/ = vervangers als de INCI (Aqua, Magnesium Chloride) nog niet bevestigd is.",
+    "reels": "reels/*.mp4 maakt de andere bouwer; de covers staan in media/."
+  },
+  "posts": [
+    {
+      "datum": "2026-12-07",
+      "dag": "maandag",
+      "tijd": "20:00",
+      "type": "carrousel",
+      "titel": "Launch-carrousel: welkom",
+      "bestanden": [
+        "media/2026-12-07_ma_post-1.jpg",
+        "media/2026-12-07_ma_post-2.jpg",
+        "media/2026-12-07_ma_post-3.jpg",
+        "media/2026-12-07_ma_post-4.jpg",
+        "media/2026-12-07_ma_post-5.jpg",
+        "media/2026-12-07_ma_post-6.jpg"
+      ],
+      "caption": "The art of winding down.\n\nHallo, wij zijn dusk & co. Twee kleine manieren om de dag af te sluiten: een magnesiumspray voor bij je nachtkastje en magnesium-badvlokken voor in bad.\n\nOns magnesiumchloride komt rechtstreeks van de Zechstein-bron in Nederland. De spray maken we met Nederlands bronwater en vullen we met de hand af, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.\n\nMagnesium Spray, 100 ml: €19,95\nMagnesium Bath Flakes, 1 kg: €24,95\nVerzending Nederland €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.\n\nShop via de link in bio.\nGia & Virgil\n\n— DE —\n\nHallo, wir sind dusk & co. Zwei kleine Wege, den Tag ausklingen zu lassen: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne.\n\nUnser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Das Spray stellen wir mit niederländischem Quellwasser her und füllen es in kleinen Chargen von Hand ab. Parfümfrei. Jede Bestellung packen wir selbst.\n\nMagnesium Spray, 100 ml: 19,95 €\nMagnesium Bath Flakes, 1 kg: 24,95 €\nVersand nach Deutschland und Belgien 9,95 €, kostenlos ab 49,95 €.\n\nZum Shop über den Link in der Bio.\nGia & Virgil",
+      "caption_nl": "The art of winding down.\n\nHallo, wij zijn dusk & co. Twee kleine manieren om de dag af te sluiten: een magnesiumspray voor bij je nachtkastje en magnesium-badvlokken voor in bad.\n\nOns magnesiumchloride komt rechtstreeks van de Zechstein-bron in Nederland. De spray maken we met Nederlands bronwater en vullen we met de hand af, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.\n\nMagnesium Spray, 100 ml: €19,95\nMagnesium Bath Flakes, 1 kg: €24,95\nVerzending Nederland €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.\n\nShop via de link in bio.\nGia & Virgil",
+      "caption_de": "Hallo, wir sind dusk & co. Zwei kleine Wege, den Tag ausklingen zu lassen: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne.\n\nUnser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Das Spray stellen wir mit niederländischem Quellwasser her und füllen es in kleinen Chargen von Hand ab. Parfümfrei. Jede Bestellung packen wir selbst.\n\nMagnesium Spray, 100 ml: 19,95 €\nMagnesium Bath Flakes, 1 kg: 24,95 €\nVersand nach Deutschland und Belgien 9,95 €, kostenlos ab 49,95 €.\n\nZum Shop über den Link in der Bio.\nGia & Virgil",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#eveningritual"
+      ],
+      "opmerkingen": [
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen).",
+        "Slide 1: hero.webp is bijgesneden zonder de paarse stof (templates/bron/hero-fles.jpg of hero-lamp.jpg). Alleen fles en schaaltje in beeld (lamp valt weg).",
+        "[ALLEEN BIJ LAUNCH-AANBOD] extra regel onder de prijzen in de caption: zie launch-aanbod.md (geen apart beeld; aanbod nog niet gekozen).",
+        "Pas posten als de shop echt kan verkopen (zie strategie.md \"Vóór de eerste post\")."
+      ]
+    },
+    {
+      "datum": "2026-12-07",
+      "dag": "maandag",
+      "type": "story",
+      "titel": "Stories 2026-12-07",
+      "bestanden": [
+        "media/stories/2026-12-07_story-1.jpg",
+        "media/stories/2026-12-07_story-2.jpg",
+        "media/stories/2026-12-07_story-3.jpg",
+        "media/stories/2026-12-07_story-4.jpg",
+        "media/stories/2026-12-07_story-5.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-07_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Plan: hero.webp langzaam inzoomen. Wil je beweging: maak in Instagram een korte zoom of gebruik dit stilstaande frame."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-07_story-2.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-07_story-3.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-07_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-07_story-4.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Bad / Badewanne",
+              "Nachtkastje / Nachttisch"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-07_story-4_sticker-plek.jpg"
+        },
+        {
+          "frame": 5,
+          "bestand": "media/stories/2026-12-07_story-5.jpg",
+          "sticker": {
+            "type": "vraag",
+            "tekst": "Wat hoort bij jouw avond? / Was gehört zu deinem Abend?"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-07_story-5_sticker-plek.jpg",
+          "opmerking": "Alleen antwoorden zonder claims delen (zie moderatie in strategie.md)."
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-07_story-3.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        },
+        {
+          "bestand": "media/stories/2026-12-07_story-4.jpg",
+          "type": "poll",
+          "opties": [
+            "Bad / Badewanne",
+            "Nachtkastje / Nachttisch"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-07_story-5.jpg",
+          "type": "vraag",
+          "tekst": "Wat hoort bij jouw avond? / Was gehört zu deinem Abend?"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-08",
+      "dag": "dinsdag",
+      "tijd": "20:30",
+      "type": "reel",
+      "titel": "Reel 1: de spray",
+      "bestanden": [
+        "reels/2026-12-08_reel-1.mp4"
+      ],
+      "cover": "media/2026-12-08_reel-1_cover.jpg",
+      "caption": "Your evening ritual, in amber glass.\n\nSpray 5–10 keer op je voetzolen of benen, masseer zachtjes in en laat drogen. Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride. Met de hand afgevuld in amberkleurig glas. Parfumvrij.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.\n\n— DE —\n\nSprühe 5–10 Mal auf deine Fußsohlen oder Beine, massiere es sanft ein und lass es trocknen. Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid. Von Hand abgefüllt in Braunglas. Parfümfrei.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "caption_nl": "Your evening ritual, in amber glass.\n\nSpray 5–10 keer op je voetzolen of benen, masseer zachtjes in en laat drogen. Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride. Met de hand afgevuld in amberkleurig glas. Parfumvrij.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.",
+      "caption_de": "Sprühe 5–10 Mal auf deine Fußsohlen oder Beine, massiere es sanft ein und lass es trocknen. Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid. Von Hand abgefüllt in Braunglas. Parfümfrei.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#parfumvrij"
+      ],
+      "opmerkingen": [
+        "Reel wordt door de andere bouwer gemaakt (content/instagram/reels/).",
+        "Cover: fles uit het eind-packshot van docs/assets/spray-reel.mp4 (zonder ingebrande tekst), tekst \"Your evening ritual, in amber glass.\" Tekst staat binnen het 4:5-raster.",
+        "INCI eerst bevestigen tegen etiket en PIF (Aqua, Magnesium Chloride). Niet bevestigd: gebruik de variant zonder INCI. Caption: zin \"Twee ingrediënten...\" / \"Zwei Zutaten...\" dan weghalen.",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-08",
+      "dag": "dinsdag",
+      "type": "story",
+      "titel": "Stories 2026-12-08",
+      "bestanden": [
+        "media/stories/2026-12-08_story-1.jpg",
+        "media/stories/2026-12-08_story-2.jpg",
+        "media/stories/2026-12-08_story-3.jpg",
+        "media/stories/2026-12-08_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-08_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-08_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Voetzolen / Fußsohlen",
+              "Benen / Beine"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-08_story-2_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonfoto fles op nachtkastje met lamp. Nu: uitsnede van hero.webp (fles + schaaltje, zonder stof). AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-08_story-3.jpg",
+          "sticker": {
+            "type": "quiz",
+            "vraag": "(de vraag staat al in beeld; sticker-vraag mag leeg of kort)",
+            "opties": [
+              "1",
+              "2",
+              "5"
+            ],
+            "juist": "2"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-08_story-3_sticker-plek.jpg",
+          "opmerking": "INCI eerst bevestigen tegen etiket en PIF (Aqua, Magnesium Chloride). Niet bevestigd: gebruik de variant zonder INCI."
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-08_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop de spray",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-08_story-4_sticker-plek.jpg",
+          "opmerking": "INCI eerst bevestigen tegen etiket en PIF (Aqua, Magnesium Chloride). Niet bevestigd: gebruik de variant zonder INCI."
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-08_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Voetzolen / Fußsohlen",
+            "Benen / Beine"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-08_story-3.jpg",
+          "type": "quiz",
+          "vraag": "(de vraag staat al in beeld; sticker-vraag mag leeg of kort)",
+          "opties": [
+            "1",
+            "2",
+            "5"
+          ],
+          "juist": "2"
+        },
+        {
+          "bestand": "media/stories/2026-12-08_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop de spray",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ],
+      "varianten": {
+        "frame 3 zonder INCI (quiz 50 / 100 / 250 ml, juist: 100 ml)": "media/varianten/2026-12-08_story-3_zonder-inci.jpg",
+        "frame 4 zonder INCI": "media/varianten/2026-12-08_story-4_zonder-inci.jpg"
+      }
+    },
+    {
+      "datum": "2026-12-09",
+      "dag": "woensdag",
+      "tijd": "20:00",
+      "type": "carrousel",
+      "titel": "Herkomst",
+      "bestanden": [
+        "media/2026-12-09_wo_post-1.jpg",
+        "media/2026-12-09_wo_post-2.jpg",
+        "media/2026-12-09_wo_post-3.jpg",
+        "media/2026-12-09_wo_post-4.jpg",
+        "media/2026-12-09_wo_post-5.jpg"
+      ],
+      "caption": "From the Zechstein source to your nightstand.\n\nOns magnesiumchloride kopen we rechtstreeks in bij de Zechstein-bron in Nederland. Voor de spray mengen we het met Nederlands bronwater en vullen we elke fles met de hand af, in kleine batches. Daarna pakken we je bestelling zelf in.\n\nSwipe voor het hele verhaal.\n\n— DE —\n\nUnser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Für das Spray mischen wir es mit niederländischem Quellwasser und füllen jede Flasche in kleinen Chargen von Hand ab. Danach packen wir deine Bestellung selbst.\n\nWische für die ganze Geschichte.",
+      "caption_nl": "From the Zechstein source to your nightstand.\n\nOns magnesiumchloride kopen we rechtstreeks in bij de Zechstein-bron in Nederland. Voor de spray mengen we het met Nederlands bronwater en vullen we elke fles met de hand af, in kleine batches. Daarna pakken we je bestelling zelf in.\n\nSwipe voor het hele verhaal.",
+      "caption_de": "Unser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Für das Spray mischen wir es mit niederländischem Quellwasser und füllen jede Flasche in kleinen Chargen von Hand ab. Danach packen wir deine Bestellung selbst.\n\nWische für die ganze Geschichte.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#zechstein",
+        "#handgemaakt"
+      ],
+      "opmerkingen": [
+        "Slides 2–5: Vervangen door echte foto's vóór publicatie (AI-packshot bij procesbeschrijving).",
+        "Slides 2–5: Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is. (plan: schaaltje vlokken, bronwater naast flessen, afvullen, ingepakte bestelling).",
+        "hero.webp is bijgesneden zonder de paarse stof (templates/bron/hero-fles.jpg of hero-lamp.jpg).",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-09",
+      "dag": "woensdag",
+      "type": "story",
+      "titel": "Stories 2026-12-09",
+      "bestanden": [
+        "media/stories/2026-12-09_story-1.jpg",
+        "media/stories/2026-12-09_story-2.jpg",
+        "media/stories/2026-12-09_story-3.jpg",
+        "media/stories/2026-12-09_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-09_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-09_story-2.jpg",
+          "sticker": {
+            "type": "quiz",
+            "opties": [
+              "Zechstein-bron in Nederland",
+              "Uit de zee",
+              "Uit de bergen"
+            ],
+            "juist": "Zechstein-bron in Nederland"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-09_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-09_story-3.jpg",
+          "sticker": {
+            "type": "emoji-slider",
+            "emoji": "maan (🌙)",
+            "tekst": "Benieuwd naar het afvullen? / Neugierig?"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-09_story-3_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonvideo 5 s van een rij amberkleurige flessen. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-09_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-09_story-4_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-09_story-2.jpg",
+          "type": "quiz",
+          "opties": [
+            "Zechstein-bron in Nederland",
+            "Uit de zee",
+            "Uit de bergen"
+          ],
+          "juist": "Zechstein-bron in Nederland"
+        },
+        {
+          "bestand": "media/stories/2026-12-09_story-3.jpg",
+          "type": "emoji-slider",
+          "emoji": "maan (🌙)",
+          "tekst": "Benieuwd naar het afvullen? / Neugierig?"
+        },
+        {
+          "bestand": "media/stories/2026-12-09_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-10",
+      "dag": "donderdag",
+      "type": "story",
+      "titel": "Stories 2026-12-10",
+      "bestanden": [
+        "media/stories/2026-12-10_story-1.jpg",
+        "media/stories/2026-12-10_story-2.jpg",
+        "media/stories/2026-12-10_story-3.jpg",
+        "media/stories/2026-12-10_story-4.jpg",
+        "media/stories/2026-12-10_story-5.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-10_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Plan: telefoonfoto lamp, thee, boek, fles. Nu: uitsnede hero.webp. AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-10_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Lamp / Lampe",
+              "Kaars / Kerze"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-10_story-2_sticker-plek.jpg",
+          "opmerking": "Uitsnede hero.webp (lamp + kaarslicht). AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-10_story-3.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Voor 21:00 / Vor 21 Uhr",
+              "Na 21:00 / Nach 21 Uhr"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-10_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-10_story-4.jpg",
+          "sticker": {
+            "type": "vraag",
+            "tekst": "Wat wil je weten? / Was möchtest du wissen?"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-10_story-4_sticker-plek.jpg",
+          "opmerking": "Vragen over gezondheid, slapen, kramp enz.: niet in een story beantwoorden; privé het standaardantwoord sturen."
+        },
+        {
+          "frame": 5,
+          "bestand": "media/stories/2026-12-10_story-5.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-10_story-5_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-10_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Lamp / Lampe",
+            "Kaars / Kerze"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-10_story-3.jpg",
+          "type": "poll",
+          "opties": [
+            "Voor 21:00 / Vor 21 Uhr",
+            "Na 21:00 / Nach 21 Uhr"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-10_story-4.jpg",
+          "type": "vraag",
+          "tekst": "Wat wil je weten? / Was möchtest du wissen?"
+        },
+        {
+          "bestand": "media/stories/2026-12-10_story-5.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-11",
+      "dag": "vrijdag",
+      "tijd": "20:00",
+      "type": "reel",
+      "titel": "Reel 2: het bad",
+      "bestanden": [
+        "reels/2026-12-11_reel-2.mp4"
+      ],
+      "cover": "media/2026-12-11_reel-2_cover.jpg",
+      "caption": "My kind of nightlife.\n\nVrijdagavond: bad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.\n\nMagnesium Bath Flakes, 1 kg in een hersluitbare zak: €24,95. Link in bio.\n\n— DE —\n\nFreitagabend: Badewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.\n\nMagnesium Bath Flakes, 1 kg im wiederverschließbaren Beutel: 24,95 €. Link in der Bio.",
+      "caption_nl": "My kind of nightlife.\n\nVrijdagavond: bad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.\n\nMagnesium Bath Flakes, 1 kg in een hersluitbare zak: €24,95. Link in bio.",
+      "caption_de": "Freitagabend: Badewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.\n\nMagnesium Bath Flakes, 1 kg im wiederverschließbaren Beutel: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#badritueel",
+        "#badezeit"
+      ],
+      "opmerkingen": [
+        "Reel wordt door de andere bouwer gemaakt.",
+        "Cover: plan noemt frame 0–3 s (\"My kind of nightlife.\"). Deze cover gebruikt ritual.webp met dezelfde tekst, binnen het 4:5-raster. Wil je liever het videoframe: kies dat in Instagram als cover.",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-11",
+      "dag": "vrijdag",
+      "type": "story",
+      "titel": "Stories 2026-12-11",
+      "bestanden": [
+        "media/stories/2026-12-11_story-1.jpg",
+        "media/stories/2026-12-11_story-2.jpg",
+        "media/stories/2026-12-11_story-3.jpg",
+        "media/stories/2026-12-11_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-11_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-11_story-2.jpg",
+          "sticker": {
+            "type": "emoji-slider",
+            "emoji": "bad (🛁)",
+            "tekst": "(optioneel, vraag staat al in beeld)"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-11_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-11_story-3.jpg",
+          "sticker": {
+            "type": "quiz",
+            "opties": [
+              "10–20 g",
+              "50–100 g",
+              "1 kg"
+            ],
+            "juist": "50–100 g"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-11_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-11_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop de vlokken",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-11_story-4_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-11_story-2.jpg",
+          "type": "emoji-slider",
+          "emoji": "bad (🛁)",
+          "tekst": "(optioneel, vraag staat al in beeld)"
+        },
+        {
+          "bestand": "media/stories/2026-12-11_story-3.jpg",
+          "type": "quiz",
+          "opties": [
+            "10–20 g",
+            "50–100 g",
+            "1 kg"
+          ],
+          "juist": "50–100 g"
+        },
+        {
+          "bestand": "media/stories/2026-12-11_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop de vlokken",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-12",
+      "dag": "zaterdag",
+      "tijd": "19:30",
+      "type": "carrousel",
+      "titel": "Badvlokken gebruiken",
+      "bestanden": [
+        "media/2026-12-12_za_post-1.jpg",
+        "media/2026-12-12_za_post-2.jpg",
+        "media/2026-12-12_za_post-3.jpg",
+        "media/2026-12-12_za_post-4.jpg",
+        "media/2026-12-12_za_post-5.jpg"
+      ],
+      "caption": "Nog nooit met badvlokken gewerkt? Zo doe je het.\n\nBad: 250–500 g in een warm bad.\nVoetenbad: 50–100 g in een teil met warm water.\nRoer tot de vlokken zijn opgelost en neem 20–30 minuten de tijd.\nSluit de zak daarna weer goed. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.\n\n— DE —\n\nNoch nie mit Badeflocken gebadet? So geht's.\n\nBad: 250–500 g in ein warmes Bad.\nFußbad: 50–100 g in eine Schüssel mit warmem Wasser.\nUmrühren, bis sich die Flocken aufgelöst haben, und 20–30 Minuten Zeit nehmen.\nDen Beutel danach wieder gut verschließen. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "caption_nl": "Nog nooit met badvlokken gewerkt? Zo doe je het.\n\nBad: 250–500 g in een warm bad.\nVoetenbad: 50–100 g in een teil met warm water.\nRoer tot de vlokken zijn opgelost en neem 20–30 minuten de tijd.\nSluit de zak daarna weer goed. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.",
+      "caption_de": "Noch nie mit Badeflocken gebadet? So geht's.\n\nBad: 250–500 g in ein warmes Bad.\nFußbad: 50–100 g in eine Schüssel mit warmem Wasser.\nUmrühren, bis sich die Flocken aufgelöst haben, und 20–30 Minuten Zeit nehmen.\nDen Beutel danach wieder gut verschließen. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumflakes",
+        "#voetenbad"
+      ],
+      "opmerkingen": [
+        "Slides 2, 3 en 5: Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is. (plan: weegschaal met vlokken, teil met water, dichtgedrukte zak).",
+        "Waarschuwingen badvlokken van etiket/CPSR nog aanvullen (merk.md).",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-12",
+      "dag": "zaterdag",
+      "type": "story",
+      "titel": "Stories 2026-12-12",
+      "bestanden": [
+        "media/stories/2026-12-12_story-1.jpg",
+        "media/stories/2026-12-12_story-2.jpg",
+        "media/stories/2026-12-12_story-3.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-12_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-12_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Bad / Bad",
+              "Voetenbad / Fußbad"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-12_story-2_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonfoto van een teil met water. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-12_story-3.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-12_story-3_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-12_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Bad / Bad",
+            "Voetenbad / Fußbad"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-12_story-3.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-13",
+      "dag": "zondag",
+      "tijd": "20:00",
+      "type": "post",
+      "titel": "Gia & Virgil",
+      "bestanden": [
+        "media/2026-12-13_zo_post-1.jpg"
+      ],
+      "caption": "Hoi, wij zijn Gia & Virgil.\n\nWe maken de spray zelf: Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in kleine batches. Elke bestelling pakken we zelf in, hier in Nederland.\n\nAls we de dag afsluiten, hoort de spray erbij: een paar keer op de voetzolen, even inmasseren. Dat is ons kleine avondritueel. Hoe ziet het jouwe eruit? Vertel het in de reacties.\n\n— DE —\n\nHallo, wir sind Gia & Virgil.\n\nDas Spray machen wir selbst: Zechstein-Magnesiumchlorid und niederländisches Quellwasser, in kleinen Chargen von Hand abgefüllt. Jede Bestellung packen wir selbst, hier in den Niederlanden.\n\nWenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstöße auf die Fußsohlen, kurz einmassieren. Das ist unser kleines Abendritual. Wie sieht deins aus? Erzähl es uns in den Kommentaren.",
+      "caption_nl": "Hoi, wij zijn Gia & Virgil.\n\nWe maken de spray zelf: Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in kleine batches. Elke bestelling pakken we zelf in, hier in Nederland.\n\nAls we de dag afsluiten, hoort de spray erbij: een paar keer op de voetzolen, even inmasseren. Dat is ons kleine avondritueel. Hoe ziet het jouwe eruit? Vertel het in de reacties.",
+      "caption_de": "Hallo, wir sind Gia & Virgil.\n\nDas Spray machen wir selbst: Zechstein-Magnesiumchlorid und niederländisches Quellwasser, in kleinen Chargen von Hand abgefüllt. Jede Bestellung packen wir selbst, hier in den Niederlanden.\n\nWenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstöße auf die Fußsohlen, kurz einmassieren. Das ist unser kleines Abendritual. Wie sieht deins aus? Erzähl es uns in den Kommentaren.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#smallbatch",
+        "#handmade"
+      ],
+      "opmerkingen": [
+        "Plan: telefoonfoto van Gia & Virgil (of hun handen) aan de inpaktafel. Die foto bestaat nog niet; dit is een typografisch alternatief met alleen \"Gia & Virgil\". Liever vervangen door de echte foto.",
+        "Reacties modereren: zie strategie.md."
+      ]
+    },
+    {
+      "datum": "2026-12-13",
+      "dag": "zondag",
+      "type": "story",
+      "titel": "Stories 2026-12-13",
+      "bestanden": [
+        "media/stories/2026-12-13_story-1.jpg",
+        "media/stories/2026-12-13_story-2.jpg",
+        "media/stories/2026-12-13_story-3.jpg",
+        "media/stories/2026-12-13_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-13_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-13_story-2.jpg",
+          "sticker": null,
+          "opmerking": "Plan: telefoonvideo van het dichtplakken van een doos. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-13_story-3.jpg",
+          "sticker": {
+            "type": "vraag",
+            "tekst": "Waar wil je volgende week meer van zien? / Was möchtest du nächste Woche sehen?"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-13_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-13_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-13_story-4_sticker-plek.jpg",
+          "opmerking": "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-13_story-3.jpg",
+          "type": "vraag",
+          "tekst": "Waar wil je volgende week meer van zien? / Was möchtest du nächste Woche sehen?"
+        },
+        {
+          "bestand": "media/stories/2026-12-13_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-14",
+      "dag": "maandag",
+      "tijd": "20:00 (19:30 als de winactie loopt)",
+      "type": "carrousel",
+      "titel": "Zo gebruik je de spray",
+      "bestanden": [
+        "media/2026-12-14_ma_post-1.jpg",
+        "media/2026-12-14_ma_post-2.jpg",
+        "media/2026-12-14_ma_post-3.jpg",
+        "media/2026-12-14_ma_post-4.jpg",
+        "media/2026-12-14_ma_post-5.jpg",
+        "media/2026-12-14_ma_post-6.jpg"
+      ],
+      "varianten": {
+        "slide 5 zonder INCI": "media/varianten/2026-12-14_ma_post-5_zonder-inci.jpg"
+      },
+      "caption": "Drie stappen voor je avondritueel.\n\n1. Spray 5–10 keer op je voetzolen of benen.\n2. Masseer zachtjes in.\n3. Laat drogen, daarna pas je sokken aan.\n\nTwee ingrediënten: Aqua en Magnesium Chloride. Parfumvrij. Lees voor gebruik altijd het etiket.\nMagnesium Spray, 100 ml: €19,95. Link in bio.\n\n— DE —\n\nDrei Schritte für dein Abendritual.\n\n1. 5–10 Mal auf deine Fußsohlen oder Beine sprühen.\n2. Sanft einmassieren.\n3. Trocknen lassen, erst dann die Socken anziehen.\n\nZwei Zutaten: Aqua und Magnesium Chloride. Parfümfrei. Bitte vor der Anwendung das Etikett lesen.\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "caption_nl": "Drie stappen voor je avondritueel.\n\n1. Spray 5–10 keer op je voetzolen of benen.\n2. Masseer zachtjes in.\n3. Laat drogen, daarna pas je sokken aan.\n\nTwee ingrediënten: Aqua en Magnesium Chloride. Parfumvrij. Lees voor gebruik altijd het etiket.\nMagnesium Spray, 100 ml: €19,95. Link in bio.",
+      "caption_de": "Drei Schritte für dein Abendritual.\n\n1. 5–10 Mal auf deine Fußsohlen oder Beine sprühen.\n2. Sanft einmassieren.\n3. Trocknen lassen, erst dann die Socken anziehen.\n\nZwei Zutaten: Aqua und Magnesium Chloride. Parfümfrei. Bitte vor der Anwendung das Etikett lesen.\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#callitaday"
+      ],
+      "opmerkingen": [
+        "INCI eerst bevestigen tegen etiket en PIF (Aqua, Magnesium Chloride). Niet bevestigd: gebruik de variant zonder INCI. Slide 5 dan vervangen door de variant en de zin \"Twee ingrediënten...\" / \"Zwei Zutaten...\" uit de caption halen.",
+        "Slides 2–4: Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is. (plan: voeten/handen met plaid en sokken, geen bed). Slide 3 is bewust een effen vlak.",
+        "Slide 1 gebruikt spray.webp; slide 4 hero.webp is bijgesneden zonder de paarse stof (templates/bron/hero-fles.jpg of hero-lamp.jpg).",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-14",
+      "dag": "maandag",
+      "type": "story",
+      "titel": "Stories 2026-12-14",
+      "bestanden": [
+        "media/stories/2026-12-14_story-1.jpg",
+        "media/stories/2026-12-14_story-2.jpg",
+        "media/stories/2026-12-14_story-3.jpg",
+        "media/stories/2026-12-14_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-14_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-14_story-2.jpg",
+          "sticker": {
+            "type": "quiz",
+            "opties": [
+              "1–2 keer",
+              "5–10 keer",
+              "30 keer"
+            ],
+            "juist": "5–10 keer"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-14_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-14_story-3.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Nachtkastje / Nachttisch",
+              "Badkamer / Badezimmer"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-14_story-3_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonfoto fles op nachtkastje. Nu: uitsnede hero.webp. AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-14_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop de spray",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-14_story-4_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-14_story-2.jpg",
+          "type": "quiz",
+          "opties": [
+            "1–2 keer",
+            "5–10 keer",
+            "30 keer"
+          ],
+          "juist": "5–10 keer"
+        },
+        {
+          "bestand": "media/stories/2026-12-14_story-3.jpg",
+          "type": "poll",
+          "opties": [
+            "Nachtkastje / Nachttisch",
+            "Badkamer / Badezimmer"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-14_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop de spray",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-14",
+      "dag": "maandag",
+      "tijd": "20:00",
+      "type": "post",
+      "titel": "[ALLEEN BIJ WINACTIE] Win The Evening Set",
+      "optioneel": "ALLEEN BIJ WINACTIE",
+      "bestanden": [
+        "media/optioneel/2026-12-14_ma_winactie_post-1.jpg"
+      ],
+      "caption": "Win The Evening Set.\n\nWe geven 3x The Evening Set weg: een Magnesium Spray (100 ml) en een zak Magnesium Bath Flakes (1 kg).\n\nZo doe je mee:\n1. Volg @duskandcoeu\n2. Reageer hieronder: bad of nachtkastje, waar begint jouw avond?\n\nMeedoen kan t/m vrijdag 18 december 2026, 23:59 uur. Alleen voor inwoners van Nederland van 18 jaar en ouder. Deelname is gratis, aankoop is niet nodig. Op zaterdag 19 december kiezen we willekeurig 3 winnaars en sturen we ze een bericht vanaf @duskandcoeu. Let op: wij vragen nooit om betaalgegevens.\nDeze actie staat los van Instagram en wordt niet door Instagram gesponsord of beheerd.\nActievoorwaarden: zie de eerste reactie.\n\n— DE —\n\nGewinnspiel: Die Teilnahme ist leider nur mit Wohnsitz in den Niederlanden möglich.",
+      "caption_nl": "Win The Evening Set.\n\nWe geven 3x The Evening Set weg: een Magnesium Spray (100 ml) en een zak Magnesium Bath Flakes (1 kg).\n\nZo doe je mee:\n1. Volg @duskandcoeu\n2. Reageer hieronder: bad of nachtkastje, waar begint jouw avond?\n\nMeedoen kan t/m vrijdag 18 december 2026, 23:59 uur. Alleen voor inwoners van Nederland van 18 jaar en ouder. Deelname is gratis, aankoop is niet nodig. Op zaterdag 19 december kiezen we willekeurig 3 winnaars en sturen we ze een bericht vanaf @duskandcoeu. Let op: wij vragen nooit om betaalgegevens.\nDeze actie staat los van Instagram en wordt niet door Instagram gesponsord of beheerd.\nActievoorwaarden: zie de eerste reactie.",
+      "caption_de": "Gewinnspiel: Die Teilnahme ist leider nur mit Wohnsitz in den Niederlanden möglich.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#magnesiumflakes"
+      ],
+      "opmerkingen": [
+        "Alleen als de eigenaar optie C uit launch-aanbod.md kiest, The Evening Set in de shop staat en de actievoorwaarden bereikbaar zijn.",
+        "Actievoorwaarden als eerste reactie vastzetten.",
+        "Plan: set-foto; nu spray.webp en flakes.webp naast elkaar.",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-15",
+      "dag": "dinsdag",
+      "tijd": "20:30",
+      "type": "reel",
+      "titel": "Reel 3: met de hand afgevuld",
+      "bestanden": [
+        "reels/2026-12-15_reel-3.mp4"
+      ],
+      "cover": "media/2026-12-15_reel-3_cover.jpg",
+      "caption": "Small batch, by hand.\n\nZo ontstaat jouw fles: Nederlands bronwater en magnesiumchloride van de Zechstein-bron in Nederland, met de hand afgevuld in kleine batches. Daarna pakken we je bestelling zelf in.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.\n\n— DE —\n\nSo entsteht deine Flasche: niederländisches Quellwasser und Magnesiumchlorid aus der Zechstein-Quelle in den Niederlanden, in kleinen Chargen von Hand abgefüllt. Danach packen wir deine Bestellung selbst.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "caption_nl": "Small batch, by hand.\n\nZo ontstaat jouw fles: Nederlands bronwater en magnesiumchloride van de Zechstein-bron in Nederland, met de hand afgevuld in kleine batches. Daarna pakken we je bestelling zelf in.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.",
+      "caption_de": "So entsteht deine Flasche: niederländisches Quellwasser und Magnesiumchlorid aus der Zechstein-Quelle in den Niederlanden, in kleinen Chargen von Hand abgefüllt. Danach packen wir deine Bestellung selbst.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#smallbatch",
+        "#handgemaakt"
+      ],
+      "opmerkingen": [
+        "Reel wordt door de andere bouwer gemaakt.",
+        "Vervangen door echte foto's vóór publicatie (AI-packshot bij procesbeschrijving).",
+        "Plan-cover: rij amberkleurige flessen (telefoonfoto). Die is er nog niet; deze cover gebruikt een uitsnede van hero.webp. hero.webp is bijgesneden zonder de paarse stof (templates/bron/hero-fles.jpg of hero-lamp.jpg).",
+        "Etiket in beeld moet het echte etiket zijn.",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-15",
+      "dag": "dinsdag",
+      "type": "story",
+      "titel": "Stories 2026-12-15",
+      "bestanden": [
+        "media/stories/2026-12-15_story-1.jpg",
+        "media/stories/2026-12-15_story-2.jpg",
+        "media/stories/2026-12-15_story-3.jpg",
+        "media/stories/2026-12-15_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-15_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-15_story-2.jpg",
+          "sticker": {
+            "type": "quiz",
+            "opties": [
+              "50 ml",
+              "100 ml",
+              "250 ml"
+            ],
+            "juist": "100 ml"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-15_story-2_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonfoto rij flessen. Nu: uitsnede van de dop (zonder etiket, zodat het antwoord niet in beeld staat). Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-15_story-3.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Afvullen / Abfüllen",
+              "Inpakken / Verpacken"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-15_story-3_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonvideo doos dichtmaken. Nu: effen pruim. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-15_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-15_story-4_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-15_story-2.jpg",
+          "type": "quiz",
+          "opties": [
+            "50 ml",
+            "100 ml",
+            "250 ml"
+          ],
+          "juist": "100 ml"
+        },
+        {
+          "bestand": "media/stories/2026-12-15_story-3.jpg",
+          "type": "poll",
+          "opties": [
+            "Afvullen / Abfüllen",
+            "Inpakken / Verpacken"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-15_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-16",
+      "dag": "woensdag",
+      "tijd": "20:00",
+      "type": "post",
+      "titel": "The Evening Set",
+      "bestanden": [
+        "media/2026-12-16_wo_post-1.jpg"
+      ],
+      "caption": "The Evening Set.\n\nEen avond met de spray, een badavond met de vlokken. The Evening Set: 1 Magnesium Spray (100 ml) en 1 Magnesium Bath Flakes (1 kg) voor €39,95. Los kosten ze samen €44,90.\n\nVerzending: in Nederland gratis (gratis vanaf €35), levertijd 3–5 werkdagen. Naar België en Duitsland €9,95 (gratis vanaf €49,95), levertijd 3–7 werkdagen.\n\nLink in bio.\n\n— DE —\n\nEin Abend mit dem Spray, ein Badeabend mit den Flocken. The Evening Set: 1 Magnesium Spray (100 ml) und 1 Magnesium Bath Flakes (1 kg) für 39,95 €. Einzeln kosten sie zusammen 44,90 €.\n\nVersand: nach Deutschland und Belgien 9,95 € (kostenlos ab 49,95 €), Lieferzeit 3–7 Werktage. In die Niederlande kostenlos (ab 35 €), Lieferzeit 3–5 Werktage.\n\nLink in der Bio.",
+      "caption_nl": "The Evening Set.\n\nEen avond met de spray, een badavond met de vlokken. The Evening Set: 1 Magnesium Spray (100 ml) en 1 Magnesium Bath Flakes (1 kg) voor €39,95. Los kosten ze samen €44,90.\n\nVerzending: in Nederland gratis (gratis vanaf €35), levertijd 3–5 werkdagen. Naar België en Duitsland €9,95 (gratis vanaf €49,95), levertijd 3–7 werkdagen.\n\nLink in bio.",
+      "caption_de": "Ein Abend mit dem Spray, ein Badeabend mit den Flocken. The Evening Set: 1 Magnesium Spray (100 ml) und 1 Magnesium Bath Flakes (1 kg) für 39,95 €. Einzeln kosten sie zusammen 44,90 €.\n\nVersand: nach Deutschland und Belgien 9,95 € (kostenlos ab 49,95 €), Lieferzeit 3–7 Werktage. In die Niederlande kostenlos (ab 35 €), Lieferzeit 3–5 Werktage.\n\nLink in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#magnesiumflakes"
+      ],
+      "opmerkingen": [
+        "Pas publiceren als The Evening Set (€39,95) op de site en in Shopify staat.",
+        "\"Los €44,90\" alleen in de caption als gewone vergelijking; niet doorstrepen, geen \"korting\".",
+        "[ALLEEN BIJ LAUNCH-AANBOD] bij optie A of B: verzendzin in de caption vervangen door de tekst uit launch-aanbod.md (geen ander beeld nodig).",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-16",
+      "dag": "woensdag",
+      "type": "story",
+      "titel": "Stories 2026-12-16",
+      "bestanden": [
+        "media/stories/2026-12-16_story-1.jpg",
+        "media/stories/2026-12-16_story-2.jpg",
+        "media/stories/2026-12-16_story-3.jpg",
+        "media/stories/2026-12-16_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-16_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-16_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Voor mezelf / Für mich",
+              "Als cadeau / Als Geschenk"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-16_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-16_story-3.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Verzending",
+            "url": "vkoolbhb.github.io/dusk-and-co/legal.html"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-16_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-16_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-16_story-4_sticker-plek.jpg",
+          "opmerking": "Plan: set-foto; nu spray.webp en flakes.webp naast elkaar. AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-16_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Voor mezelf / Für mich",
+            "Als cadeau / Als Geschenk"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-16_story-3.jpg",
+          "type": "link",
+          "tekst": "Verzending",
+          "url": "vkoolbhb.github.io/dusk-and-co/legal.html"
+        },
+        {
+          "bestand": "media/stories/2026-12-16_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen).",
+        "Pas publiceren als The Evening Set op de site en in Shopify staat."
+      ]
+    },
+    {
+      "datum": "2026-12-17",
+      "dag": "donderdag",
+      "type": "story",
+      "titel": "Stories 2026-12-17",
+      "bestanden": [
+        "media/stories/2026-12-17_story-1.jpg",
+        "media/stories/2026-12-17_story-2.jpg",
+        "media/stories/2026-12-17_story-3.jpg",
+        "media/stories/2026-12-17_story-4.jpg",
+        "media/stories/2026-12-17_story-5.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-17_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Plan: telefoonvideo 5 s, lamp gaat aan. Nu: uitsnede lamp uit hero.webp. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-17_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Thee / Tee",
+              "Niks / Nichts"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-17_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-17_story-3.jpg",
+          "sticker": {
+            "type": "vraag",
+            "tekst": "Jouw woord / Dein Wort"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-17_story-3_sticker-plek.jpg",
+          "opmerking": "Antwoorden met claims niet delen; privé het standaardantwoord sturen."
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-17_story-4.jpg",
+          "sticker": {
+            "type": "vraag",
+            "tekst": "Jouw vraag / Deine Frage"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-17_story-4_sticker-plek.jpg",
+          "opmerking": "Vragen over gezondheid, slapen, kramp, stress enz.: niet in een story of de FAQ opnemen; privé het standaardantwoord sturen (zie strategie.md)."
+        },
+        {
+          "frame": 5,
+          "bestand": "media/stories/2026-12-17_story-5.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-17_story-5_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-17_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Thee / Tee",
+            "Niks / Nichts"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-17_story-3.jpg",
+          "type": "vraag",
+          "tekst": "Jouw woord / Dein Wort"
+        },
+        {
+          "bestand": "media/stories/2026-12-17_story-4.jpg",
+          "type": "vraag",
+          "tekst": "Jouw vraag / Deine Frage"
+        },
+        {
+          "bestand": "media/stories/2026-12-17_story-5.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-18",
+      "dag": "vrijdag",
+      "tijd": "20:00",
+      "type": "reel",
+      "titel": "Reel 4: voetenbad",
+      "bestanden": [
+        "reels/2026-12-18_reel-4.mp4"
+      ],
+      "cover": "media/2026-12-18_reel-4_cover.jpg",
+      "caption": "Geen bad? Een teil werkt ook.\n\n50–100 g badvlokken in een voetenbad met warm water, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.\n\n— DE —\n\nKeine Badewanne? Eine Schüssel geht auch.\n\n50–100 g Badeflocken in ein Fußbad mit warmem Wasser, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "caption_nl": "Geen bad? Een teil werkt ook.\n\n50–100 g badvlokken in een voetenbad met warm water, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.",
+      "caption_de": "Keine Badewanne? Eine Schüssel geht auch.\n\n50–100 g Badeflocken in ein Fußbad mit warmem Wasser, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#voetenbad",
+        "#fußbad"
+      ],
+      "opmerkingen": [
+        "Reel wordt door de andere bouwer gemaakt.",
+        "Plan-cover: voeten in de teil met plaid. Die opname is er nog niet; deze cover gebruikt flakes.webp met \"Geen bad? / Keine Badewanne?\". Vervangen door een frame uit de echte opname als je wilt.",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-18",
+      "dag": "vrijdag",
+      "type": "story",
+      "titel": "Stories 2026-12-18",
+      "bestanden": [
+        "media/stories/2026-12-18_story-1.jpg",
+        "media/stories/2026-12-18_story-2.jpg",
+        "media/stories/2026-12-18_story-3.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-18_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-18_story-2.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Boek / Buch",
+              "Serie / Serie"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-18_story-2_sticker-plek.jpg",
+          "opmerking": "Plan: telefoonfoto teil en plaid. Nu: uitsnede vlokken uit flakes.webp. Grafisch alternatief (uitsnede van bestaande foto): het plan vraagt hier een telefoonfoto/-video. Vervang dit beeld als die er is."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-18_story-3.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop de vlokken",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-18_story-3_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-18_story-2.jpg",
+          "type": "poll",
+          "opties": [
+            "Boek / Buch",
+            "Serie / Serie"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-18_story-3.jpg",
+          "type": "link",
+          "tekst": "Shop de vlokken",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-19",
+      "dag": "zaterdag",
+      "tijd": "19:30",
+      "type": "carrousel",
+      "titel": "Jullie vragen (FAQ)",
+      "bestanden": [
+        "media/2026-12-19_za_post-1.jpg",
+        "media/2026-12-19_za_post-2.jpg",
+        "media/2026-12-19_za_post-3.jpg",
+        "media/2026-12-19_za_post-4.jpg",
+        "media/2026-12-19_za_post-5.jpg",
+        "media/2026-12-19_za_post-6.jpg",
+        "media/2026-12-19_za_post-7.jpg"
+      ],
+      "caption": "Jullie vragen, onze antwoorden.\n\nDank voor alle vragen deze eerste twee weken. Staat jouw vraag er niet bij? Stuur ons een bericht of mail naar vragen@teambhb.nl.\n\n— DE —\n\nEure Fragen, unsere Antworten.\n\nDanke für all eure Fragen in den ersten zwei Wochen. Deine Frage ist nicht dabei? Schreib uns eine Nachricht oder eine E-Mail an vragen@teambhb.nl.",
+      "caption_nl": "Jullie vragen, onze antwoorden.\n\nDank voor alle vragen deze eerste twee weken. Staat jouw vraag er niet bij? Stuur ons een bericht of mail naar vragen@teambhb.nl.",
+      "caption_de": "Eure Fragen, unsere Antworten.\n\nDanke für all eure Fragen in den ersten zwei Wochen. Deine Frage ist nicht dabei? Schreib uns eine Nachricht oder eine E-Mail an vragen@teambhb.nl.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#parfumvrij",
+        "#zechstein"
+      ],
+      "opmerkingen": [
+        "Slide 3 (2026-12-19_za_post-3.jpg, \"Aqua en Magnesium Chloride\"): weglaten als INCI niet bevestigd (tegen etiket en PIF).",
+        "Standaardset vragen uit het plan. Komen er echte vragen binnen: nieuwe slides laten maken en opnieuw laten controleren.",
+        "Slide 1: AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    },
+    {
+      "datum": "2026-12-19",
+      "dag": "zaterdag",
+      "type": "story",
+      "titel": "Stories 2026-12-19",
+      "bestanden": [
+        "media/stories/2026-12-19_story-1.jpg",
+        "media/stories/2026-12-19_story-2.jpg",
+        "media/stories/2026-12-19_story-3.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-19_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-19_story-2.jpg",
+          "sticker": {
+            "type": "quiz",
+            "opties": [
+              "7",
+              "14",
+              "30"
+            ],
+            "juist": "14"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-19_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-19_story-3.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Verzending & retour",
+            "url": "vkoolbhb.github.io/dusk-and-co/legal.html"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-19_story-3_sticker-plek.jpg"
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-19_story-2.jpg",
+          "type": "quiz",
+          "opties": [
+            "7",
+            "14",
+            "30"
+          ],
+          "juist": "14"
+        },
+        {
+          "bestand": "media/stories/2026-12-19_story-3.jpg",
+          "type": "link",
+          "tekst": "Verzending & retour",
+          "url": "vkoolbhb.github.io/dusk-and-co/legal.html"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen).",
+        "Daarna de FAQ-slides in de highlight FAQ en de verzendinfo in Shipping zetten."
+      ]
+    },
+    {
+      "datum": "2026-12-19",
+      "dag": "zaterdag",
+      "type": "story",
+      "titel": "[ALLEEN BIJ WINACTIE] Winnaarsstory",
+      "optioneel": "ALLEEN BIJ WINACTIE",
+      "bestanden": [
+        "media/optioneel/stories/2026-12-19_winnaars_story-1.jpg",
+        "media/optioneel/stories/2026-12-19_winnaars_story-2.jpg",
+        "media/optioneel/stories/2026-12-19_winnaars_story-3.jpg",
+        "media/optioneel/stories/2026-12-19_winnaars_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/optioneel/stories/2026-12-19_winnaars_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Plan: set-foto; nu spray.webp en flakes.webp. AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/optioneel/stories/2026-12-19_winnaars_story-2.jpg",
+          "sticker": null,
+          "opmerking": "Versie ZONDER namen (zonder toestemming). Met toestemming: tekst uit het plan \"Gefeliciteerd [@naam 1], [@naam 2], [@naam 3]. Jullie krijgen een bericht van @duskandcoeu.\" in Instagram typen (met @-vermeldingen) op een effen crème achtergrond, bijvoorbeeld frame 4 zonder tekst."
+        },
+        {
+          "frame": 3,
+          "bestand": "media/optioneel/stories/2026-12-19_winnaars_story-3.jpg",
+          "sticker": null
+        },
+        {
+          "frame": 4,
+          "bestand": "media/optioneel/stories/2026-12-19_winnaars_story-4.jpg",
+          "sticker": null
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen).",
+        "Alleen als de winactie echt heeft gelopen. Winnaars eerst willekeurig kiezen en een bericht sturen."
+      ]
+    },
+    {
+      "datum": "2026-12-20",
+      "dag": "zondag",
+      "tijd": "20:00",
+      "type": "post",
+      "titel": "Call it a day",
+      "bestanden": [
+        "media/2026-12-20_zo_post-1.jpg"
+      ],
+      "caption": "Call it a day.\n\nTwee weken dusk & co. Dank je wel voor alle reacties, berichten en eerste bestellingen. Wij gaan door met wat we doen: kleine batches, met de hand afgevuld, zelf ingepakt.\n\nFijne feestdagen en mooie avonden.\n\n— DE —\n\nZwei Wochen dusk & co. Danke für all eure Kommentare, Nachrichten und ersten Bestellungen. Wir machen weiter wie bisher: kleine Chargen, von Hand abgefüllt, selbst verpackt.\n\nSchöne Feiertage und schöne Abende.",
+      "caption_nl": "Call it a day.\n\nTwee weken dusk & co. Dank je wel voor alle reacties, berichten en eerste bestellingen. Wij gaan door met wat we doen: kleine batches, met de hand afgevuld, zelf ingepakt.\n\nFijne feestdagen en mooie avonden.",
+      "caption_de": "Zwei Wochen dusk & co. Danke für all eure Kommentare, Nachrichten und ersten Bestellungen. Wir machen weiter wie bisher: kleine Chargen, von Hand abgefüllt, selbst verpackt.\n\nSchöne Feiertage und schöne Abende.",
+      "hashtags": [
+        "#duskandco",
+        "#avondritueel",
+        "#abendritual",
+        "#callitaday",
+        "#slowliving"
+      ],
+      "opmerkingen": [
+        "Plan: eigen telefoonfoto van het nachtkastje; nu hero.webp (zelfde sfeer). hero.webp is bijgesneden zonder de paarse stof (templates/bron/hero-fles.jpg of hero-lamp.jpg).",
+        "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen).",
+        "\"eerste bestellingen\" / \"ersten Bestellungen\" alleen laten staan als er echt al bestellingen zijn.",
+        "[ALLEEN BIJ LAUNCH-AANBOD] laatste-kans-zin uit launch-aanbod.md alleen in de caption (geen ander beeld)."
+      ]
+    },
+    {
+      "datum": "2026-12-20",
+      "dag": "zondag",
+      "type": "story",
+      "titel": "Stories 2026-12-20",
+      "bestanden": [
+        "media/stories/2026-12-20_story-1.jpg",
+        "media/stories/2026-12-20_story-2.jpg",
+        "media/stories/2026-12-20_story-3.jpg",
+        "media/stories/2026-12-20_story-4.jpg"
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "bestand": "media/stories/2026-12-20_story-1.jpg",
+          "sticker": null,
+          "opmerking": "Repost-frame: deel bij voorkeur de post zelf via \"Toevoegen aan story\" (dan is hij klikbaar) en typ de tekst erbij. Dit frame is een niet-klikbaar alternatief."
+        },
+        {
+          "frame": 2,
+          "bestand": "media/stories/2026-12-20_story-2.jpg",
+          "sticker": {
+            "type": "emoji-slider",
+            "emoji": "maan (🌙)",
+            "tekst": "(optioneel, vraag staat al in beeld)"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-20_story-2_sticker-plek.jpg"
+        },
+        {
+          "frame": 3,
+          "bestand": "media/stories/2026-12-20_story-3.jpg",
+          "sticker": {
+            "type": "poll",
+            "opties": [
+              "Meer bad / Mehr Bad",
+              "Meer achter de schermen / Mehr Hinter den Kulissen"
+            ]
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-20_story-3_sticker-plek.jpg"
+        },
+        {
+          "frame": 4,
+          "bestand": "media/stories/2026-12-20_story-4.jpg",
+          "sticker": {
+            "type": "link",
+            "tekst": "Shop",
+            "url": "vkoolbhb.github.io/dusk-and-co"
+          },
+          "hulpversie_met_stickerplek": "media/stories/sticker-plek/2026-12-20_story-4_sticker-plek.jpg",
+          "opmerking": "AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+        }
+      ],
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": [
+        {
+          "bestand": "media/stories/2026-12-20_story-2.jpg",
+          "type": "emoji-slider",
+          "emoji": "maan (🌙)",
+          "tekst": "(optioneel, vraag staat al in beeld)"
+        },
+        {
+          "bestand": "media/stories/2026-12-20_story-3.jpg",
+          "type": "poll",
+          "opties": [
+            "Meer bad / Mehr Bad",
+            "Meer achter de schermen / Mehr Hinter den Kulissen"
+          ]
+        },
+        {
+          "bestand": "media/stories/2026-12-20_story-4.jpg",
+          "type": "link",
+          "tekst": "Shop",
+          "url": "vkoolbhb.github.io/dusk-and-co"
+        }
+      ],
+      "opmerkingen": [
+        "Stickers niet ingebrand: plaats ze in Instagram in het vak dat in de sticker-plek-versie gestippeld is.",
+        "Frames met productfoto (spray.webp, flakes.webp, ritual.webp, hero.webp-uitsnede): AI-label gebruiken; etiket in beeld (dusk & co / dusk & co.) verschilt — echte etiket bevestigen. Controleer ook dat het beeld het echte product eerlijk toont (kleur zak nog bevestigen)."
+      ]
+    }
+  ]
+}

@@ -352,6 +352,6 @@ Wenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstö�
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
 | 1 | Repost post | Even voorstellen / Kurz vorgestellt | — |
-| 2 | Telefoonvideo: doos dichtplakken | Achter de schermen: inpakken / Hinter den Kulissen: Verpacken | — |
+| 2 | Telefoonvideo: doos dichtplakken | Zelf ingepakt in Nederland / Selbst verpackt in den Niederlanden | — |
 | 3 | Effen crème | Week 1: dank je wel! / Danke! | **Vraag-sticker:** "Waar wil je volgende week meer van zien? / Was möchtest du nächste Woche sehen?" |
 | 4 | hero.webp | Shop · NL gratis vanaf €35 · BE/DE gratis vanaf €49,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
