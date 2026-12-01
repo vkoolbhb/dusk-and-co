@@ -1,33 +1,216 @@
 (() => {
   'use strict';
 
+  // Resolve assets relative to this script, so the shop works from docs/, docs/nl/ and docs/de/.
+  const scriptSrc = document.currentScript?.src || document.baseURI;
+  const assetUrl = path => new URL(path, scriptSrc).href;
+  const pageLang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  const lang = ['en', 'nl', 'de'].includes(pageLang) ? pageLang : 'en';
+  const locale = { en: 'en-IE', nl: 'nl-NL', de: 'de-DE' }[lang];
+
+  const responsible = {
+    en: 'Building Healthy Bodies B.V., De Lelie 4, 0002, 4322 NP Scharendijke, the Netherlands.',
+    nl: 'Building Healthy Bodies B.V., De Lelie 4, 0002, 4322 NP Scharendijke, Nederland.',
+    de: 'Building Healthy Bodies B.V., De Lelie 4, 0002, 4322 NP Scharendijke, Niederlande.'
+  };
+
+  const translations = {
+    en: {
+      products: {
+        spray: {
+          name: 'Magnesium Spray', alt: 'Dusk & Co. magnesium spray in an amber glass bottle',
+          introduction: 'Zechstein magnesium chloride and Dutch spring water, hand-filled in a dark glass bottle. A fragrance-free body spray to keep by your bedside.',
+          details: [
+            ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and Zechstein magnesium chloride. Fragrance-free.'],
+            ['How to use', 'Spray onto the soles of your feet or your legs and gently massage in. Use 5–10 sprays per application. Let the spray dry before putting on socks.'],
+            ['Things to know', 'For external use. Avoid eyes, broken or irritated skin, and freshly shaved areas. You may notice a tingling sensation. If your skin feels uncomfortable, rinse with water. Keep out of reach of children.'],
+            ['Responsible person', responsible.en]
+          ]
+        },
+        flakes: {
+          name: 'Magnesium Bath Flakes', alt: 'Dusk & Co. magnesium bath flakes in a resealable pouch',
+          introduction: 'Mineral flakes from the Zechstein formation in the Netherlands. Dissolve them in a warm bath or fill a basin for an evening foot soak.',
+          details: [
+            ['Ingredients', 'Magnesium Chloride. Zechstein magnesium chloride flakes.'],
+            ['How to use', 'Add 250–500 g to a warm bath, or 50–100 g to a foot bath. Swirl to dissolve the flakes, then soak for 20–30 minutes.'],
+            ['Care & storage', 'Reseal the pouch and store in a dry place. For external use. Use in a regular bath or basin. The salts can affect metal parts in electric foot baths and whirlpools. Keep out of reach of children.'],
+            ['Responsible person', responsible.en]
+          ]
+        },
+        set: {
+          name: 'The Evening Set', size: 'Spray 100 ml + Bath Flakes 1 kg', alt: 'Dusk & Co. Magnesium Spray and Magnesium Bath Flakes',
+          introduction: 'The magnesium spray for your bedside and the bath flakes for your bath, together in one set.',
+          details: [['Responsible person', responsible.en]]
+        }
+      },
+      countries: { NL: 'Netherlands', BE: 'Belgium', DE: 'Germany' },
+      deliveryNL: '3–5 working days', deliveryBEDE: '3–7 working days',
+      items: n => `${n} ${n === 1 ? 'item' : 'items'}`,
+      openBag: n => `Open bag, ${n} ${n === 1 ? 'item' : 'items'}`,
+      closePanel: 'Close panel',
+      quantityFor: name => `Quantity for ${name}`,
+      decrease: name => `Decrease quantity of ${name}`,
+      increase: name => `Increase quantity of ${name}`,
+      addToBag: 'Add to bag',
+      shipTo: 'Ship to',
+      qty: 'Qty',
+      removeLabel: name => `Remove ${name} from your bag`,
+      remove: 'Remove',
+      checkoutTitle: 'Checkout preview',
+      bagTitle: 'Your bag',
+      empty: 'Your bag is empty.',
+      explore: 'Explore the collection',
+      previewNote: 'This is a private shop preview. Payments and delivery options will be available when the shop opens.',
+      backToBag: 'Back to bag',
+      previewCheckout: 'Preview checkout',
+      linesLabel: 'Products in bag',
+      subtotal: 'Subtotal',
+      shipping: 'Shipping',
+      free: 'Free',
+      total: 'Total',
+      inclVat: 'incl. VAT',
+      freeShippingHint: amount => `Add ${amount} more for free shipping.`,
+      continueShopping: 'Continue shopping',
+      added: name => `${name} added to your bag.`,
+      maximum: 'Your bag already holds the maximum quantity for this item.',
+      removed: name => `${name} removed.`,
+      shippingTo: (place, cost) => `Shipping to ${place}: ${cost || 'free'}.`
+    },
+    nl: {
+      products: {
+        spray: {
+          name: 'Magnesiumspray', alt: 'Dusk & Co. magnesiumspray in een amberkleurige glazen fles',
+          introduction: 'Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in een donkere glazen fles. Een parfumvrije bodyspray, voor op je nachtkastje.',
+          details: [
+            ['Ingrediënten', 'Aqua, Magnesium Chloride. Gemaakt met Nederlands bronwater en Zechstein-magnesiumchloride. Parfumvrij.'],
+            ['Gebruik', 'Spray op je voetzolen of benen en masseer zachtjes in. Gebruik 5–10 sprays per keer. Laat de spray drogen voordat je sokken aantrekt.'],
+            ['Goed om te weten', 'Voor uitwendig gebruik. Vermijd contact met de ogen, beschadigde of geïrriteerde huid en pas geschoren huid. Je kunt een lichte tinteling voelen. Voelt je huid onprettig aan, spoel dan af met water. Buiten bereik van kinderen bewaren.'],
+            ['Verantwoordelijke persoon', responsible.nl]
+          ]
+        },
+        flakes: {
+          name: 'Magnesium-badvlokken', alt: 'Dusk & Co. magnesium-badvlokken in een hersluitbare zak',
+          introduction: 'Mineraalvlokken uit de Zechstein-formatie in Nederland. Los ze op in een warm bad, of vul een teiltje voor een voetenbad in de avond.',
+          details: [
+            ['Ingrediënten', 'Magnesium Chloride. Zechstein-magnesiumchloridevlokken.'],
+            ['Gebruik', 'Doe 250–500 g in een warm bad, of 50–100 g in een voetenbad. Roer tot de vlokken zijn opgelost en neem er 20–30 minuten de tijd voor.'],
+            ['Bewaren & goed om te weten', 'Sluit de zak goed af en bewaar hem op een droge plek. Voor uitwendig gebruik. Gebruik in een gewoon bad of teiltje. De zouten kunnen metalen onderdelen van elektrische voetenbaden en bubbelbaden aantasten. Buiten bereik van kinderen bewaren.'],
+            ['Verantwoordelijke persoon', responsible.nl]
+          ]
+        },
+        set: {
+          name: 'The Evening Set', size: 'Spray 100 ml + badvlokken 1 kg', alt: 'Dusk & Co. Magnesiumspray en Magnesium-badvlokken',
+          introduction: 'De magnesiumspray voor op je nachtkastje en de badvlokken voor in bad, samen in één set.',
+          details: [['Verantwoordelijke persoon', responsible.nl]]
+        }
+      },
+      countries: { NL: 'Nederland', BE: 'België', DE: 'Duitsland' },
+      deliveryNL: '3–5 werkdagen', deliveryBEDE: '3–7 werkdagen',
+      items: n => `${n} ${n === 1 ? 'artikel' : 'artikelen'}`,
+      openBag: n => `Winkelmand openen, ${n} ${n === 1 ? 'artikel' : 'artikelen'}`,
+      closePanel: 'Venster sluiten',
+      quantityFor: name => `Aantal voor ${name}`,
+      decrease: name => `Aantal van ${name} verlagen`,
+      increase: name => `Aantal van ${name} verhogen`,
+      addToBag: 'In winkelmand',
+      shipTo: 'Verzenden naar',
+      qty: 'Aantal',
+      removeLabel: name => `${name} uit je winkelmand verwijderen`,
+      remove: 'Verwijderen',
+      checkoutTitle: 'Afrekenen (voorbeeld)',
+      bagTitle: 'Je winkelmand',
+      empty: 'Je winkelmand is leeg.',
+      explore: 'Bekijk de collectie',
+      previewNote: 'Dit is een besloten voorbeeld van de winkel. Betalen en bezorgopties zijn beschikbaar zodra de winkel opengaat.',
+      backToBag: 'Terug naar winkelmand',
+      previewCheckout: 'Naar afrekenen (voorbeeld)',
+      linesLabel: 'Producten in winkelmand',
+      subtotal: 'Subtotaal',
+      shipping: 'Verzendkosten',
+      free: 'Gratis',
+      total: 'Totaal',
+      inclVat: 'incl. btw',
+      freeShippingHint: amount => `Nog ${amount} tot gratis verzending.`,
+      continueShopping: 'Verder winkelen',
+      added: name => `${name} is toegevoegd aan je winkelmand.`,
+      maximum: 'Je winkelmand bevat al het maximale aantal van dit artikel.',
+      removed: name => `${name} verwijderd.`,
+      shippingTo: (place, cost) => `Verzending naar ${place}: ${cost || 'gratis'}.`
+    },
+    de: {
+      products: {
+        spray: {
+          name: 'Magnesiumspray', alt: 'Dusk & Co. Magnesiumspray in einer bernsteinfarbenen Glasflasche',
+          introduction: 'Zechstein-Magnesiumchlorid und niederländisches Quellwasser, von Hand in eine dunkle Glasflasche abgefüllt. Ein unparfümiertes Körperspray für deinen Nachttisch.',
+          details: [
+            ['Inhaltsstoffe', 'Aqua, Magnesium Chloride. Hergestellt mit niederländischem Quellwasser und Zechstein-Magnesiumchlorid. Parfümfrei.'],
+            ['Anwendung', 'Auf die Fußsohlen oder Beine sprühen und sanft einmassieren. 5–10 Sprühstöße pro Anwendung. Das Spray trocknen lassen, bevor du Socken anziehst.'],
+            ['Gut zu wissen', 'Nur zur äußerlichen Anwendung. Kontakt mit den Augen, verletzter oder gereizter Haut und frisch rasierten Stellen vermeiden. Ein leichtes Kribbeln ist möglich. Fühlt sich deine Haut unangenehm an, mit Wasser abspülen. Außerhalb der Reichweite von Kindern aufbewahren.'],
+            ['Verantwortliche Person', responsible.de]
+          ]
+        },
+        flakes: {
+          name: 'Magnesium-Badeflocken', alt: 'Dusk & Co. Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
+          introduction: 'Mineralflocken aus der Zechstein-Formation in den Niederlanden. Löse sie in einem warmen Bad auf oder fülle eine Schüssel für ein abendliches Fußbad.',
+          details: [
+            ['Inhaltsstoffe', 'Magnesium Chloride. Zechstein-Magnesiumchlorid-Flocken.'],
+            ['Anwendung', '250–500 g in ein warmes Vollbad oder 50–100 g in ein Fußbad geben. Umrühren, bis sich die Flocken aufgelöst haben, und 20–30 Minuten baden.'],
+            ['Aufbewahrung & Hinweise', 'Beutel wieder verschließen und trocken lagern. Nur zur äußerlichen Anwendung. In einer normalen Badewanne oder Schüssel verwenden. Die Salze können Metallteile in elektrischen Fußbädern und Whirlpools angreifen. Außerhalb der Reichweite von Kindern aufbewahren.'],
+            ['Verantwortliche Person', responsible.de]
+          ]
+        },
+        set: {
+          name: 'The Evening Set', size: 'Spray 100 ml + Badeflocken 1 kg', alt: 'Dusk & Co. Magnesiumspray und Magnesium-Badeflocken',
+          introduction: 'Das Magnesiumspray für deinen Nachttisch und die Badeflocken für dein Bad, zusammen in einem Set.',
+          details: [['Verantwortliche Person', responsible.de]]
+        }
+      },
+      countries: { NL: 'Niederlande', BE: 'Belgien', DE: 'Deutschland' },
+      deliveryNL: '3–5 Werktage', deliveryBEDE: '3–7 Werktage',
+      items: n => `${n} Artikel`,
+      openBag: n => `Warenkorb öffnen, ${n} Artikel`,
+      closePanel: 'Fenster schließen',
+      quantityFor: name => `Menge für ${name}`,
+      decrease: name => `Menge von ${name} verringern`,
+      increase: name => `Menge von ${name} erhöhen`,
+      addToBag: 'In den Warenkorb',
+      shipTo: 'Lieferung nach',
+      qty: 'Menge',
+      removeLabel: name => `${name} aus dem Warenkorb entfernen`,
+      remove: 'Entfernen',
+      checkoutTitle: 'Kasse (Vorschau)',
+      bagTitle: 'Dein Warenkorb',
+      empty: 'Dein Warenkorb ist leer.',
+      explore: 'Zur Kollektion',
+      previewNote: 'Dies ist eine private Vorschau des Shops. Zahlung und Versandoptionen sind verfügbar, sobald der Shop öffnet.',
+      backToBag: 'Zurück zum Warenkorb',
+      previewCheckout: 'Zur Kasse (Vorschau)',
+      linesLabel: 'Produkte im Warenkorb',
+      subtotal: 'Zwischensumme',
+      shipping: 'Versandkosten',
+      free: 'Kostenlos',
+      total: 'Gesamt',
+      inclVat: 'inkl. MwSt.',
+      freeShippingHint: amount => `Noch ${amount} bis zum kostenlosen Versand.`,
+      continueShopping: 'Weiter einkaufen',
+      added: name => `${name} wurde in den Warenkorb gelegt.`,
+      maximum: 'Dein Warenkorb enthält bereits die Höchstmenge dieses Artikels.',
+      removed: name => `${name} entfernt.`,
+      shippingTo: (place, cost) => `Versand nach ${place}: ${cost || 'kostenlos'}.`
+    }
+  };
+  const text = translations[lang];
+
   function initialiseShop() {
     const stock = {
-      spray: {
-        name: 'Magnesium Spray', size: '100 ml', price: 1995,
-        image: 'assets/spray.webp', alt: 'Dusk & Co. magnesium spray in an amber glass bottle',
-        introduction: 'Zechstein magnesium chloride and Dutch spring water, hand-filled in a dark glass bottle. An unscented body spray to keep by your bedside.',
-        details: [
-          ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and Zechstein magnesium chloride. Fragrance-free.'],
-          ['How to use', 'Spray onto the soles of your feet or your legs and gently massage in. Use 5–10 sprays per application. Let the spray dry before putting on socks.'],
-          ['Things to know', 'For external use. Avoid eyes, broken or irritated skin, and freshly shaved areas. You may notice a tingling sensation. If your skin feels uncomfortable, rinse with water. Keep out of reach of children.']
-          ,['Responsible person', 'Building Healthy Bodies B.V., De Lelie 4, 0002, 4322 NP Scharendijke, the Netherlands.']
-        ]
-      },
-      flakes: {
-        name: 'Magnesium Bath Flakes', size: '1 kg', price: 2495,
-        image: 'assets/flakes.webp', alt: 'Dusk & Co. magnesium bath flakes in a resealable pouch',
-        introduction: 'Mineral flakes from the Zechstein formation in the Netherlands. Dissolve them in a warm bath or fill a basin for an evening foot soak.',
-        details: [
-          ['Ingredients', 'Magnesium Chloride. Zechstein magnesium chloride flakes.'],
-          ['How to use', 'Add 250–500 g to a warm bath, or 50–100 g to a foot bath. Swirl to dissolve the flakes, then soak for 20–30 minutes.'],
-          ['Care & storage', 'Reseal the pouch and store in a dry place. For external use. Use in a regular bath or basin. The salts can affect metal parts in electric foot baths and whirlpools. Keep out of reach of children.']
-          ,['Responsible person', 'Building Healthy Bodies B.V., De Lelie 4, 0002, 4322 NP Scharendijke, the Netherlands.']
-        ]
-      }
+      spray: { size: '100 ml', price: 1995, image: assetUrl('assets/spray.webp'), ...text.products.spray },
+      flakes: { size: '1 kg', price: 2495, image: assetUrl('assets/flakes.webp'), ...text.products.flakes },
+      // Bundle: its own product with its own price (separately €44.90). Not part of the product pop-up routes.
+      set: { price: 3995, image: assetUrl('assets/spray.webp'), ...text.products.set }
     };
     const productIds = Object.keys(stock);
-    const money = cents => '€' + (cents / 100).toFixed(2);
+    const currency = new Intl.NumberFormat(locale, {style: 'currency', currency: 'EUR'});
+    const money = cents => currency.format(cents / 100);
     const storageKey = 'dusk-co-bag-v1';
     const routes = ['product-spray', 'product-flakes', 'bag', 'checkout-preview'];
     let previousFocus;
@@ -65,7 +248,7 @@
       const total = productIds.reduce((sum, id) => sum + (cart[id] || 0), 0);
       document.querySelectorAll('[data-bag-count]').forEach(el => { el.textContent = total; });
       document.querySelectorAll('[data-bag]').forEach(el => {
-        el.setAttribute('aria-label', `Open bag, ${total} ${total === 1 ? 'item' : 'items'}`);
+        el.setAttribute('aria-label', text.openBag(total));
         el.setAttribute('aria-haspopup', 'dialog');
       });
     }
@@ -84,13 +267,13 @@
       return after - before;
     }
 
-    const closeButton = '<button type="button" class="dusk-shop-close" data-shop-close aria-label="Close panel"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>';
+    const closeButton = `<button type="button" class="dusk-shop-close" data-shop-close aria-label="${text.closePanel}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>`;
 
     function stepper(value, kind, name) {
-      return `<div class="dusk-shop-stepper" role="group" aria-label="Quantity for ${name}">
-        <button type="button" data-shop-step="-1" data-step-kind="${kind}" aria-label="Decrease quantity of ${name}" ${value <= 1 ? 'disabled' : ''}>−</button>
+      return `<div class="dusk-shop-stepper" role="group" aria-label="${text.quantityFor(name)}">
+        <button type="button" data-shop-step="-1" data-step-kind="${kind}" aria-label="${text.decrease(name)}" ${value <= 1 ? 'disabled' : ''}>−</button>
         <span aria-live="polite" aria-atomic="true">${value}</span>
-        <button type="button" data-shop-step="1" data-step-kind="${kind}" aria-label="Increase quantity of ${name}" ${value >= 99 ? 'disabled' : ''}>+</button></div>`;
+        <button type="button" data-shop-step="1" data-step-kind="${kind}" aria-label="${text.increase(name)}" ${value >= 99 ? 'disabled' : ''}>+</button></div>`;
     }
 
     function renderProduct(id) {
@@ -104,16 +287,16 @@
           <p class="dusk-shop-kicker">Dusk &amp; Co. · ${item.size}</p>
           <h2 id="dusk-shop-title" tabindex="-1">${item.name}</h2>
           <p class="dusk-shop-price">${money(item.price)}</p><p class="dusk-shop-copy">${item.introduction}</p>
-          <div class="dusk-shop-product-actions">${stepper(productQuantity, 'product', item.name)}<button type="button" class="dusk-shop-primary" data-add-selected="${id}">Add to bag</button></div>
+          <div class="dusk-shop-product-actions">${stepper(productQuantity, 'product', item.name)}<button type="button" class="dusk-shop-primary" data-add-selected="${id}">${text.addToBag}</button></div>
           <div class="dusk-shop-accordion">${accordions}</div>
         </div></div>`;
     }
 
     const countryKey = 'dusk-co-country-v1';
     const shippingRates = {
-      NL: { name: 'Netherlands', cost: 695, freeFrom: 3500, delivery: '3–5 working days' },
-      BE: { name: 'Belgium', cost: 995, freeFrom: 4995, delivery: '3–7 working days' },
-      DE: { name: 'Germany', cost: 995, freeFrom: 4995, delivery: '3–7 working days' }
+      NL: { name: text.countries.NL, cost: 695, freeFrom: 3500, delivery: text.deliveryNL },
+      BE: { name: text.countries.BE, cost: 995, freeFrom: 4995, delivery: text.deliveryBEDE },
+      DE: { name: text.countries.DE, cost: 995, freeFrom: 4995, delivery: text.deliveryBEDE }
     };
     let country = readCountry();
 
@@ -144,7 +327,7 @@
     function countryPicker() {
       const options = Object.entries(shippingRates).map(([code, rate]) =>
         `<option value="${code}"${code === country ? ' selected' : ''}>${rate.name}</option>`).join('');
-      return `<div class="dusk-shop-country"><label for="dusk-shop-country">Ship to</label>
+      return `<div class="dusk-shop-country"><label for="dusk-shop-country">${text.shipTo}</label>
         <select id="dusk-shop-country" data-shop-country>${options}</select></div>`;
     }
 
@@ -158,10 +341,10 @@
         return `<li class="dusk-shop-line">
           <img src="${item.image}" alt="" width="74" height="94">
           <div class="dusk-shop-line-info"><h3>${item.name}</h3>
-          <p>${item.size}${review ? ' · Qty ' + cart[id] : ''}</p>
+          <p>${item.size}${review ? ` · ${text.qty} ${cart[id]}` : ''}</p>
           ${review ? '' : stepper(cart[id], id, item.name)}</div>
           <div class="dusk-shop-line-end"><span>${money(item.price * cart[id])}</span>
-          ${review ? '' : `<button type="button" class="dusk-shop-text" data-shop-remove="${id}" aria-label="Remove ${item.name} from your bag">Remove</button>`}</div>
+          ${review ? '' : `<button type="button" class="dusk-shop-text" data-shop-remove="${id}" aria-label="${text.removeLabel(item.name)}">${text.remove}</button>`}</div>
         </li>`;
       }).join('');
     }
@@ -169,25 +352,25 @@
     function renderBag(review = false) {
       dialog.dataset.panel = 'bag';
       const hasItems = productIds.some(id => cart[id]);
-      const title = review && hasItems ? 'Checkout preview' : 'Your bag';
+      const title = review && hasItems ? text.checkoutTitle : text.bagTitle;
       const count = productIds.reduce((sum, id) => sum + (cart[id] || 0), 0);
       const start = `${closeButton}<div class="dusk-shop-bag"><header class="dusk-shop-bag-header">
         <p class="dusk-shop-kicker">Dusk &amp; Co.</p><h2 id="dusk-shop-title" tabindex="-1">${title}</h2></header>`;
       if (!hasItems) {
-        dialog.innerHTML = `${start}<div class="dusk-shop-empty"><p>Your bag is empty.</p><button class="dusk-shop-primary" type="button" data-shop-browse>Explore the collection</button></div></div>`;
+        dialog.innerHTML = `${start}<div class="dusk-shop-empty"><p>${text.empty}</p><button class="dusk-shop-primary" type="button" data-shop-browse>${text.explore}</button></div></div>`;
         return;
       }
       const update = !review && justAdded ? `<p class="dusk-shop-added" role="status">${justAdded}</p>` : '';
-      const info = review ? '<p class="dusk-shop-preview-note">This is a private shop preview. Payments and delivery options will be available when the shop opens.</p>' : '';
+      const info = review ? `<p class="dusk-shop-preview-note">${text.previewNote}</p>` : '';
       const action = review
-        ? '<button type="button" class="dusk-shop-primary" data-shop-view="bag">Back to bag</button>'
-        : '<button type="button" class="dusk-shop-primary" data-shop-view="checkout-preview">Preview checkout</button>';
-      dialog.innerHTML = `${start}${update}${info}<ul class="dusk-shop-lines" aria-label="Products in bag">${cartItems(review)}</ul>
-        <div class="dusk-shop-totals">${review ? '' : countryPicker()}<p><span>Subtotal <small>(${count} ${count === 1 ? 'item' : 'items'})</small></span><strong>${money(totalCost())}</strong></p>
-        <p><span>Shipping <small>(${shippingLabel()})</small></span><strong>${shippingCost() ? money(shippingCost()) : 'Free'}</strong></p>
-        <p><span>Total <small>(incl. VAT)</small></span><strong>${money(totalCost() + shippingCost())}</strong></p>
-        ${shippingCost() ? `<p class="dusk-shop-preview-note">Add ${money(shippingRates[country].freeFrom - totalCost())} more for free shipping.</p>` : ''}${action}
-        ${review ? '' : '<button type="button" class="dusk-shop-subtle" data-shop-browse>Continue shopping</button>'}</div></div>`;
+        ? `<button type="button" class="dusk-shop-primary" data-shop-view="bag">${text.backToBag}</button>`
+        : `<button type="button" class="dusk-shop-primary" data-shop-view="checkout-preview">${text.previewCheckout}</button>`;
+      dialog.innerHTML = `${start}${update}${info}<ul class="dusk-shop-lines" aria-label="${text.linesLabel}">${cartItems(review)}</ul>
+        <div class="dusk-shop-totals">${review ? '' : countryPicker()}<p><span>${text.subtotal} <small>(${text.items(count)})</small></span><strong>${money(totalCost())}</strong></p>
+        <p><span>${text.shipping} <small>(${shippingLabel()})</small></span><strong>${shippingCost() ? money(shippingCost()) : text.free}</strong></p>
+        <p><span>${text.total} <small>(${text.inclVat})</small></span><strong>${money(totalCost() + shippingCost())}</strong></p>
+        ${shippingCost() ? `<p class="dusk-shop-preview-note">${text.freeShippingHint(money(shippingRates[country].freeFrom - totalCost()))}</p>` : ''}${action}
+        ${review ? '' : `<button type="button" class="dusk-shop-subtle" data-shop-browse>${text.continueShopping}</button>`}</div></div>`;
     }
 
     function focusTitle() {
@@ -247,7 +430,7 @@
     function add(id, quantity) {
       if (!Object.hasOwn(stock, id)) return;
       const added = updateCount(id, quantity);
-      justAdded = added ? `${stock[id].name} added to your bag.` : 'Your bag already holds the maximum quantity for this item.';
+      justAdded = added ? text.added(stock[id].name) : text.maximum;
       go('bag');
     }
 
@@ -277,7 +460,7 @@
       if (button.dataset.shopRemove) {
         const id = button.dataset.shopRemove;
         updateCount(id, null); justAdded = ''; renderBag();
-        announcement.textContent = stock[id].name + ' removed.';
+        announcement.textContent = text.removed(stock[id].name);
         focusTitle();
         return;
       }
@@ -305,7 +488,7 @@
       justAdded = '';
       renderBag(view === 'checkout-preview');
       dialog.querySelector('[data-shop-country]')?.focus({preventScroll: true});
-      announcement.textContent = `Shipping to ${shippingRates[country].name}: ${shippingCost() ? money(shippingCost()) : 'free'}.`;
+      announcement.textContent = text.shippingTo(shippingRates[country].name, shippingCost() ? money(shippingCost()) : '');
     });
 
     dialog.addEventListener('cancel', event => { event.preventDefault(); closeShop(false); });
