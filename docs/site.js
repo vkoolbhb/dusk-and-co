@@ -9,7 +9,7 @@ const siteText = {
     rituals: {
       bath: { description: 'Run a warm bath. Scatter the flakes into the water and swirl until they dissolve. Just here for a foot soak? A basin works beautifully, too.', link: 'Explore the bath flakes',
         alt: 'Hands scattering magnesium flakes over a warm bath', title: 'The bath ritual', button: 'Watch the bath ritual' },
-      bedside: { description: 'Take a seat for a moment. Spray onto the soles of your feet and gently rub it in. Give your skin a moment to dry before putting on your socks.', link: 'Explore the body spray',
+      bedside: { description: 'Take a seat for a moment. Spray onto the soles of your feet and gently rub it in. Let it absorb for a moment before putting on your socks.', link: 'Explore the body spray',
         alt: 'A magnesium spray bottle on a lamplit bedside table', title: 'The bedside ritual', button: 'Watch the spray ritual' }
     }
   },
@@ -18,7 +18,7 @@ const siteText = {
     rituals: {
       bath: { description: 'Laat een warm bad vollopen. Strooi de vlokken in het water en roer tot ze zijn opgelost. Liever alleen een voetenbad? Een teiltje werkt ook prachtig.', link: 'Ontdek de badvlokken',
         alt: 'Handen strooien magnesiumvlokken over een warm bad', title: 'Het badritueel', button: 'Bekijk het badritueel' },
-      bedside: { description: 'Neem even plaats. Spray op je voetzolen en wrijf het zachtjes in. Laat je huid even drogen voordat je je sokken aantrekt.', link: 'Ontdek de bodyspray',
+      bedside: { description: 'Neem even plaats. Spray op je voetzolen en wrijf het zachtjes in. Laat het even intrekken voordat je je sokken aantrekt.', link: 'Ontdek de bodyspray',
         alt: 'Een fles magnesiumspray op een nachtkastje in het lamplicht', title: 'Het ritueel aan de bedrand', button: 'Bekijk het sprayritueel' }
     }
   },
@@ -27,7 +27,7 @@ const siteText = {
     rituals: {
       bath: { description: 'Lass dir ein warmes Bad ein. Streue die Flocken ins Wasser und rühre, bis sie sich aufgelöst haben. Lieber nur ein Fußbad? Eine Schüssel tut es auch wunderbar.', link: 'Entdecke die Badeflocken',
         alt: 'Hände streuen Magnesiumflocken über ein warmes Bad', title: 'Das Badritual', button: 'Badritual ansehen' },
-      bedside: { description: 'Setz dich einen Moment hin. Sprüh das Spray auf deine Fußsohlen und reib es sanft ein. Lass deine Haut kurz trocknen, bevor du Socken anziehst.', link: 'Entdecke das Körperspray',
+      bedside: { description: 'Setz dich einen Moment hin. Sprüh das Spray auf deine Fußsohlen und reib es sanft ein. Lass es kurz einziehen, bevor du Socken anziehst.', link: 'Entdecke das Körperspray',
         alt: 'Eine Flasche Magnesiumspray auf einem Nachttisch im Lampenlicht', title: 'Das Ritual am Bett', button: 'Sprayritual ansehen' }
     }
   }
