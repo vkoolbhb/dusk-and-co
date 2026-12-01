@@ -1,0 +1,36 @@
+/* Dusk & Co. etiketten: gedeelde stijl.
+   Maten in mm, lettergroottes in pt (1 pt = 0,3528 mm).
+   Afloop (bleed) = 3 mm rondom; veilige zone = 3 mm binnen de snijlijn (6 mm vanaf de documentrand). */
+
+@font-face{font-family:'Dusk Serif';src:url('fonts/LiberationSerif-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'Dusk Serif';src:url('fonts/LiberationSerif-Italic.ttf') format('truetype');font-weight:400;font-style:italic}
+@font-face{font-family:'Dusk Sans';src:url('fonts/LiberationSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'Dusk Sans';src:url('fonts/LiberationSans-Bold.ttf') format('truetype');font-weight:700;font-style:normal}
+
+:root{
+  --paper:#fbf8f3; --ink:#36232d; --plum:#38212e; --amber:#b97525; --amber-soft:#e9c997; --line:#d9cfc9;
+  --serif:'Dusk Serif',Georgia,'Times New Roman',serif;
+  --sans:'Dusk Sans',Arial,Helvetica,sans-serif;
+  --bleed:3mm; --safe:3mm;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper)}
+body{font-family:var(--sans);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+/* Het document = eindformaat + 2 x afloop */
+.sheet{position:relative;overflow:hidden;background:var(--paper);width:var(--doc-w);height:var(--doc-h)}
+
+/* Hulplijnen: alleen zichtbaar in de proef (class "proef" op body). Nooit in de pdf. */
+.guide{display:none;position:absolute;pointer-events:none;z-index:50}
+.proef .guide{display:block}
+.guide.trim{inset:var(--bleed);border:.1mm solid #e0007a}
+.guide.safe{inset:calc(var(--bleed) + var(--safe));border:.1mm dashed #0091d4}
+.guide.fold{top:0;bottom:0;border-left:.1mm dotted #0091d4}
+
+.brand{font-family:var(--serif);letter-spacing:-.06em;line-height:1;color:var(--plum)}
+.brand span{font-style:italic;font-size:.84em}
+.pname{font-family:var(--serif);font-weight:400;color:var(--plum);line-height:1.05;letter-spacing:-.02em}
+.rule{display:block;height:.25mm;background:var(--amber)}
+.lang{font-weight:700;color:var(--plum);letter-spacing:.04em}
+b{font-weight:700}
+.lot-box{border:.2mm solid var(--plum);background:#fff}

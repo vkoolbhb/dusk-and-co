@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Etiket Dusk &amp; Co. Magnesium Spray 100 ml (140 × 45 mm + 3 mm afloop)</title>
+<link rel="stylesheet" href="etiket.css">
+<style>
+  /* Document 146 x 51 mm = eindformaat 140 x 45 mm + 3 mm afloop rondom */
+  @page{size:146mm 51mm;margin:0}
+  :root{--doc-w:146mm;--doc-h:51mm}
+
+  /* Voorpaneel: snijmaat 0-40 mm (document 3-43 mm). Infopaneel: snijmaat 40-140 mm. */
+  .front{position:absolute;left:6mm;top:6mm;width:34mm;height:39mm;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .front .moon{width:7mm;height:7mm;display:block}
+  .front .brand{font-size:14pt;margin-top:1.3mm}
+  .front .rule{width:9mm;margin:1.4mm auto 1.4mm}
+  .front .pname{font-size:11pt}
+  .front .func{font-size:6.5pt;letter-spacing:.14em;text-transform:uppercase;margin-top:.9mm;font-weight:700}
+  .front .func-tr{font-size:5.5pt;margin-top:.5mm;line-height:1.15}
+  .front .qty{font-size:9pt;font-weight:700;margin-top:1.3mm;letter-spacing:.02em;display:flex;align-items:center;gap:.9mm;line-height:1}
+  .estimated{width:2.9mm;height:3mm;display:block}
+  .front .extra{font-size:5.5pt;margin-top:1.1mm;line-height:1.15;color:var(--ink)}
+
+  .divider{position:absolute;left:43mm;top:7mm;height:37mm;width:.25mm;background:var(--amber-soft)}
+
+  .info{position:absolute;left:44.5mm;top:6mm;width:95.5mm;height:39mm;display:flex;flex-direction:column}
+  .langs{display:flex;flex-direction:column;gap:.75mm}
+  .lrow{display:grid;grid-template-columns:4.2mm 1fr;font-size:6pt;line-height:1.13}
+  .lrow .lang{font-size:6pt}
+  .lrow p{text-align:left}
+
+  .strip{margin-top:auto;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:2.2mm;
+    border-top:.2mm solid var(--line);padding-top:.8mm}
+  .pao{width:7mm;height:7mm;display:block}
+  .lot{display:flex;align-items:center;gap:1mm;font-size:6pt;font-weight:700;color:var(--plum)}
+  .lot-box{width:18mm;height:4mm}
+  .legal{font-size:5.5pt;line-height:1.15}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <section class="front" aria-label="Voorpaneel">
+    <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg -->
+    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect width="64" height="64" rx="14" fill="#37232e"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
+    <p class="brand">dusk <span>&amp;</span> co.</p>
+    <span class="rule" aria-hidden="true"></span>
+    <h1 class="pname">Magnesium Spray</h1>
+    <p class="func">Body spray</p>
+    <p class="func-tr"><span lang="nl">Lichaamsspray</span> · <span lang="de">Körperspray</span><br><span lang="fr">Spray corporel</span></p>
+    <p class="qty"><span>100 ml</span><!-- ℮-teken (geschatte hoeveelheid), getekend; minimaal 3 mm hoog -->
+      <svg class="estimated" viewBox="0 0 100 104" role="img" aria-label="℮"><path d="M6 52 H94 M94 52 A44 44 0 0 0 6 52 A44 44 0 0 0 82 83" fill="none" stroke="#36232d" stroke-width="9"/></svg></p>
+    <p class="extra">Made in the Netherlands<br>Fragrance-free</p>
+  </section>
+
+  <span class="divider" aria-hidden="true"></span>
+
+  <section class="info" aria-label="Informatie" data-check="infopaneel">
+    <div class="langs">
+      <div class="lrow" lang="nl"><span class="lang">NL</span>
+        <p><b>Gebruik:</b> spray 5–10 keer op je voetzolen of benen, masseer zachtjes in en laat drogen. <b>Waarschuwingen:</b> alleen voor uitwendig gebruik. Vermijd contact met de ogen, beschadigde of geïrriteerde huid en pas geschoren huid. Een licht tintelend gevoel is mogelijk; spoel bij ongemak af met water. Buiten bereik van kinderen bewaren.</p></div>
+      <div class="lrow" lang="de"><span class="lang">DE</span>
+        <p><b>Anwendung:</b> 5–10 Mal auf die Fußsohlen oder Beine sprühen, sanft einmassieren und trocknen lassen. <b>Warnhinweise:</b> nur zur äußerlichen Anwendung. Kontakt mit den Augen, verletzter oder gereizter Haut und frisch rasierter Haut vermeiden. Ein leichtes Kribbeln ist möglich; bei Unbehagen mit Wasser abspülen. Außerhalb der Reichweite von Kindern aufbewahren.</p></div>
+      <div class="lrow" lang="fr"><span class="lang">FR</span>
+        <p><b>Utilisation&nbsp;:</b> vaporiser 5 à 10 fois sur la plante des pieds ou les jambes, masser doucement et laisser sécher. <b>Précautions&nbsp;:</b> usage externe uniquement. Éviter le contact avec les yeux, la peau lésée ou irritée et la peau fraîchement rasée. Un léger picotement est possible&nbsp;; en cas d’inconfort, rincer à l’eau. Tenir hors de portée des enfants.</p></div>
+    </div>
+
+    <div class="strip">
+      <!-- PAO-symbool (open potje met schuin deksel), 12 maanden na opening -->
+      <svg class="pao" viewBox="0 0 44 44" role="img" aria-label="Period after opening: 12 months">
+        <g fill="none" stroke="#38212e" stroke-width="2.2" stroke-linejoin="round">
+          <path d="M6 6.5 L32 1.3 L33.1 6.3 L7.1 11.5 Z"/>
+          <path d="M2 17 H42 V21 H2 Z"/>
+          <path d="M4 21 L5.8 39.5 Q6.1 42 8.6 42 H35.4 Q37.9 42 38.2 39.5 L40 21"/>
+        </g>
+        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#38212e">12M</text>
+      </svg>
+      <div class="lot"><span>LOT:</span><span class="lot-box" aria-label="Vak voor batchnummer"></span></div>
+      <p class="legal"><b>Ingredients:</b> AQUA, MAGNESIUM CHLORIDE<br>
+        Building Healthy Bodies B.V., De Lelie 4, 0002,<br>
+        4322 NP Scharendijke, NL · vragen@teambhb.nl</p>
+    </div>
+  </section>
+
+  <!-- Hulplijnen voor de proef -->
+  <div class="guide trim"></div>
+  <div class="guide safe"></div>
+  <div class="guide fold" style="left:43mm"></div>
+</div>
+</body>
+</html>
