@@ -81,7 +81,7 @@ Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
 | 1 | Repost carrousel | 3 stappen / 3 Schritte | — |
-| 2 | Effen pruim | Hoe vaak spray je? / Wie oft sprühst du? | **Quiz:** 1–2 keer / **3–5 keer** (juist) / 30 keer |
+| 2 | Effen pruim | Hoeveel sprays gebruik je? / Wie viele Sprühstöße nimmst du? | **Quiz:** 1–2 keer / **3–5 keer** (juist) / 30 keer |
 | 3 | Telefoonfoto fles op nachtkastje | Waar staat jouw fles? / Wo steht deine Flasche? | **Poll:** "Nachtkastje / Nachttisch" vs "Badkamer / Badezimmer" |
 | 4 | spray.webp | €19,95 | **Link-sticker** "Shop de spray" → `vkoolbhb.github.io/dusk-and-co` |
 

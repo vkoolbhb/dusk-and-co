@@ -466,7 +466,7 @@ const storiesW2 = () => {
   // 14 dec
   let day = '2026-12-14', s = [];
   s.push({ f: addStory(day, 1, { nl: '3 stappen', de: '3 Schritte', card: { src: 'media:2026-12-14_ma_post-1.jpg', ratio: '4/5' } }), sticker: null, opm: REPOST });
-  s.push({ f: addStory(day, 2, { nl: 'Hoe vaak spray je?', de: 'Wie oft sprühst du?', moon: true, sticker: 'quiz' }), sticker: stickerInfo('quiz', { opties: ['1–2 keer', '3–5 keer', '30 keer'], juist: '3–5 keer' }) });
+  s.push({ f: addStory(day, 2, { nl: 'Hoeveel sprays gebruik je?', de: 'Wie viele Sprühstöße nimmst du?', moon: true, sticker: 'quiz' }), sticker: stickerInfo('quiz', { opties: ['1–2 keer', '3–5 keer', '30 keer'], juist: '3–5 keer' }) });
   s.push({ f: addStory(day, 3, { nl: 'Waar staat jouw fles?', de: 'Wo steht deine Flasche?', photo: { src: 'bron:hero-fles.jpg', fx: 85, fy: 40, z: 1.05 }, sticker: 'poll' }), sticker: stickerInfo('poll', { opties: ['Nachtkastje / Nachttisch', 'Badkamer / Badezimmer'] }), opm: 'Plan: telefoonfoto fles op nachtkastje. Nu: uitsnede hero.webp. ' + AI });
   s.push({ f: addStory(day, 4, { nl: '€19,95', de: '', ns: 96, photo: { src: 'spray.webp', fx: 50, fy: 50 }, sticker: 'link' }), sticker: stickerInfo('link', { tekst: 'Shop de spray', url: SHOP }) });
   pushStories(day, 'maandag', s);
