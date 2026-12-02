@@ -4,7 +4,7 @@
 > geschreven als **"Plans Changed"** (bijv. onder het logo en in de bio). Vervangt de werknaam
 > "Dusk & Co." overal (site, etiket, Instagram, content). Schrijfwijze logo: `PLNS CHNGD`.
 > Domeinen plnschngd.com/.nl/.eu/.de waren vrij op 2 dec 2026 (eigenaar registreert);
-> Instagram: @plnschngd (eigenaar claimt; huidige account @duskandcoeu wordt hernoemd).
+> Instagram: @plnschngd (account hernoemd door eigenaar op 2 dec 2026; voorheen @duskandcoeu).
 > Merkcheck (TMview/BOIP, klasse 3) nog doen. CPNP-melding en etiket onder deze naam.
 > Verkoper blijft: Made and sold by Building Healthy Bodies B.V.
 
