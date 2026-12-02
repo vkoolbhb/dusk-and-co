@@ -9,26 +9,33 @@
   @page{size:106mm 106mm;margin:0}
   :root{--doc-w:106mm;--doc-h:106mm}
 
-  .back{position:absolute;left:6mm;top:6mm;width:94mm;height:94mm;padding:0 .5mm;display:flex;flex-direction:column}
-  .title{display:flex;justify-content:space-between;align-items:baseline;padding-top:.6mm;border-bottom:.25mm solid var(--amber-soft);padding-bottom:1.4mm}
-  .title .brand{font-size:13pt}
-  .title .pname{font-size:9.5pt}
-  .inci{font-size:7pt;margin-top:2mm}
-  .langs{display:flex;flex-direction:column;gap:2.2mm;margin-top:2.6mm}
-  .lrow{display:grid;grid-template-columns:5.5mm 1fr;font-size:7pt;line-height:1.28}
-  .lrow .lang{font-size:7pt}
+  /* Kopbalk pruim, loopt door in de afloop (boven, links, rechts) */
+  .plum-block{left:0;top:0;width:106mm;height:17mm}
+  .title{position:absolute;left:6mm;top:6mm;width:94mm;height:8.5mm;padding:0 .5mm;display:flex;justify-content:space-between;align-items:center}
+  .title .brand{font-size:16pt}
+  .title .pname{font-size:11pt;line-height:1}
+  .title .pname .bar{display:inline-block;padding:.6mm 1.8mm .9mm}
+  .title .pname .unit{text-transform:none} /* eenheid blijft "kg" (geen hoofdletters) */
 
-  .strip{margin-top:auto;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:3.5mm;border-top:.2mm solid var(--line);padding-top:2mm}
+  .back{position:absolute;left:6mm;top:19mm;width:94mm;height:81mm;padding:0 .5mm;display:flex;flex-direction:column}
+  .inci{font-size:7pt}
+  .langs{display:flex;flex-direction:column;gap:1.9mm;margin-top:2.2mm}
+  .lrow{display:grid;grid-template-columns:5.5mm 1fr;font-size:7pt;line-height:1.28}
+  .lrow .lang{font-size:8.5pt;line-height:1.1;position:relative;top:.35mm}
+
+  .strip{margin-top:auto;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:3.5mm;border-top:.3mm solid var(--ink);padding-top:2mm}
   .pao{width:9mm;height:9mm;display:block}
-  .lot{display:flex;align-items:center;gap:1.2mm;font-size:7pt;font-weight:700;color:var(--plum)}
+  .lot{display:flex;align-items:center;gap:1.2mm;font-size:7pt;font-weight:700;color:var(--ink)}
   .lot-box{width:18mm;height:4mm}
   .legal{font-size:6.5pt;line-height:1.25}
 </style>
 </head>
 <body>
 <div class="sheet">
+  <div class="plum-block" aria-hidden="true"></div>
+  <div class="title on-plum"><p class="brand">dusk <span>&amp;</span> co.</p><p class="pname"><span class="bar">Magnesium Bath Flakes · <span class="unit">1 kg</span></span></p></div>
+
   <section class="back" aria-label="Achterkant" data-check="achterkant">
-    <div class="title"><p class="brand">dusk <span>&amp;</span> co.</p><p class="pname">Magnesium Bath Flakes · 1 kg</p></div>
     <p class="inci"><b>Ingredients:</b> MAGNESIUM CHLORIDE</p>
 
     <div class="langs">
@@ -43,12 +50,12 @@
     <div class="strip">
       <!-- PAO-symbool (open potje met schuin deksel), 12 maanden na opening -->
       <svg class="pao" viewBox="0 0 44 44" role="img" aria-label="Period after opening: 12 months">
-        <g fill="none" stroke="#38212e" stroke-width="2.2" stroke-linejoin="round">
+        <g fill="none" stroke="#16100f" stroke-width="2.2" stroke-linejoin="round">
           <path d="M6 6.5 L32 1.3 L33.1 6.3 L7.1 11.5 Z"/>
           <path d="M2 17 H42 V21 H2 Z"/>
           <path d="M4 21 L5.8 39.5 Q6.1 42 8.6 42 H35.4 Q37.9 42 38.2 39.5 L40 21"/>
         </g>
-        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#38212e">12M</text>
+        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#16100f">12M</text>
       </svg>
       <div class="lot"><span>LOT:</span><span class="lot-box" aria-label="Vak voor batchnummer"></span></div>
       <p class="legal">Building Healthy Bodies B.V.<br>De Lelie 4, 0002, 4322 NP Scharendijke, NL<br>vragen@teambhb.nl · Made in the Netherlands</p>

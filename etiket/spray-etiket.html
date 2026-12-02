@@ -10,30 +10,36 @@
   :root{--doc-w:146mm;--doc-h:51mm}
 
   /* Voorpaneel: snijmaat 0-40 mm (document 3-43 mm). Infopaneel: snijmaat 40-140 mm. */
-  .front{position:absolute;left:6mm;top:6mm;width:34mm;height:39mm;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-  .front .moon{width:7mm;height:7mm;display:block}
-  .front .brand{font-size:14pt;margin-top:1.3mm}
-  .front .rule{width:9mm;margin:1.4mm auto 1.4mm}
-  .front .pname{font-size:11pt}
-  .front .func{font-size:6.5pt;letter-spacing:.14em;text-transform:uppercase;margin-top:.9mm;font-weight:700}
-  .front .func-tr{font-size:5.5pt;margin-top:.5mm;line-height:1.15}
-  .front .qty{font-size:9pt;font-weight:700;margin-top:1.3mm;letter-spacing:.02em;display:flex;align-items:center;gap:.9mm;line-height:1}
-  .estimated{width:2.9mm;height:3mm;display:block}
-  .front .extra{font-size:5.5pt;margin-top:1.1mm;line-height:1.15;color:var(--ink)}
+  /* Pruim vlak bovenaan de voorkant, loopt door in de afloop (boven en links) tot de vouwlijn */
+  .plum-block{left:0;top:0;width:43mm;height:17.5mm}
+  .head{position:absolute;left:6mm;top:6mm;width:34mm;height:9mm;display:flex;align-items:center;justify-content:center;gap:1.6mm}
+  .head .moon{width:5.5mm;height:5.5mm;display:block}
+  .head .brand{font-size:14pt}
 
-  .divider{position:absolute;left:43mm;top:7mm;height:37mm;width:.25mm;background:var(--amber-soft)}
+  /* Witte balk met productnaam over de rand van het pruim vlak */
+  .front{position:absolute;left:6mm;top:15mm;width:34mm;height:30mm;
+    display:flex;flex-direction:column;align-items:center;text-align:center}
+  .front .pname{font-size:11.5pt;line-height:1;white-space:nowrap}
+  .front .pname .bar{display:inline-block;padding:.5mm 1.4mm .7mm;border:.3mm solid var(--ink)}
+  .front .func{font-size:7.5pt;letter-spacing:.12em;margin-top:1.4mm}
+  .front .func-tr{font-size:5.5pt;margin-top:.5mm;line-height:1.15}
+  .front .rule{width:8mm;margin:1.1mm auto 0}
+  .front .qty{font-family:var(--display);font-size:11pt;margin-top:1mm;letter-spacing:.03em;display:flex;align-items:center;gap:.9mm;line-height:1.05}
+  .estimated{width:2.9mm;height:3mm;display:block}
+  .front .extra{font-size:5.5pt;margin-top:1mm;line-height:1.15;color:var(--ink)}
+
+  .divider{position:absolute;left:43mm;top:17.5mm;height:27.5mm;width:.3mm;background:var(--ink)}
 
   .info{position:absolute;left:44.5mm;top:6mm;width:95.5mm;height:39mm;display:flex;flex-direction:column}
   .langs{display:flex;flex-direction:column;gap:.75mm}
   .lrow{display:grid;grid-template-columns:4.2mm 1fr;font-size:6pt;line-height:1.13}
-  .lrow .lang{font-size:6pt}
+  .lrow .lang{font-size:6pt;line-height:1.13;position:relative;top:.55mm} /* Anton heeft een hoge letterkop: iets omlaag zodat hij op de regel van de tekst staat */
   .lrow p{text-align:left}
 
   .strip{margin-top:auto;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:2.2mm;
-    border-top:.2mm solid var(--line);padding-top:.8mm}
+    border-top:.3mm solid var(--ink);padding-top:.8mm}
   .pao{width:7mm;height:7mm;display:block}
-  .lot{display:flex;align-items:center;gap:1mm;font-size:6pt;font-weight:700;color:var(--plum)}
+  .lot{display:flex;align-items:center;gap:1mm;font-size:6pt;font-weight:700;color:var(--ink)}
   .lot-box{width:18mm;height:4mm}
   .legal{font-size:5.5pt;line-height:1.15}
 </style>
@@ -41,16 +47,20 @@
 <body>
 <div class="sheet">
 
-  <section class="front" aria-label="Voorpaneel">
-    <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg -->
-    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect width="64" height="64" rx="14" fill="#37232e"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
+  <div class="plum-block" aria-hidden="true"></div>
+  <section class="head on-plum" aria-label="Merk">
+    <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg (met dunne rand zodat het op pruim zichtbaar blijft) -->
+    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
     <p class="brand">dusk <span>&amp;</span> co.</p>
-    <span class="rule" aria-hidden="true"></span>
-    <h1 class="pname">Magnesium Spray</h1>
-    <p class="func">Body spray</p>
+  </section>
+
+  <section class="front" aria-label="Voorpaneel">
+    <h1 class="pname"><span class="bar">Magnesium Spray</span></h1>
+    <p class="func display">Body spray</p>
     <p class="func-tr"><span lang="nl">Lichaamsspray</span> · <span lang="de">Körperspray</span><br><span lang="fr">Spray corporel</span></p>
+    <span class="rule" aria-hidden="true"></span>
     <p class="qty"><span>100 ml</span><!-- ℮-teken (geschatte hoeveelheid), getekend; minimaal 3 mm hoog -->
-      <svg class="estimated" viewBox="0 0 100 104" role="img" aria-label="℮"><path d="M6 52 H94 M94 52 A44 44 0 0 0 6 52 A44 44 0 0 0 82 83" fill="none" stroke="#36232d" stroke-width="9"/></svg></p>
+      <svg class="estimated" viewBox="0 0 100 104" role="img" aria-label="℮"><path d="M6 52 H94 M94 52 A44 44 0 0 0 6 52 A44 44 0 0 0 82 83" fill="none" stroke="#16100f" stroke-width="9"/></svg></p>
     <p class="extra">Made in the Netherlands<br>Fragrance-free</p>
   </section>
 
@@ -69,12 +79,12 @@
     <div class="strip">
       <!-- PAO-symbool (open potje met schuin deksel), 12 maanden na opening -->
       <svg class="pao" viewBox="0 0 44 44" role="img" aria-label="Period after opening: 12 months">
-        <g fill="none" stroke="#38212e" stroke-width="2.2" stroke-linejoin="round">
+        <g fill="none" stroke="#16100f" stroke-width="2.2" stroke-linejoin="round">
           <path d="M6 6.5 L32 1.3 L33.1 6.3 L7.1 11.5 Z"/>
           <path d="M2 17 H42 V21 H2 Z"/>
           <path d="M4 21 L5.8 39.5 Q6.1 42 8.6 42 H35.4 Q37.9 42 38.2 39.5 L40 21"/>
         </g>
-        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#38212e">12M</text>
+        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#16100f">12M</text>
       </svg>
       <div class="lot"><span>LOT:</span><span class="lot-box" aria-label="Vak voor batchnummer"></span></div>
       <p class="legal"><b>Ingredients:</b> AQUA, MAGNESIUM CHLORIDE<br>

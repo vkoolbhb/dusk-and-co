@@ -10,42 +10,49 @@
   :root{--doc-w:106mm;--doc-h:106mm}
 
   /* Bovenste deel pruim, loopt door in de afloop (boven, links, rechts) */
-  .top{position:absolute;left:0;top:0;width:106mm;height:52mm;background:var(--plum)}
-  .top-line{position:absolute;left:0;top:52mm;width:106mm;height:.6mm;background:var(--amber-soft)}
-  .head{position:absolute;left:6mm;top:6mm;width:94mm;height:43mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-  .head .moon{width:15mm;height:15mm;display:block}
-  .head .brand{font-size:30pt;margin-top:3mm;color:#f7eada}
+  .plum-block{left:0;top:0;width:106mm;height:47mm}
+  .head{position:absolute;left:6mm;top:6mm;width:94mm;height:33mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .head .moon{width:12mm;height:12mm;display:block}
+  .head .brand{font-size:32pt;margin-top:2.4mm}
 
-  .body{position:absolute;left:6mm;top:55.5mm;width:94mm;height:44.5mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-  .pname{font-size:19pt}
-  .rule{width:12mm;margin:2.4mm auto 2.2mm}
-  .func{font-size:8pt;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  /* Witte balk met productnaam, half over de rand van het pruim vlak */
+  .body{position:absolute;left:6mm;top:40mm;width:94mm;height:46mm;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .pname{font-size:25pt;line-height:1}
+  .pname .bar{display:inline-block;padding:1mm 3mm 1.4mm;border:.4mm solid var(--ink)}
+  .func{font-size:11pt;letter-spacing:.12em;margin-top:4.6mm}
   .func-tr{font-size:6.5pt;margin-top:.9mm}
-  .qty{font-size:15pt;font-weight:700;margin-top:3mm;display:flex;align-items:center;gap:1.4mm;line-height:1}
-  .estimated{width:4.3mm;height:4.5mm;display:block}
-  .extra{font-size:7pt;margin-top:2.6mm;line-height:1.3}
+  .rule{width:12mm;margin:3.6mm auto 0}
+  .qty{font-family:var(--display);font-size:26pt;margin-top:3.2mm;display:flex;align-items:center;gap:1.6mm;line-height:1.05;letter-spacing:.02em}
+  .estimated{width:4.8mm;height:5mm;display:block}
+
+  /* Onderste balk inkt (zoals de feitenbalk op de website), loopt door in de afloop */
+  .foot-band{position:absolute;left:0;top:89mm;width:106mm;height:17mm;background:var(--ink)}
+  .extra{position:absolute;left:6mm;top:90.5mm;width:94mm;height:9.5mm;display:flex;align-items:center;justify-content:center;gap:2.2mm;
+    font-family:var(--display);font-size:9pt;letter-spacing:.06em;text-transform:uppercase;color:var(--paper);line-height:1}
+  .extra .dot{display:block;width:1.5mm;height:1.5mm;border-radius:50%;background:var(--amber)}
 </style>
 </head>
 <body>
 <div class="sheet">
-  <div class="top" aria-hidden="true"></div>
-  <div class="top-line" aria-hidden="true"></div>
+  <div class="plum-block" aria-hidden="true"></div>
+  <div class="foot-band" aria-hidden="true"></div>
 
-  <section class="head" aria-label="Merk">
+  <section class="head on-plum" aria-label="Merk">
     <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg (op pruim met een dunne crème rand zodat het vlak zichtbaar blijft) -->
-    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#37232e" stroke="#e9c997" stroke-width="1.2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
+    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="1.2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
     <p class="brand">dusk <span>&amp;</span> co.</p>
   </section>
 
   <section class="body" aria-label="Product">
-    <h1 class="pname">Magnesium Bath Flakes</h1>
-    <span class="rule" aria-hidden="true"></span>
-    <p class="func">Bath flakes</p>
+    <h1 class="pname"><span class="bar">Magnesium Bath Flakes</span></h1>
+    <p class="func display">Bath flakes</p>
     <p class="func-tr"><span lang="nl">Badvlokken</span> · <span lang="de">Badeflocken</span> · <span lang="fr">Flocons de bain</span></p>
+    <span class="rule" aria-hidden="true"></span>
     <p class="qty"><span>1 kg</span><!-- ℮-teken, getekend; minimaal 3 mm hoog -->
-      <svg class="estimated" viewBox="0 0 100 104" role="img" aria-label="℮"><path d="M6 52 H94 M94 52 A44 44 0 0 0 6 52 A44 44 0 0 0 82 83" fill="none" stroke="#36232d" stroke-width="9"/></svg></p>
-    <p class="extra">Zechstein magnesium chloride · Fragrance-free</p>
+      <svg class="estimated" viewBox="0 0 100 104" role="img" aria-label="℮"><path d="M6 52 H94 M94 52 A44 44 0 0 0 6 52 A44 44 0 0 0 82 83" fill="none" stroke="#16100f" stroke-width="9"/></svg></p>
   </section>
+
+  <p class="extra"><span>Magnesium chloride from Dutch soil</span><span class="dot" aria-hidden="true"></span><span>Fragrance-free</span></p>
 
   <div class="guide trim"></div>
   <div class="guide safe"></div>

@@ -4,6 +4,13 @@ In deze map staan de drukbestanden voor de etiketten van de **Magnesium Spray 10
 **Magnesium Bath Flakes 1 kg**. Alles is in het Engels, behalve **Gebruik** en **Waarschuwingen**:
 die staan in het Nederlands, Duits en Frans (nodig voor verkoop in Nederland, Duitsland en België).
 
+> Stijl: **v2 (2 december 2026)**, gelijk aan de nieuwe website (`docs/site.css`): dikke condensed
+> hoofdletters (Anton) voor de productnaam, hoog contrast, zwarte tekst op crème, pruim vlakken met
+> het serif-logo "dusk & co." in crème/amber, de productnaam op een witte balk, amber accentlijn.
+> De teksten zijn niet veranderd, behalve op de vlokken-voorkant: "Zechstein magnesium chloride" is
+> vervangen door **"Magnesium chloride from Dutch soil"** (besluit eigenaar 2 dec 2026). Het woord
+> "Zechstein" staat op geen enkel etiket meer.
+>
 > Status: **concept**. Nog niet laten drukken voordat de punten onder
 > "Wat jij nog moet controleren" zijn afgevinkt en de regelgeving-controleur akkoord heeft gegeven.
 
@@ -19,7 +26,7 @@ die staan in het Nederlands, Duits en Frans (nodig voor verkoop in Nederland, Du
 | `vlokken-voorkant-proef.png` / `vlokken-achterkant-proef.png` | Proef met snijlijn en veilige zone. |
 | `spray-etiket.html`, `vlokken-voorkant.html`, `vlokken-achterkant.html`, `etiket.css` | De bron. Hier pas je teksten aan. |
 | `render.mjs`, `pdf-boxen.py` | Maken de pdf's en png's opnieuw en controleren de opmaak. |
-| `fonts/` | Lettertypes (Liberation Serif en Liberation Sans, vrije licentie SIL OFL; zie `fonts/LICENSE-Liberation-OFL.txt`). Ze worden in de pdf ingebed. |
+| `fonts/` | Lettertypes: Anton (koppen, dezelfde bestanden als de website; SIL OFL, zie `fonts/LICENSE-Anton-OFL.txt`), Liberation Serif (logo) en Liberation Sans (kleine tekst) (SIL OFL, zie `fonts/LICENSE-Liberation-OFL.txt`). Ze worden in de pdf ingebed. |
 
 De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 
@@ -28,10 +35,14 @@ De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 - **Spray:** eindformaat **140 × 45 mm** (rond-etiket om de amber fles van 100 ml; omtrek ongeveer
   141 mm, dus de linker- en rechterrand komen bijna tegen elkaar).
   Pdf-formaat **146 × 51 mm**.
-  Indeling: links de voorkant (40 mm breed, met maan, logo, productnaam, functie en inhoud),
+  Indeling: links de voorkant (40 mm breed: bovenaan een pruim vlak met maan en logo, daaronder de
+  productnaam op een witte balk met zwarte rand, functie, inhoud en "Made in the Netherlands · Fragrance-free"),
   rechts het infovlak (100 mm, met gebruik, waarschuwingen, ingrediënten, PAO-symbool, LOT-vak en adres).
   Let op bij het plakken: de naad komt tussen het infovlak en de linkerkant van de voorkant.
 - **Badvlokken:** twee etiketten van elk **100 × 100 mm** eindformaat. Pdf-formaat **106 × 106 mm**.
+  Voorkant: pruim bovenvlak met maan en groot logo, productnaam op een witte balk over de rand,
+  functie en "1 kg ℮" op crème, onderaan een zwarte balk met "Magnesium chloride from Dutch soil ● Fragrance-free".
+  Achterkant: pruim kopbalk met logo en "Magnesium Bath Flakes · 1 kg" op een witte balk, daaronder alle verplichte tekst op crème.
 - **Afloop (bleed):** 3 mm rondom. De achtergrondkleur loopt door tot de rand van de pdf, zodat er na
   het snijden geen witte randjes ontstaan. De snijlijn staat als TrimBox in de pdf, zodat de drukker hem
   automatisch ziet.
@@ -42,15 +53,21 @@ De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 
 | Etiket | Tekst | Grootte |
 |---|---|---|
-| Spray | Gebruik en waarschuwingen NL/DE/FR, LOT | 6 pt |
-| Spray | Ingrediënten, adres, vertaling functie, "Made in the Netherlands · Fragrance-free" | 5,5 pt (wettelijk minimum dat we aanhouden) |
+| Spray | Gebruik en waarschuwingen NL/DE/FR, LOT, taalcodes (Anton) | 6 pt |
+| Spray | Ingrediënten, adres, vertaling functie, "Made in the Netherlands", "Fragrance-free" | 5,5 pt (minimum dat we aanhouden) |
 | Spray | "12M" in het PAO-symbool | ca. 5,6 pt (symbool 7 mm hoog) |
-| Spray | "Body spray" / "100 ml ℮" / productnaam / logo | 6,5 / 9 / 11 / 14 pt; ℮-teken 3 mm hoog |
-| Badvlokken achterkant | Gebruik, waarschuwingen, ingrediënten, LOT | 7 pt |
-| Badvlokken achterkant | Adres en "Made in the Netherlands" | 6,5 pt; "12M" ca. 7,2 pt (symbool 9 mm) |
-| Badvlokken voorkant | Vertaling functie / extra regel / "Bath flakes" / "1 kg ℮" | 6,5 / 7 / 8 / 15 pt; ℮-teken 4,5 mm hoog |
+| Spray | "Body spray" (Anton) / "100 ml" (Anton) / productnaam (Anton) / logo | 7,5 / 11 / 11,5 / 14 pt; ℮-teken 3 mm hoog |
+| Badvlokken achterkant | Gebruik, waarschuwingen, ingrediënten, LOT | 7 pt; taalcodes 8,5 pt (Anton) |
+| Badvlokken achterkant | Adres en "Made in the Netherlands" | 6,5 pt; "12M" ca. 7,2 pt (symbool 9 mm); kop: logo 16 pt, productnaam 11 pt |
+| Badvlokken voorkant | Vertaling functie / onderbalk / "Bath flakes" / productnaam / "1 kg" / logo | 6,5 / 9 / 11 / 25 / 26 / 32 pt; ℮-teken 5 mm hoog |
 
-Alle verplichte informatie staat in donkere tekst (pruim) op een lichte (crème) ondergrond.
+Eenheden blijven in kleine letters ("ml", "kg"), ook in de Anton-letter: "ML"/"KG" is geen geldige eenheid.
+
+Alle **verplichte** informatie (functie, inhoud, gebruik, waarschuwingen, ingrediënten, PAO, LOT,
+verantwoordelijke persoon, adres, e-mail) staat in zwarte tekst (`#16100f`) op een lichte crème
+ondergrond (`#f6f0e6`) of op een witte balk. Alleen het logo staat licht op pruim, en op de
+vlokken-voorkant de niet-verplichte regel "Magnesium chloride from Dutch soil ● Fragrance-free"
+licht op de zwarte onderbalk.
 
 ## Papier- en drukadvies
 
@@ -58,7 +75,7 @@ Magnesiumspray is een zoutoplossing en de badvlokken komen in de badkamer. Daaro
 
 - Kies **waterbestendig vinyl (PP/PE-folie)** met een **permanente lijm**, geen papier.
   Papier wordt slap en de inkt kan uitlopen als er spray of nat zout op komt.
-- **Wit vinyl** (aanrader): de crème achtergrond en de kleine tekst blijven goed leesbaar.
+- **Wit vinyl** (aanrader): de crème achtergrond, de witte balken en de kleine tekst blijven goed leesbaar.
 - **Transparant vinyl** kan op de amber fles, maar dan zie je het amber door het etiket heen en wordt
   kleine tekst slechter leesbaar. Doe je dat toch, vraag de drukker om een **witte onderdruk** onder
   het hele etiket. Zonder witte onderdruk raden we transparant af (leesbaarheid verplichte tekst).
@@ -67,7 +84,8 @@ Magnesiumspray is een zoutoplossing en de badvlokken komen in de badkamer. Daaro
   voor de diameter (ongeveer 45 mm).
 - Badvlokken: vraag of het etiket goed blijft plakken op de zak (kraft of crème, nog te bevestigen).
 - Vraag de drukker altijd om een **proefdruk**, en controleer of de kleuren (pruim `#38212e`,
-  crème `#fbf8f3`, amber) goed uitkomen. De pdf is in RGB; de drukker zet hem meestal om naar CMYK.
+  crème `#f6f0e6`, zwart `#16100f`, amber `#d98a2b`, wit) goed uitkomen. De grote pruim en zwarte
+  vlakken lopen door in de afloop; vraag om een diep, egaal zwart (rich black) voor de onderbalk. De pdf is in RGB; de drukker zet hem meestal om naar CMYK.
 
 ## Wat jij nog moet controleren of invullen
 
