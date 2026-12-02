@@ -116,3 +116,12 @@ Te gebruiken voor Dusk & Co. (zonder "dagelijks", zonder claims):
 - Lettertypes: serif voor koppen, schreefloos voor tekst.
 - Taal website: Engels (Nederlandse versie gewenst, nog te bepalen).
 - We beloven **sfeer en verzorging**, nooit een gezondheidseffect. Zie `regelgeving.md`.
+
+## Mascotte (besluit eigenaar 2 dec 2026)
+
+- **Een das** (badger): Nederlands dier, actief in de avond, graaft in de bodem; past bij
+  "magnesiumchloride uit de Nederlandse bodem". Wordt gebruikt in de stappenuitleg op de site,
+  op Instagram en later mogelijk op stickers/verpakking.
+- Regels: de das slaapt nooit, ligt niet in bed en gaapt niet (geen slaapsuggestie). Hij doet het
+  ritueel: zit op een stoel, spuit op zijn voetzool, strooit vlokken in een teil, roert, leest een boek.
+- Geen beer (winterslaap = slaapsuggestie).
