@@ -41,7 +41,7 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 ### Feiten die we mogen gebruiken (onderbouwd door de eigenaar)
 
 - Magnesiumchloride wordt rechtstreeks ingekocht bij de Zechstein-bron in Nederland. (bevestigd door eigenaar 1 dec 2026: rechtstreeks bij de bron, contact met leverancier)
-- Gebruik van het woord "Zechstein" in marketing: schriftelijke toestemming leverancier aangevraagd (merk "Zechstein Inside" van Nedmag). Tot dan: badge/feitenbalk "Magnesium uit Nederlandse bodem"; in lopende tekst mag de feitelijke herkomst ("uit de Zechstein-laag onder Nederland").
+- **Besluit eigenaar (2 dec 2026): gebruik voorlopig overal "magnesiumchloride uit de Nederlandse bodem" (EN "magnesium chloride from Dutch soil", DE "Magnesiumchlorid aus niederländischem Boden"), ook op etiket, site en Instagram. Het woord "Zechstein" NIET gebruiken tot de leverancier (merk "Zechstein Inside", Nedmag) schriftelijk toestemming geeft.**
 - De spray wordt met de hand gemaakt en afgevuld, met Nederlands bronwater, in kleine batches.
 - Bestellingen worden zelf ingepakt in Nederland.
 - Parfumvrij (fragrance-free).
