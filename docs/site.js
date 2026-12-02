@@ -103,3 +103,13 @@ filmDialog.querySelector('button').addEventListener('click', () => filmDialog.cl
 filmDialog.addEventListener('close', () => { filmPlayer.pause(); filmPlayer.removeAttribute('src'); filmPlayer.load(); });
 filmDialog.addEventListener('click', e => { if (e.target === filmDialog) filmDialog.close(); });
 }
+// Product pages: subtle fade-in of the "How to use" steps (skipped with reduced motion; visible without JS).
+(() => {
+  const howto = document.querySelector('.howto');
+  if (!howto || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  howto.classList.add('reveal');
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+  }), {threshold: .2});
+  howto.querySelectorAll('.howto-step').forEach(step => io.observe(step));
+})();

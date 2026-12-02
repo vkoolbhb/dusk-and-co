@@ -19,9 +19,9 @@
       products: {
         spray: {
           name: 'Magnesium Spray', alt: 'Dusk & Co. magnesium spray in an amber glass bottle',
-          introduction: 'Zechstein magnesium chloride and Dutch spring water, hand-filled in a dark glass bottle. A fragrance-free body spray to keep by your bedside.',
+          introduction: 'Magnesium chloride from Dutch soil and Dutch spring water, hand-filled in a dark glass bottle. A fragrance-free body spray to keep by your bedside.',
           details: [
-            ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and Zechstein magnesium chloride. Fragrance-free.'],
+            ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and magnesium chloride from Dutch soil. Fragrance-free.'],
             ['How to use', 'Use 3–5 sprays on the skin, for example on the soles of your feet or your legs. Switch spots. Let it absorb; rinse off after 20 minutes if you like.'],
             ['Things to know', 'For external use only. Do not use on dry skin or small wounds. Keep out of reach of children. Store in a cool, dry place away from direct sunlight.'],
             ['Responsible person', responsible.en]
@@ -29,9 +29,9 @@
         },
         flakes: {
           name: 'Magnesium Bath Flakes', alt: 'Dusk & Co. magnesium bath flakes in a resealable pouch',
-          introduction: 'Mineral flakes from the Zechstein formation in the Netherlands. Dissolve them in a warm bath or fill a basin for an evening foot soak.',
+          introduction: 'Mineral flakes of magnesium chloride from Dutch soil. Dissolve them in a warm bath or fill a basin for an evening foot soak.',
           details: [
-            ['Ingredients', 'Magnesium Chloride. Zechstein magnesium chloride flakes.'],
+            ['Ingredients', 'Magnesium Chloride. Magnesium chloride flakes from Dutch soil.'],
             ['How to use', 'Add 250–500 g to a warm bath, or 50–100 g to a foot bath. Swirl to dissolve the flakes, then soak for 20–30 minutes.'],
             ['Care & storage', 'Reseal the pouch and store in a dry place. For external use. Use in a regular bath or basin. The salts can affect metal parts in electric foot baths and whirlpools. Keep out of reach of children.'],
             ['Responsible person', responsible.en]
@@ -80,9 +80,9 @@
       products: {
         spray: {
           name: 'Magnesiumspray', alt: 'Dusk & Co. magnesiumspray in een amberkleurige glazen fles',
-          introduction: 'Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in een donkere glazen fles. Een parfumvrije bodyspray, voor op je nachtkastje.',
+          introduction: 'Magnesiumchloride uit de Nederlandse bodem en Nederlands bronwater, met de hand afgevuld in een donkere glazen fles. Een parfumvrije bodyspray, voor op je nachtkastje.',
           details: [
-            ['Ingrediënten', 'Aqua, Magnesium Chloride. Gemaakt met Nederlands bronwater en Zechstein-magnesiumchloride. Parfumvrij.'],
+            ['Ingrediënten', 'Aqua, Magnesium Chloride. Gemaakt met Nederlands bronwater en magnesiumchloride uit de Nederlandse bodem. Parfumvrij.'],
             ['Gebruik', '3–5 sprays op de huid, bijvoorbeeld op je voetzolen of benen. Wissel van plek. Laat intrekken; eventueel na 20 minuten afspoelen.'],
             ['Goed om te weten', 'Alleen voor uitwendig gebruik. Niet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren. Koel, droog en buiten direct zonlicht bewaren.'],
             ['Verantwoordelijke persoon', responsible.nl]
@@ -90,9 +90,9 @@
         },
         flakes: {
           name: 'Magnesium-badvlokken', alt: 'Dusk & Co. magnesium-badvlokken in een hersluitbare zak',
-          introduction: 'Mineraalvlokken uit de Zechstein-formatie in Nederland. Los ze op in een warm bad, of vul een teiltje voor een voetenbad in de avond.',
+          introduction: 'Mineraalvlokken van magnesiumchloride uit de Nederlandse bodem. Los ze op in een warm bad, of vul een teiltje voor een voetenbad in de avond.',
           details: [
-            ['Ingrediënten', 'Magnesium Chloride. Zechstein-magnesiumchloridevlokken.'],
+            ['Ingrediënten', 'Magnesium Chloride. Magnesiumchloridevlokken uit de Nederlandse bodem.'],
             ['Gebruik', 'Doe 250–500 g in een warm bad, of 50–100 g in een voetenbad. Roer tot de vlokken zijn opgelost en neem er 20–30 minuten de tijd voor.'],
             ['Bewaren & goed om te weten', 'Sluit de zak goed af en bewaar hem op een droge plek. Voor uitwendig gebruik. Gebruik in een gewoon bad of teiltje. De zouten kunnen metalen onderdelen van elektrische voetenbaden en bubbelbaden aantasten. Buiten bereik van kinderen bewaren.'],
             ['Verantwoordelijke persoon', responsible.nl]
@@ -141,9 +141,9 @@
       products: {
         spray: {
           name: 'Magnesiumspray', alt: 'Dusk & Co. Magnesiumspray in einer bernsteinfarbenen Glasflasche',
-          introduction: 'Zechstein-Magnesiumchlorid und niederländisches Quellwasser, von Hand in eine dunkle Glasflasche abgefüllt. Ein unparfümiertes Körperspray für deinen Nachttisch.',
+          introduction: 'Magnesiumchlorid aus niederländischem Boden und niederländisches Quellwasser, von Hand in eine dunkle Glasflasche abgefüllt. Ein unparfümiertes Körperspray für deinen Nachttisch.',
           details: [
-            ['Inhaltsstoffe', 'Aqua, Magnesium Chloride. Hergestellt mit niederländischem Quellwasser und Zechstein-Magnesiumchlorid. Parfümfrei.'],
+            ['Inhaltsstoffe', 'Aqua, Magnesium Chloride. Hergestellt mit niederländischem Quellwasser und Magnesiumchlorid aus niederländischem Boden. Parfümfrei.'],
             ['Anwendung', '3–5 Sprühstöße auf die Haut, zum Beispiel auf die Fußsohlen oder Beine. Wechsle die Stelle. Einziehen lassen; bei Bedarf nach 20 Minuten abspülen.'],
             ['Gut zu wissen', 'Nur zur äußerlichen Anwendung. Nicht auf trockener Haut oder kleinen Wunden anwenden. Außerhalb der Reichweite von Kindern aufbewahren. Kühl, trocken und vor direktem Sonnenlicht geschützt aufbewahren.'],
             ['Verantwortliche Person', responsible.de]
@@ -151,9 +151,9 @@
         },
         flakes: {
           name: 'Magnesium-Badeflocken', alt: 'Dusk & Co. Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
-          introduction: 'Mineralflocken aus der Zechstein-Formation in den Niederlanden. Löse sie in einem warmen Bad auf oder fülle eine Schüssel für ein abendliches Fußbad.',
+          introduction: 'Mineralflocken: Magnesiumchlorid aus niederländischem Boden. Löse sie in einem warmen Bad auf oder fülle eine Schüssel für ein abendliches Fußbad.',
           details: [
-            ['Inhaltsstoffe', 'Magnesium Chloride. Zechstein-Magnesiumchlorid-Flocken.'],
+            ['Inhaltsstoffe', 'Magnesium Chloride. Magnesiumchlorid-Flocken aus niederländischem Boden.'],
             ['Anwendung', '250–500 g in ein warmes Vollbad oder 50–100 g in ein Fußbad geben. Umrühren, bis sich die Flocken aufgelöst haben, und 20–30 Minuten baden.'],
             ['Aufbewahrung & Hinweise', 'Beutel wieder verschließen und trocken lagern. Nur zur äußerlichen Anwendung. In einer normalen Badewanne oder Schüssel verwenden. Die Salze können Metallteile in elektrischen Fußbädern und Whirlpools angreifen. Außerhalb der Reichweite von Kindern aufbewahren.'],
             ['Verantwortliche Person', responsible.de]
