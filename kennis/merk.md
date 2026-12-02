@@ -1,4 +1,13 @@
-# Merkgegevens Dusk & Co.
+# Merkgegevens PLNS CHNGD (Plans Changed)
+
+> **Nieuwe merknaam (besluit eigenaar 2 dec 2026): PLNS CHNGD**, uitgesproken en altijd ook
+> geschreven als **"Plans Changed"** (bijv. onder het logo en in de bio). Vervangt de werknaam
+> "Dusk & Co." overal (site, etiket, Instagram, content). Schrijfwijze logo: `PLNS CHNGD`.
+> Domeinen plnschngd.com/.nl/.eu/.de waren vrij op 2 dec 2026 (eigenaar registreert);
+> Instagram: @plnschngd (eigenaar claimt; huidige account @duskandcoeu wordt hernoemd).
+> Merkcheck (TMview/BOIP, klasse 3) nog doen. CPNP-melding en etiket onder deze naam.
+> Verkoper blijft: Made and sold by Building Healthy Bodies B.V.
+
 
 Dit is de bron van waarheid voor feiten over het merk. Zet niets op de website of in content
 dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
@@ -17,7 +26,7 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 
 ## Bedrijf
 
-- **Merk:** Dusk & Co. (schrijfwijze in logo: `dusk & co.`)
+- **Merk:** PLNS CHNGD ("Plans Changed"); voorheen werknaam Dusk & Co.
 - **Rechtspersoon / verantwoordelijke persoon (cosmetica):** Building Healthy Bodies B.V.
 - **Adres:** De Lelie 4, 0002, 4322 NP Scharendijke, Nederland
 - **KvK:** 42028038 (bevestigd door de eigenaar; adres De Lelie 4, 0002 is bij de KvK aangepast maar nog niet zichtbaar)

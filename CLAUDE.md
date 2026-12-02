@@ -1,6 +1,6 @@
-# Dusk & Co.
+# PLNS CHNGD (Plans Changed)
 
-Website en marketing voor Dusk & Co., een zelfstandig merk; gemaakt en verkocht door Building Healthy Bodies B.V.
+Website en marketing voor PLNS CHNGD ("Plans Changed", voorheen werknaam Dusk & Co.), een zelfstandig merk; gemaakt en verkocht door Building Healthy Bodies B.V.
 De eigenaar spreekt Nederlands: antwoord in eenvoudig Nederlands.
 
 ## Mappen
