@@ -419,6 +419,8 @@
       // Replace the panel entry so a directly linked product can also be closed.
       history.replaceState(state, '', location.pathname + location.search + restoredHash);
       syncView();
+      // Pages without a product grid (product pages) send "Explore the collection" to the shop page.
+      if (browse && !collection) { location.href = 'shop.html'; return; }
       if (collection) {
         collection.scrollIntoView({behavior: 'instant'});
         collection.querySelector('a, button')?.focus({preventScroll: true});

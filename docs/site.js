@@ -9,8 +9,8 @@ const siteText = {
     rituals: {
       bath: { description: 'Run a warm bath. Scatter the flakes into the water and swirl until they dissolve. Just here for a foot soak? A basin works beautifully, too.', link: 'Explore the bath flakes',
         alt: 'Hands scattering magnesium flakes over a warm bath', title: 'The bath ritual', button: 'Watch the bath ritual' },
-      bedside: { description: 'Take a seat for a moment. Spray onto the soles of your feet and gently rub it in. Let it absorb for a moment before putting on your socks.', link: 'Explore the body spray',
-        alt: 'A magnesium spray bottle on a lamplit bedside table', title: 'The bedside ritual', button: 'Watch the spray ritual' }
+      bedside: { description: 'Take a seat for a moment. Spray onto the soles of your feet and let it absorb before putting on your socks.', link: 'Explore the body spray',
+        alt: 'An amber magnesium spray bottle on a stone tray', title: 'The bedside ritual', button: 'Watch the spray ritual' }
     }
   },
   nl: {
@@ -18,8 +18,8 @@ const siteText = {
     rituals: {
       bath: { description: 'Laat een warm bad vollopen. Strooi de vlokken in het water en roer tot ze zijn opgelost. Liever alleen een voetenbad? Een teiltje werkt ook prachtig.', link: 'Ontdek de badvlokken',
         alt: 'Handen strooien magnesiumvlokken over een warm bad', title: 'Het badritueel', button: 'Bekijk het badritueel' },
-      bedside: { description: 'Neem even plaats. Spray op je voetzolen en wrijf het zachtjes in. Laat het even intrekken voordat je je sokken aantrekt.', link: 'Ontdek de bodyspray',
-        alt: 'Een fles magnesiumspray op een nachtkastje in het lamplicht', title: 'Het ritueel aan de bedrand', button: 'Bekijk het sprayritueel' }
+      bedside: { description: 'Neem even plaats. Spray op je voetzolen en laat het intrekken voordat je je sokken aantrekt.', link: 'Ontdek de bodyspray',
+        alt: 'Een amberkleurige fles magnesiumspray op een stenen plateau', title: 'Het ritueel op de rand van je bed', button: 'Bekijk het sprayritueel' }
     }
   },
   de: {
@@ -27,8 +27,8 @@ const siteText = {
     rituals: {
       bath: { description: 'Lass dir ein warmes Bad ein. Streue die Flocken ins Wasser und rühre, bis sie sich aufgelöst haben. Lieber nur ein Fußbad? Eine Schüssel tut es auch wunderbar.', link: 'Entdecke die Badeflocken',
         alt: 'Hände streuen Magnesiumflocken über ein warmes Bad', title: 'Das Badritual', button: 'Badritual ansehen' },
-      bedside: { description: 'Setz dich einen Moment hin. Sprüh das Spray auf deine Fußsohlen und reib es sanft ein. Lass es kurz einziehen, bevor du Socken anziehst.', link: 'Entdecke das Körperspray',
-        alt: 'Eine Flasche Magnesiumspray auf einem Nachttisch im Lampenlicht', title: 'Das Ritual am Bett', button: 'Sprayritual ansehen' }
+      bedside: { description: 'Setz dich einen Moment hin. Sprüh das Spray auf deine Fußsohlen und lass es einziehen, bevor du Socken anziehst.', link: 'Entdecke das Körperspray',
+        alt: 'Eine bernsteinfarbene Flasche Magnesiumspray auf einer Steinplatte', title: 'Das Ritual am Bett', button: 'Sprayritual ansehen' }
     }
   }
 }[siteLang];
@@ -45,7 +45,7 @@ if (menuButton && menu) {
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !menu.hidden) { setMenu(false); menuButton.focus(); }
   });
-  matchMedia('(min-width: 761px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+  matchMedia('(min-width: 1081px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 }
 // The ritual section and film only exist on the home page; product pages skip this part.
 if (document.querySelector('.ritual-switch')) {
@@ -73,7 +73,7 @@ const ritualMedia = {
     title: siteText.rituals.bath.title, file: siteAsset('assets/bath-reel.mp4'), button: siteText.rituals.bath.button
   },
   bedside: {
-    image: siteAsset('assets/hero.webp'), alt: siteText.rituals.bedside.alt,
+    image: siteAsset('assets/hero-nightstand.webp'), alt: siteText.rituals.bedside.alt,
     title: siteText.rituals.bedside.title, file: siteAsset('assets/spray-reel.mp4'), button: siteText.rituals.bedside.button
   }
 };
@@ -87,7 +87,7 @@ function displayRitualMedia(key) {
   const item = ritualMedia[key];
   ritualPhoto.src = item.image;
   ritualPhoto.alt = item.alt;
-  ritualPhoto.style.objectPosition = key === 'bedside' ? '72% center' : 'center';
+  ritualPhoto.style.objectPosition = key === 'bedside' ? '88% center' : 'center';
   filmButton.style.display = item.file ? '' : 'none';
   filmButton.lastElementChild.textContent = item.button;
 }
