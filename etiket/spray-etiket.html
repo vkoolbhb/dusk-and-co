@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Etiket Dusk &amp; Co. Magnesium Spray 100 ml (140 × 45 mm + 3 mm afloop)</title>
+<title>Etiket PLNS CHNGD Magnesium Spray 100 ml (140 × 45 mm + 3 mm afloop)</title>
 <link rel="stylesheet" href="etiket.css">
 <style>
   /* Document 146 x 51 mm = eindformaat 140 x 45 mm + 3 mm afloop rondom */
@@ -14,7 +14,8 @@
   .plum-block{left:0;top:0;width:43mm;height:17.5mm}
   .head{position:absolute;left:6mm;top:6mm;width:34mm;height:9mm;display:flex;align-items:center;justify-content:center;gap:1.6mm}
   .head .moon{width:5.5mm;height:5.5mm;display:block}
-  .head .brand{font-size:14pt}
+  .head .brand .wm{font-size:12pt}
+  .head .brand .sub{font-size:5.5pt;margin-top:.9mm}
 
   /* Witte balk met productnaam over de rand van het pruim vlak */
   .front{position:absolute;left:6mm;top:15mm;width:34mm;height:30mm;
@@ -30,7 +31,7 @@
 
   .divider{position:absolute;left:43mm;top:17.5mm;height:27.5mm;width:.3mm;background:var(--ink)}
 
-  .info{position:absolute;left:44.5mm;top:6mm;width:95.5mm;height:39mm;display:flex;flex-direction:column}
+  .info{position:absolute;left:44.5mm;top:6mm;width:94.5mm;height:39mm;display:flex;flex-direction:column}
   .langs{display:flex;flex-direction:column;gap:.75mm}
   .lrow{display:grid;grid-template-columns:4.2mm 1fr;font-size:6pt;line-height:1.13}
   .lrow .lang{font-size:6pt;line-height:1.13;position:relative;top:.55mm} /* Anton heeft een hoge letterkop: iets omlaag zodat hij op de regel van de tekst staat */
@@ -50,8 +51,8 @@
   <div class="plum-block" aria-hidden="true"></div>
   <section class="head on-plum" aria-label="Merk">
     <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg (met dunne rand zodat het op pruim zichtbaar blijft) -->
-    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
-    <p class="brand">dusk <span>&amp;</span> co.</p>
+    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
+    <p class="brand" aria-label="PLNS CHNGD, Plans Changed"><span class="wm">PLNS CHNGD</span><span class="sub">Plans Changed</span></p>
   </section>
 
   <section class="front" aria-label="Voorpaneel">
@@ -84,7 +85,7 @@
           <path d="M2 17 H42 V21 H2 Z"/>
           <path d="M4 21 L5.8 39.5 Q6.1 42 8.6 42 H35.4 Q37.9 42 38.2 39.5 L40 21"/>
         </g>
-        <text x="22" y="35.4" text-anchor="middle" font-family="Dusk Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#16100f">12M</text>
+        <text x="22" y="35.4" text-anchor="middle" font-family="Label Sans, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#16100f">12M</text>
       </svg>
       <div class="lot"><span>LOT:</span><span class="lot-box" aria-label="Vak voor batchnummer"></span></div>
       <p class="legal"><b>Ingredients:</b> AQUA, MAGNESIUM CHLORIDE<br>

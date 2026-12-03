@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Etiket Dusk &amp; Co. Magnesium Bath Flakes 1 kg, voorkant (100 × 100 mm + 3 mm afloop)</title>
+<title>Etiket PLNS CHNGD Magnesium Bath Flakes 1 kg, voorkant (100 × 100 mm + 3 mm afloop)</title>
 <link rel="stylesheet" href="etiket.css">
 <style>
   /* Document 106 x 106 mm = eindformaat 100 x 100 mm + 3 mm afloop rondom */
@@ -12,8 +12,10 @@
   /* Bovenste deel pruim, loopt door in de afloop (boven, links, rechts) */
   .plum-block{left:0;top:0;width:106mm;height:47mm}
   .head{position:absolute;left:6mm;top:6mm;width:94mm;height:33mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-  .head .moon{width:12mm;height:12mm;display:block}
-  .head .brand{font-size:32pt;margin-top:2.4mm}
+  .head .moon{width:10mm;height:10mm;display:block}
+  .head .brand{margin-top:1.5mm}
+  .head .brand .wm{font-size:30pt}
+  .head .brand .sub{font-size:9pt;margin-top:2.5mm;letter-spacing:.14em}
 
   /* Witte balk met productnaam, half over de rand van het pruim vlak */
   .body{position:absolute;left:6mm;top:40mm;width:94mm;height:46mm;display:flex;flex-direction:column;align-items:center;text-align:center}
@@ -39,8 +41,8 @@
 
   <section class="head on-plum" aria-label="Merk">
     <!-- Maan-icoon, overgenomen uit docs/assets/moon.svg (op pruim met een dunne crème rand zodat het vlak zichtbaar blijft) -->
-    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Dusk &amp; Co. maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="1.2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
-    <p class="brand">dusk <span>&amp;</span> co.</p>
+    <svg class="moon" viewBox="0 0 64 64" role="img" aria-label="Maan"><rect x="1" y="1" width="62" height="62" rx="14" fill="#38212e" stroke="#e9c997" stroke-width="1.2"/><path fill="#e9c997" d="M47 41A21 21 0 0 1 25 12a21 21 0 1 0 22 29Z"/><path fill="#fff1dc" d="m45 13 1.8 5.2L52 20l-5.2 1.8L45 27l-1.8-5.2L38 20l5.2-1.8Z"/></svg>
+    <p class="brand" aria-label="PLNS CHNGD, Plans Changed"><span class="wm">PLNS CHNGD</span><span class="sub">Plans Changed</span></p>
   </section>
 
   <section class="body" aria-label="Product">

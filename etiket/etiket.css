@@ -1,23 +1,20 @@
-/* Dusk & Co. etiketten: gedeelde stijl (v2, stoer en direct, gelijk aan de website docs/site.css).
-   Anton (condensed hoofdletters) voor koppen, Liberation Sans voor de kleine tekst, Liberation Serif voor het logo.
+/* PLNS CHNGD (Plans Changed) etiketten: gedeelde stijl (v2, stoer en direct, gelijk aan de website docs/site.css).
+   Anton (condensed hoofdletters) voor koppen en het wordmark PLNS CHNGD, Liberation Sans voor de kleine tekst.
    Maten in mm, lettergroottes in pt (1 pt = 0,3528 mm).
    Afloop (bleed) = 3 mm rondom; veilige zone = 3 mm binnen de snijlijn (6 mm vanaf de documentrand). */
 
-@font-face{font-family:'Dusk Serif';src:url('fonts/LiberationSerif-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
-@font-face{font-family:'Dusk Serif';src:url('fonts/LiberationSerif-Italic.ttf') format('truetype');font-weight:400;font-style:italic}
-@font-face{font-family:'Dusk Sans';src:url('fonts/LiberationSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
-@font-face{font-family:'Dusk Sans';src:url('fonts/LiberationSans-Bold.ttf') format('truetype');font-weight:700;font-style:normal}
+@font-face{font-family:'Label Sans';src:url('fonts/LiberationSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'Label Sans';src:url('fonts/LiberationSans-Bold.ttf') format('truetype');font-weight:700;font-style:normal}
 /* Anton (SIL OFL, zie fonts/LICENSE-Anton-OFL.txt), dezelfde bestanden als de website */
-@font-face{font-family:'Dusk Display';src:url('fonts/anton-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal}
-@font-face{font-family:'Dusk Display';src:url('fonts/anton-latin-ext-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Label Display';src:url('fonts/anton-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'Label Display';src:url('fonts/anton-latin-ext-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 :root{
   /* kleuren zoals docs/site.css */
   --paper:#f6f0e6; --sand:#e9dccb; --white:#fff; --ink:#16100f; --plum:#38212e;
   --amber:#d98a2b; --amber-dark:#b86f17; --cream:#fbf1e6; --line:#16100f;
-  --display:'Dusk Display',Impact,'Arial Narrow',sans-serif;
-  --serif:'Dusk Serif',Georgia,'Times New Roman',serif;
-  --sans:'Dusk Sans',Arial,Helvetica,sans-serif;
+  --display:'Label Display',Impact,'Arial Narrow',sans-serif;
+  --sans:'Label Sans',Arial,Helvetica,sans-serif;
   --bleed:3mm; --safe:3mm;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -37,11 +34,12 @@ body{font-family:var(--sans);color:var(--ink);-webkit-print-color-adjust:exact;p
 /* Pruim vlak dat doorloopt in de afloop */
 .plum-block{position:absolute;background:var(--plum)}
 
-/* Logo: serif, zoals op de website (crème op pruim, of inkt op licht) */
-.brand{font-family:var(--serif);letter-spacing:-.07em;line-height:1;color:var(--ink)}
-.brand span{font-style:italic;font-size:.84em;color:var(--plum)}
+/* Logo: wordmark PLNS CHNGD in Anton (hoofdletters), eronder klein "Plans Changed" */
+.brand{display:flex;flex-direction:column;align-items:center;line-height:1;color:var(--ink)}
+.brand .wm{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.04em;line-height:1}
+.brand .sub{font-family:var(--sans);font-weight:700;letter-spacing:.08em;line-height:1;margin-top:.2em;color:var(--plum)}
 .on-plum .brand{color:var(--cream)}
-.on-plum .brand span{color:var(--amber)}
+.on-plum .brand .sub{color:var(--amber)}
 
 /* Productnaam: dikke condensed hoofdletters op een witte balk */
 .pname{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:.01em;color:var(--ink)}

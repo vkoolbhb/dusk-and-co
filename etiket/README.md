@@ -1,12 +1,15 @@
-# Etiketten Dusk & Co.
+# Etiketten PLNS CHNGD (Plans Changed)
 
 In deze map staan de drukbestanden voor de etiketten van de **Magnesium Spray 100 ml** en de
 **Magnesium Bath Flakes 1 kg**. Alles is in het Engels, behalve **Gebruik** en **Waarschuwingen**:
 die staan in het Nederlands, Duits en Frans (nodig voor verkoop in Nederland, Duitsland en België).
 
+> Merknaam: **PLNS CHNGD ("Plans Changed")**, besluit eigenaar 2 dec 2026; vervangt de werknaam Dusk & Co.
+> Het serif-logo is vervangen door het wordmark; alle verplichte teksten zijn ongewijzigd. Merkcheck (BOIP/TMview) nog doen.
+>
 > Stijl: **v2 (2 december 2026)**, gelijk aan de nieuwe website (`docs/site.css`): dikke condensed
 > hoofdletters (Anton) voor de productnaam, hoog contrast, zwarte tekst op crème, pruim vlakken met
-> het serif-logo "dusk & co." in crème/amber, de productnaam op een witte balk, amber accentlijn.
+> het logo (wordmark **PLNS CHNGD** in Anton, crème, met eronder klein "Plans Changed" in amber), de productnaam op een witte balk, amber accentlijn.
 > De teksten zijn niet veranderd, behalve op de vlokken-voorkant: "Zechstein magnesium chloride" is
 > vervangen door **"Magnesium chloride from Dutch soil"** (besluit eigenaar 2 dec 2026). Het woord
 > "Zechstein" staat op geen enkel etiket meer.
@@ -26,7 +29,7 @@ die staan in het Nederlands, Duits en Frans (nodig voor verkoop in Nederland, Du
 | `vlokken-voorkant-proef.png` / `vlokken-achterkant-proef.png` | Proef met snijlijn en veilige zone. |
 | `spray-etiket.html`, `vlokken-voorkant.html`, `vlokken-achterkant.html`, `etiket.css` | De bron. Hier pas je teksten aan. |
 | `render.mjs`, `pdf-boxen.py` | Maken de pdf's en png's opnieuw en controleren de opmaak. |
-| `fonts/` | Lettertypes: Anton (koppen, dezelfde bestanden als de website; SIL OFL, zie `fonts/LICENSE-Anton-OFL.txt`), Liberation Serif (logo) en Liberation Sans (kleine tekst) (SIL OFL, zie `fonts/LICENSE-Liberation-OFL.txt`). Ze worden in de pdf ingebed. |
+| `fonts/` | Lettertypes: Anton (koppen en het wordmark PLNS CHNGD, dezelfde bestanden als de website; SIL OFL, zie `fonts/LICENSE-Anton-OFL.txt`) en Liberation Sans (kleine tekst en "Plans Changed") (SIL OFL, zie `fonts/LICENSE-Liberation-OFL.txt`). Ze worden in de pdf ingebed. Liberation Serif (het oude logo) wordt niet meer gebruikt. |
 
 De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 
@@ -35,14 +38,14 @@ De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 - **Spray:** eindformaat **140 × 45 mm** (rond-etiket om de amber fles van 100 ml; omtrek ongeveer
   141 mm, dus de linker- en rechterrand komen bijna tegen elkaar).
   Pdf-formaat **146 × 51 mm**.
-  Indeling: links de voorkant (40 mm breed: bovenaan een pruim vlak met maan en logo, daaronder de
+  Indeling: links de voorkant (40 mm breed: bovenaan een pruim vlak met maan en logo PLNS CHNGD / Plans Changed, daaronder de
   productnaam op een witte balk met zwarte rand, functie, inhoud en "Made in the Netherlands · Fragrance-free"),
   rechts het infovlak (100 mm, met gebruik, waarschuwingen, ingrediënten, PAO-symbool, LOT-vak en adres).
   Let op bij het plakken: de naad komt tussen het infovlak en de linkerkant van de voorkant.
 - **Badvlokken:** twee etiketten van elk **100 × 100 mm** eindformaat. Pdf-formaat **106 × 106 mm**.
-  Voorkant: pruim bovenvlak met maan en groot logo, productnaam op een witte balk over de rand,
+  Voorkant: pruim bovenvlak met maan en groot logo PLNS CHNGD met eronder "Plans Changed", productnaam op een witte balk over de rand,
   functie en "1 kg ℮" op crème, onderaan een zwarte balk met "Magnesium chloride from Dutch soil ● Fragrance-free".
-  Achterkant: pruim kopbalk met logo en "Magnesium Bath Flakes · 1 kg" op een witte balk, daaronder alle verplichte tekst op crème.
+  Achterkant: pruim kopbalk met logo PLNS CHNGD / Plans Changed en "Magnesium Bath Flakes · 1 kg" op een witte balk, daaronder alle verplichte tekst op crème.
 - **Afloop (bleed):** 3 mm rondom. De achtergrondkleur loopt door tot de rand van de pdf, zodat er na
   het snijden geen witte randjes ontstaan. De snijlijn staat als TrimBox in de pdf, zodat de drukker hem
   automatisch ziet.
@@ -56,10 +59,10 @@ De hulplijnen staan **alleen** in de proef-png's, nooit in de pdf's.
 | Spray | Gebruik en waarschuwingen NL/DE/FR, LOT, taalcodes (Anton) | 6 pt |
 | Spray | Ingrediënten, adres, vertaling functie, "Made in the Netherlands", "Fragrance-free" | 5,5 pt (minimum dat we aanhouden) |
 | Spray | "12M" in het PAO-symbool | ca. 5,6 pt (symbool 7 mm hoog) |
-| Spray | "Body spray" (Anton) / "100 ml" (Anton) / productnaam (Anton) / logo | 7,5 / 11 / 11,5 / 14 pt; ℮-teken 3 mm hoog |
+| Spray | "Body spray" (Anton) / "100 ml" (Anton) / productnaam (Anton) / logo PLNS CHNGD (Anton) / "Plans Changed" | 7,5 / 11 / 11,5 / 12 / 5,5 pt; ℮-teken 3 mm hoog |
 | Badvlokken achterkant | Gebruik, waarschuwingen, ingrediënten, LOT | 7 pt; taalcodes 8,5 pt (Anton) |
-| Badvlokken achterkant | Adres en "Made in the Netherlands" | 6,5 pt; "12M" ca. 7,2 pt (symbool 9 mm); kop: logo 16 pt, productnaam 11 pt |
-| Badvlokken voorkant | Vertaling functie / onderbalk / "Bath flakes" / productnaam / "1 kg" / logo | 6,5 / 9 / 11 / 25 / 26 / 32 pt; ℮-teken 5 mm hoog |
+| Badvlokken achterkant | Adres en "Made in the Netherlands" | 6,5 pt; "12M" ca. 7,2 pt (symbool 9 mm); kop: logo PLNS CHNGD 12 pt, "Plans Changed" 6 pt, productnaam 11 pt |
+| Badvlokken voorkant | Vertaling functie / onderbalk / "Plans Changed" / "Bath flakes" / productnaam / "1 kg" / logo PLNS CHNGD | 6,5 / 9 / 9 / 11 / 25 / 26 / 30 pt; maan 10 mm; ℮-teken 5 mm hoog |
 
 Eenheden blijven in kleine letters ("ml", "kg"), ook in de Anton-letter: "ML"/"KG" is geen geldige eenheid.
 
@@ -116,7 +119,7 @@ Magnesiumspray is een zoutoplossing en de badvlokken komen in de badkamer. Daaro
    etiket. Laat weten welke nodig zijn; er is weinig ruimte op het spray-etiket.
 8. **"Made in the Netherlands"**: staat op beide etiketten en is door de eigenaar bevestigd (1 december 2026). Afgevinkt.
 9. **Adres**: "De Lelie 4, 0002" staat bij de KvK al aangepast, maar is daar nog niet zichtbaar.
-10. **CPNP**: Dusk & Co. is een nieuw merk; het product heeft waarschijnlijk een **eigen CPNP-melding**
+10. **CPNP**: PLNS CHNGD (voorheen werknaam Dusk & Co.) is een nieuw merk; het product heeft waarschijnlijk een **eigen CPNP-melding**
     nodig en het nieuwe etiket hoort in de PIF (zie `kennis/regelgeving.md`).
 11. **Kleur zak badvlokken** (kraft of crème) en **materiaal** voor het etiket bevestigen.
 
