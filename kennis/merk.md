@@ -6,6 +6,7 @@
 > Domeinen plnschngd.com/.nl/.eu/.de waren vrij op 2 dec 2026 (eigenaar registreert);
 > Instagram: @plnschngd (account hernoemd door eigenaar op 2 dec 2026; voorheen @duskandcoeu).
 > Merkcheck (TMview/BOIP, klasse 3) nog doen. CPNP-melding en etiket onder deze naam.
+> Productfoto's met het oude etiket "dusk & co." NIET meer gebruiken; alleen met PLNS CHNGD-etiket of zonder leesbaar etiket.
 > Verkoper blijft: Made and sold by Building Healthy Bodies B.V.
 
 
@@ -14,7 +15,7 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 
 ## Besluiten van de eigenaar
 
-- Dusk & Co. is een **zelfstandig merk** met eigen website, eigen Shopify-winkel en eigen Instagram.
+- PLNS CHNGD is een **zelfstandig merk** met eigen website, eigen Shopify-winkel en eigen Instagram.
   BHB als merk speelt geen rol in de presentatie (geen BHB-huisstijl, geen links naar de BHB-shop).
 - **Verkoper en verantwoordelijke persoon** is wel Building Healthy Bodies B.V. Vermelding:
   "Made and sold by Building Healthy Bodies B.V." met de bedrijfsgegevens hieronder
@@ -33,9 +34,8 @@ dat hier niet staat. Klopt iets niet meer, pas dan eerst dit bestand aan.
 - **Btw:** NL856445071B01
 - **E-mail (officieel, retouren, privacy):** vragen@teambhb.nl
 - **Oprichters:** Gia & Virgil
-- **Instagram:** @duskandcoeu (aangemaakt door eigenaar op 1 dec 2026; posten via Meta Business Suite, later via Graph API)
-- **Domein:** voorlopig vkoolbhb.github.io/dusk-and-co; duskandco.nl is vrij; duskandco.com
-  komt mogelijk begin januari 2027 vrij (redemption period)
+- **Instagram:** @plnschngd (hernoemd 2 dec 2026, voorheen @duskandcoeu; posten via Meta Business Suite of Posty)
+- **Domein:** voorlopig vkoolbhb.github.io/dusk-and-co; plnschngd.com/.nl worden door eigenaar geregistreerd (vrij op 2 dec 2026)
 - **Merkcheck:** nog niet gedaan (TMview, klasse 3, EU/Benelux/DE)
 
 > Het KvK-nummer 66212723 in de oude BHB-voorwaarden is fout. Niet overnemen.
@@ -93,7 +93,7 @@ wissel af. Niet gebruiken op droge huid of wondjes. Laat intrekken, eventueel na
 "Bewaar op een koele, droge plaats buiten direct zonlicht. Houd buiten bereik van kinderen."
 Ingrediënten: magnesiumchloride (Zechstein, Nederlandse bodem) en Nederlands bronwater; 30–35% magnesiumchloride.
 
-Te gebruiken voor Dusk & Co. (zonder "dagelijks", zonder claims):
+Te gebruiken voor PLNS CHNGD (zonder "dagelijks", zonder claims):
 - **Gebruik spray:** 3–5 sprays op de huid, bijvoorbeeld op voetzolen of benen. Wissel van plek. Laat intrekken;
   eventueel na 20 minuten afspoelen.
 - **Waarschuwingen spray:** niet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren.
@@ -102,7 +102,7 @@ Te gebruiken voor Dusk & Co. (zonder "dagelijks", zonder claims):
 - **Bewaren:** koel, droog, buiten direct zonlicht.
 - NIET overnemen: "voor maximale effectiviteit" (effectclaim), "100% natuurlijke oorsprong" (onderbouwing nodig),
   "dagelijks" als dosis, tallow-tip (BHB-product).
-- Let op: het huidige BHB-etiket mist een INCI-lijst; Dusk & Co. gebruikt "Ingredients: AQUA, MAGNESIUM CHLORIDE".
+- Let op: het huidige BHB-etiket mist een INCI-lijst; PLNS CHNGD gebruikt "Ingredients: AQUA, MAGNESIUM CHLORIDE".
 
 ### Gebruik badvlokken (controleren tegen etiket en PIF)
 
