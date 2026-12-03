@@ -18,7 +18,7 @@
     en: {
       products: {
         spray: {
-          name: 'Magnesium Spray', alt: 'Dusk & Co. magnesium spray in an amber glass bottle',
+          name: 'Magnesium Spray', alt: 'An amber glass bottle of magnesium spray',
           introduction: 'Magnesium chloride from Dutch soil and Dutch spring water, hand-filled in a dark glass bottle. A fragrance-free body spray to keep by your bedside.',
           details: [
             ['Ingredients', 'Aqua, Magnesium Chloride. Made with Dutch spring water and magnesium chloride from Dutch soil. Fragrance-free.'],
@@ -28,7 +28,7 @@
           ]
         },
         flakes: {
-          name: 'Magnesium Bath Flakes', alt: 'Dusk & Co. magnesium bath flakes in a resealable pouch',
+          name: 'Magnesium Bath Flakes', alt: 'Magnesium bath flakes in a resealable pouch',
           introduction: 'Mineral flakes of magnesium chloride from Dutch soil. Dissolve them in a warm bath or fill a basin for an evening foot soak.',
           details: [
             ['Ingredients', 'Magnesium Chloride. Magnesium chloride flakes from Dutch soil.'],
@@ -38,7 +38,7 @@
           ]
         },
         set: {
-          name: 'The Evening Set', size: 'Spray 100 ml + Bath Flakes 1 kg', alt: 'Dusk & Co. Magnesium Spray and Magnesium Bath Flakes',
+          name: 'The Evening Set', size: 'Spray 100 ml + Bath Flakes 1 kg', alt: 'An amber glass bottle of magnesium spray',
           introduction: 'The magnesium spray for your bedside and the bath flakes for your bath, together in one set.',
           details: [['Responsible person', responsible.en]]
         }
@@ -79,7 +79,7 @@
     nl: {
       products: {
         spray: {
-          name: 'Magnesiumspray', alt: 'Dusk & Co. magnesiumspray in een amberkleurige glazen fles',
+          name: 'Magnesiumspray', alt: 'Een amberkleurige glazen fles magnesiumspray',
           introduction: 'Magnesiumchloride uit de Nederlandse bodem en Nederlands bronwater, met de hand afgevuld in een donkere glazen fles. Een parfumvrije bodyspray, voor op je nachtkastje.',
           details: [
             ['Ingrediënten', 'Aqua, Magnesium Chloride. Gemaakt met Nederlands bronwater en magnesiumchloride uit de Nederlandse bodem. Parfumvrij.'],
@@ -89,7 +89,7 @@
           ]
         },
         flakes: {
-          name: 'Magnesium-badvlokken', alt: 'Dusk & Co. magnesium-badvlokken in een hersluitbare zak',
+          name: 'Magnesium-badvlokken', alt: 'Magnesium-badvlokken in een hersluitbare zak',
           introduction: 'Mineraalvlokken van magnesiumchloride uit de Nederlandse bodem. Los ze op in een warm bad, of vul een teiltje voor een voetenbad in de avond.',
           details: [
             ['Ingrediënten', 'Magnesium Chloride. Magnesiumchloridevlokken uit de Nederlandse bodem.'],
@@ -99,7 +99,7 @@
           ]
         },
         set: {
-          name: 'The Evening Set', size: 'Spray 100 ml + badvlokken 1 kg', alt: 'Dusk & Co. Magnesiumspray en Magnesium-badvlokken',
+          name: 'The Evening Set', size: 'Spray 100 ml + badvlokken 1 kg', alt: 'Een amberkleurige glazen fles magnesiumspray',
           introduction: 'De magnesiumspray voor op je nachtkastje en de badvlokken voor in bad, samen in één set.',
           details: [['Verantwoordelijke persoon', responsible.nl]]
         }
@@ -140,7 +140,7 @@
     de: {
       products: {
         spray: {
-          name: 'Magnesiumspray', alt: 'Dusk & Co. Magnesiumspray in einer bernsteinfarbenen Glasflasche',
+          name: 'Magnesiumspray', alt: 'Eine bernsteinfarbene Glasflasche Magnesiumspray',
           introduction: 'Magnesiumchlorid aus niederländischem Boden und niederländisches Quellwasser, von Hand in eine dunkle Glasflasche abgefüllt. Ein unparfümiertes Körperspray für deinen Nachttisch.',
           details: [
             ['Inhaltsstoffe', 'Aqua, Magnesium Chloride. Hergestellt mit niederländischem Quellwasser und Magnesiumchlorid aus niederländischem Boden. Parfümfrei.'],
@@ -150,7 +150,7 @@
           ]
         },
         flakes: {
-          name: 'Magnesium-Badeflocken', alt: 'Dusk & Co. Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
+          name: 'Magnesium-Badeflocken', alt: 'Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
           introduction: 'Mineralflocken: Magnesiumchlorid aus niederländischem Boden. Löse sie in einem warmen Bad auf oder fülle eine Schüssel für ein abendliches Fußbad.',
           details: [
             ['Inhaltsstoffe', 'Magnesium Chloride. Magnesiumchlorid-Flocken aus niederländischem Boden.'],
@@ -160,7 +160,7 @@
           ]
         },
         set: {
-          name: 'The Evening Set', size: 'Spray 100 ml + Badeflocken 1 kg', alt: 'Dusk & Co. Magnesiumspray und Magnesium-Badeflocken',
+          name: 'The Evening Set', size: 'Spray 100 ml + Badeflocken 1 kg', alt: 'Eine bernsteinfarbene Glasflasche Magnesiumspray',
           introduction: 'Das Magnesiumspray für deinen Nachttisch und die Badeflocken für dein Bad, zusammen in einem Set.',
           details: [['Verantwortliche Person', responsible.de]]
         }
@@ -203,10 +203,10 @@
 
   function initialiseShop() {
     const stock = {
-      spray: { size: '100 ml', price: 1995, image: assetUrl('assets/spray.webp'), ...text.products.spray },
-      flakes: { size: '1 kg', price: 2495, image: assetUrl('assets/flakes.webp'), ...text.products.flakes },
+      spray: { size: '100 ml', price: 1995, image: assetUrl('assets/spray-nolabel.webp'), ...text.products.spray },
+      flakes: { size: '1 kg', price: 2495, image: assetUrl('assets/flakes-nolabel.webp'), ...text.products.flakes },
       // Bundle: its own product with its own price (separately €44.90). Not part of the product pop-up routes.
-      set: { price: 3995, image: assetUrl('assets/spray.webp'), ...text.products.set }
+      set: { price: 3995, image: assetUrl('assets/spray-nolabel.webp'), ...text.products.set }
     };
     const productIds = Object.keys(stock);
     const currency = new Intl.NumberFormat(locale, {style: 'currency', currency: 'EUR'});
@@ -284,7 +284,7 @@
       dialog.innerHTML = `${closeButton}<div class="dusk-shop-product">
         <div class="dusk-shop-product-image"><img src="${item.image}" alt="${item.alt}"></div>
         <div class="dusk-shop-product-info">
-          <p class="dusk-shop-kicker">Dusk &amp; Co. · ${item.size}</p>
+          <p class="dusk-shop-kicker">PLNS CHNGD · ${item.size}</p>
           <h2 id="dusk-shop-title" tabindex="-1">${item.name}</h2>
           <p class="dusk-shop-price">${money(item.price)}</p><p class="dusk-shop-copy">${item.introduction}</p>
           <div class="dusk-shop-product-actions">${stepper(productQuantity, 'product', item.name)}<button type="button" class="dusk-shop-primary" data-add-selected="${id}">${text.addToBag}</button></div>
@@ -355,7 +355,7 @@
       const title = review && hasItems ? text.checkoutTitle : text.bagTitle;
       const count = productIds.reduce((sum, id) => sum + (cart[id] || 0), 0);
       const start = `${closeButton}<div class="dusk-shop-bag"><header class="dusk-shop-bag-header">
-        <p class="dusk-shop-kicker">Dusk &amp; Co.</p><h2 id="dusk-shop-title" tabindex="-1">${title}</h2></header>`;
+        <p class="dusk-shop-kicker">PLNS CHNGD</p><h2 id="dusk-shop-title" tabindex="-1">${title}</h2></header>`;
       if (!hasItems) {
         dialog.innerHTML = `${start}<div class="dusk-shop-empty"><p>${text.empty}</p><button class="dusk-shop-primary" type="button" data-shop-browse>${text.explore}</button></div></div>`;
         return;

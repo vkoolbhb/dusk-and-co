@@ -1,4 +1,4 @@
-# Launch-aanbod @duskandcoeu (voorstel)
+# Launch-aanbod PLNS CHNGD @plnschngd (voorstel)
 
 > Status: **voorstel**, nog niet besloten door de eigenaar en nog niet goedgekeurd door de
 > `regelgeving-controleur`. Een gekozen aanbod is een nieuw feit: eerst in `kennis/merk.md` zetten,
@@ -8,7 +8,7 @@
 ## Uitgangspunten
 
 - **Geen kortingspercentages en geen "van-voor"-prijzen.** Een "van"-prijs moet de laagste prijs van
-  de afgelopen 30 dagen zijn. Dusk & Co. is nieuw, er is dus nog geen prijsgeschiedenis.
+  de afgelopen 30 dagen zijn. PLNS CHNGD is nieuw, er is dus nog geen prijsgeschiedenis.
   De productprijzen blijven daarom gewoon: Magnesium Spray **€19,95**, Magnesium Bath Flakes **€24,95**.
 - We spelen met **verzending** en met **samen kopen**, niet met de productprijs.
 - Elke actie heeft een **vaste begin- en einddatum**. Niet verlengen na een "laatste kans"-bericht
@@ -113,7 +113,7 @@ laten checken voordat we die landen meenemen.
 **Opzet (voorstel)**
 - **Prijs:** 3x The Evening Set (1 Magnesium Spray 100 ml + 1 Magnesium Bath Flakes 1 kg, winkelwaarde €39,95 per prijs).
 - **Looptijd:** maandag 14 december 2026, 20:00 uur t/m vrijdag 18 december 2026, 23:59 uur.
-- **Meedoen:** volg @duskandcoeu en reageer onder de winactie-post op de vraag:
+- **Meedoen:** volg @plnschngd en reageer onder de winactie-post op de vraag:
   "Bad of nachtkastje: waar begint jouw avond?"
   (een sfeervraag: lokt geen antwoorden over slapen of gezondheid uit).
 - **Trekking:** zaterdag 19 december 2026, willekeurig uit alle geldige reacties.
@@ -133,10 +133,10 @@ Win The Evening Set.
 We geven 3x The Evening Set weg: een Magnesium Spray (100 ml) en een zak Magnesium Bath Flakes (1 kg).
 
 Zo doe je mee:
-1. Volg @duskandcoeu
+1. Volg @plnschngd
 2. Reageer hieronder: bad of nachtkastje, waar begint jouw avond?
 
-Meedoen kan t/m vrijdag 18 december 2026, 23:59 uur. Alleen voor inwoners van Nederland van 18 jaar en ouder. Deelname is gratis, aankoop is niet nodig. Op zaterdag 19 december kiezen we willekeurig 3 winnaars en sturen we ze een bericht vanaf @duskandcoeu. Let op: wij vragen nooit om betaalgegevens.
+Meedoen kan t/m vrijdag 18 december 2026, 23:59 uur. Alleen voor inwoners van Nederland van 18 jaar en ouder. Deelname is gratis, aankoop is niet nodig. Op zaterdag 19 december kiezen we willekeurig 3 winnaars en sturen we ze een bericht vanaf @plnschngd. Let op: wij vragen nooit om betaalgegevens.
 Deze actie staat los van Instagram en wordt niet door Instagram gesponsord of beheerd.
 Actievoorwaarden: zie de eerste reactie.
 
@@ -145,22 +145,22 @@ Actievoorwaarden: zie de eerste reactie.
 Gewinnspiel: Die Teilnahme ist leider nur mit Wohnsitz in den Niederlanden möglich.
 ```
 
-- **Hashtags:** `#duskandco #avondritueel #abendritual #magnesiumspray #magnesiumflakes`
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #magnesiumspray #magnesiumflakes`
 
 **Actievoorwaarden winactie "Win The Evening Set" (kort)**
 
-1. **Organisator:** Building Healthy Bodies B.V. (merk Dusk & Co.), De Lelie 4, 0002, 4322 NP Scharendijke,
+1. **Organisator:** Building Healthy Bodies B.V. (merk PLNS CHNGD, "Plans Changed"), De Lelie 4, 0002, 4322 NP Scharendijke,
    KvK 42028038, vragen@teambhb.nl.
 2. **Looptijd:** van maandag 14 december 2026, 20:00 uur t/m vrijdag 18 december 2026, 23:59 uur
    (Nederlandse tijd). Reacties daarna tellen niet mee.
 3. **Wie mag meedoen:** inwoners van Nederland van 18 jaar of ouder. Medewerkers van de organisator
    en hun gezinsleden zijn uitgesloten.
-4. **Meedoen:** volg @duskandcoeu en plaats een reactie onder de winactie-post. Meedoen is gratis; een
+4. **Meedoen:** volg @plnschngd en plaats een reactie onder de winactie-post. Meedoen is gratis; een
    aankoop is niet nodig. Eén kans per persoon, ongeacht het aantal reacties.
 5. **Prijs:** 3 prijzen, elk The Evening Set: 1 Magnesium Spray (100 ml) en 1 Magnesium Bath Flakes (1 kg),
    winkelwaarde €39,95 per prijs. De prijs is niet in te wisselen voor geld en niet overdraagbaar.
 6. **Winnaars:** op zaterdag 19 december 2026 kiezen we willekeurig 3 winnaars uit alle geldige reacties.
-   We sturen de winnaars een bericht vanaf het account @duskandcoeu. Reageert een winnaar niet binnen
+   We sturen de winnaars een bericht vanaf het account @plnschngd. Reageert een winnaar niet binnen
    7 dagen, dan kiezen we op dezelfde manier een nieuwe winnaar. We noemen de winnaars alleen met hun
    toestemming in een story.
 7. **Verzending:** we sturen de prijs gratis naar een adres in Nederland, binnen 3–5 werkdagen na

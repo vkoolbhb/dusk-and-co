@@ -1,357 +1,378 @@
 # Instagram week 1: maandag 7 t/m zondag 13 december 2026 (launch)
 
-> Status: concept, nog niet goedgekeurd door de `regelgeving-controleur`.
-> Account: @duskandcoeu. Link: `vkoolbhb.github.io/dusk-and-co` (**tijdelijke link**).
+> Status: concept, versie 2 (nieuwe formats), nog niet goedgekeurd door de `regelgeving-controleur`.
+> Account: @plnschngd (merk PLNS CHNGD, "Plans Changed"). Link: `vkoolbhb.github.io/dusk-and-co` (**tijdelijke link**).
 > Eerst de punten onder "Vóór de eerste post" in `strategie.md` afvinken (shop live, CPNP, account).
 > Blokken met **[ALLEEN BIJ LAUNCH-AANBOD]** pas gebruiken als de eigenaar een aanbod uit
 > `launch-aanbod.md` heeft gekozen en het op de site en in Shopify staat. Anders weglaten.
 
+## Wat is er nieuw (versie 2)
+
+- Formats volgens `kennis/concept-blauwdruk.md`: **witte balk met stelling**, **witte-balk-koppen op foto**,
+  **tweet-kaart**, **lijstje**, **uitleg-carrousel** en **oprichter-reels** (Gia & Virgil filmen zelf).
+- Tekst in beeld: **Engels** (merkstem). Captions: **Nederlands en Duits** onder elkaar.
+- Beelden: `media-v2/` (gemaakt met `templates/render-v2.js`), overzicht in `media-v2/manifest-v2.json`.
+  De oude beelden in `media/` blijven als archief.
+- Sfeerfoto's zijn **echte foto's** (CC0 / publiek domein via Openverse). Licenties: `foto/LICENTIES.md`.
+  Het zijn sfeerbeelden: ze tonen nooit ons product en niet de herkomst van het magnesiumchloride zelf.
+- De oude productfoto's toonden het oude etiket. Daarom staat er voorlopig een **effen pruim vlak met maan** op
+  elke slide met fles of zak: vervangen door een echte foto met PLNS CHNGD-etiket (kleur zak nog bevestigen, zie `merk.md`).
+  `docs/assets/ritual.webp` (vlokken boven het bad, geen etiket) lijkt een gestileerd/AI-beeld: bij die post het
+  **AI-label** van Instagram aanzetten.
+- Reel-scripts: `reels-scripts.md`. De covers in `media-v2/` zijn voorlopig; liefst vervangen door een still uit
+  de eigen video met dezelfde witte tekstkaders.
+
+## Vaste regels voor deze week
+
+- Nooit iets over slapen, stress, kramp, spieren, herstel, energie, tekorten, opname via de huid of gezondheid,
+  ook niet als grap, vraag of hashtag. Stellingen gaan over **gewoontes** (schermen, de avond, rituelen).
+- Geen bed of liggende mensen bij de spray. Geen "voor het slapengaan" of "lights out".
+- **Nooit een glas, mok of drinken in beeld bij magnesium of het product** (supplementgevoel).
+- Over het maken: **passief of neutraal** ("wordt met de hand afgevuld"), niet "wij vullen af / wij mengen"; dat is niet bevestigd.
+  "Zelf ingepakt" / "packed by us" mag wel.
+- Het woord "Zechstein" nergens gebruiken (besluit eigenaar, zie `merk.md`).
+- INCI ("Aqua, Magnesium Chloride" / "twee ingrediënten") staat deze week nergens; pas gebruiken na bevestiging
+  tegen etiket en PIF (zie `merk.md`).
+- The Evening Set pas noemen als de set op de site en in Shopify staat.
+- Antwoorden op vragenstickers met claims niet delen; privé het standaardantwoord sturen (zie `strategie.md`).
+
 Overzicht
 
-| Dag | Datum | Feed | Pijler |
-|---|---|---|---|
-| Ma | 7 dec | Carrousel: welkom | Ritueel + product |
-| Di | 8 dec | Reel 1: de spray | Product & gebruik |
-| Wo | 9 dec | Carrousel: herkomst | Herkomst & handgemaakt |
-| Do | 10 dec | Alleen stories | Community |
-| Vr | 11 dec | Reel 2: het bad | Ritueel |
-| Za | 12 dec | Carrousel: badvlokken gebruiken | Product & gebruik |
-| Zo | 13 dec | Post: Gia & Virgil | Achter de schermen |
+| Dag | Datum | Feed | Format | Tekst in beeld (kop) |
+|---|---|---|---|---|
+| Ma | 7 dec | Carrousel (3) | Witte balk met stelling + 2 productslides | THE EVENING IS THE ONLY PART OF THE DAY NOBODY ELSE HAS BOOKED. GUARD IT. |
+| Di | 8 dec | Reel 1 | Oprichter-reel (Gia) | THINGS I STOPPED DOING AFTER 9PM |
+| Wo | 9 dec | Carrousel (6) | Uitleg: herkomst | WHERE YOUR EVENING RITUAL COMES FROM. SPOILER: NOT VERY FAR. |
+| Do | 10 dec | Post | Tweet-kaart | my evening routine is 10% ritual and 90% negotiating with myself about "one more episode". |
+| Vr | 11 dec | Reel 2 | Oprichter-reel (Virgil) | FRIDAY NIGHT PLANS: CANCELLED. BATH: RUNNING. |
+| Za | 12 dec | Post | Lijstje in tweet-kaart | green flags in an evening routine: … what did we miss? |
+| Zo | 13 dec | Post | Witte-balk-koppen op foto | THE ONLY MEETING / I ATTEND AFTER 9PM. |
 
-Hashtags: steeds 3 vast (`#duskandco #avondritueel #abendritual`) + 2 wissel (zie `strategie.md`).
+Hashtags: steeds 4 vast (`#plnschngd #planschanged #avondritueel #abendritual`) + 2 wissel (zie `strategie.md`).
+
+Stories: elke dag 2 frames: (1) repost van de post of reel, (2) één poll, quiz of vraag. Bestanden in
+`media-v2/stories/`. De sticker zet je zelf in Instagram op de lege plek midden/onder.
 
 ---
 
-## Maandag 7 december 2026: launch-carrousel
+## Maandag 7 december 2026: stelling + de twee producten
 
-- **Type:** carrousel (6 slides, 4:5)
-- **Doel:** het merk voorstellen, beide producten en prijzen laten zien, eerste volgers.
+- **Type:** carrousel (3 slides, 4:5)
+- **Format:** witte balk met stelling (slide 1), daarna dezelfde opmaak met de productfoto's.
+- **Doel:** launch: het merk neerzetten met een stelling, daarna beide producten en prijzen.
 - **Tijdstip:** 20:00
-
-**Beeldidee en tekst in beeld**
 
 | Slide | Beeld | Tekst in beeld |
 |---|---|---|
-| 1 | `docs/assets/hero.webp` (bijsnijden naar 4:5, fles + lamp in beeld) | **The art of winding down.** / klein: dusk & co. |
-| 2 | `docs/assets/spray.webp` | Magnesium Spray · 100 ml · €19,95 |
-| 3 | `docs/assets/flakes.webp` | Magnesium Bath Flakes · 1 kg · €24,95 |
-| 4 | `docs/assets/ritual.webp` | Zechstein-magnesiumchloride uit Nederland / aus den Niederlanden |
-| 5 | Effen pruim (#38212e), crème letters | Parfumvrij · Parfümfrei / Spray met de hand afgevuld · von Hand abgefüllt / Zelf ingepakt in NL · Selbst verpackt in NL |
-| 6 | Effen crème (#fbf8f3), pruim letters, maan-icoon | Link in bio · NL gratis verzending vanaf €35 · BE/DE gratis vanaf €49,95 |
+| 1 | `foto/avondlucht-meer.jpg` (avondlucht boven het water, kale boom) | **THE EVENING IS THE ONLY PART OF THE DAY NOBODY ELSE HAS BOOKED. GUARD IT.** |
+| 2 | effen pruim vlak met maan (voorlopig; vervangen door echte foto met PLNS CHNGD-etiket) | Kop: **MEET THE EVENING SHIFT.** / onderbalk: Magnesium Spray · 100 ml · fragrance-free · €19,95 |
+| 3 | effen pruim vlak met maan (voorlopig; vervangen door echte foto met PLNS CHNGD-etiket) | Kop: **AND ITS BATH-NIGHT COLLEAGUE.** / onderbalk: Magnesium Bath Flakes · 1 kg · bath or foot bath · €24,95 |
 
 **Caption**
 
 ```
-The art of winding down.
+The evening is the only part of the day nobody else has booked.
 
-Hallo, wij zijn dusk & co. Twee kleine manieren om de dag af te sluiten: een magnesiumspray voor bij je nachtkastje en magnesium-badvlokken voor in bad.
+Daarom zijn wij PLNS CHNGD — Plans Changed. We maken twee dingen voor dat stuk van de dag: een magnesiumspray voor op je nachtkastje en magnesium-badvlokken voor in bad of voetenbad.
 
-Ons magnesiumchloride komt rechtstreeks van de Zechstein-bron in Nederland. De spray maken we met Nederlands bronwater en vullen we met de hand af, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.
+Ons magnesiumchloride komt uit de Nederlandse bodem. De spray wordt gemaakt met Nederlands bronwater en met de hand afgevuld, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.
 
 Magnesium Spray, 100 ml: €19,95
 Magnesium Bath Flakes, 1 kg: €24,95
-Verzending Nederland €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.
+Verzending NL €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.
 
-Shop via de link in bio.
+Swipe voor de twee. Shop via de link in bio.
 Gia & Virgil
 
 — DE —
 
-Hallo, wir sind dusk & co. Zwei kleine Wege, den Tag ausklingen zu lassen: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne.
+Der Abend ist der einzige Teil des Tages, den sonst niemand verplant hat.
 
-Unser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Das Spray stellen wir mit niederländischem Quellwasser her und füllen es in kleinen Chargen von Hand ab. Parfümfrei. Jede Bestellung packen wir selbst.
+Deshalb gibt es PLNS CHNGD — Plans Changed. Wir machen zwei Dinge für diesen Teil des Tages: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne oder ein Fußbad.
+
+Unser Magnesiumchlorid kommt aus niederländischem Boden. Das Spray wird mit niederländischem Quellwasser hergestellt und in kleinen Chargen von Hand abgefüllt. Parfümfrei. Jede Bestellung packen wir selbst.
 
 Magnesium Spray, 100 ml: 19,95 €
 Magnesium Bath Flakes, 1 kg: 24,95 €
 Versand nach Deutschland und Belgien 9,95 €, kostenlos ab 49,95 €.
 
-Zum Shop über den Link in der Bio.
+Wische für beide. Zum Shop über den Link in der Bio.
 Gia & Virgil
 ```
 
 **[ALLEEN BIJ LAUNCH-AANBOD]** extra regel onder de prijzen (NL / DE): zie de exacte tekst in `launch-aanbod.md`.
 
 - **CTA:** Shop via de link in bio / Zum Shop über den Link in der Bio.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #magnesiumspray #eveningritual`
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #magnesiumspray #slowliving`
+- **Let op:** slide 2 en 3: voorlopig maan-vlak; AI-label alleen nodig als hier later een AI-beeld komt.
 
-**Stories (5 frames)**
+**Stories**
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | hero.webp, langzaam inzoomen | Welkom bij dusk & co. / Willkommen | — |
-| 2 | Repost van de carrousel | Nieuw: onze eerste post / Unser erster Post | — |
-| 3 | spray.webp | Magnesium Spray · 100 ml · €19,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
-| 4 | ritual.webp | Jouw avond? / Dein Abend? | **Poll:** "Bad / Badewanne" vs "Nachtkastje / Nachttisch" |
-| 5 | Effen pruim | Volg ons voor meer avondrituelen / Folge uns | **Vraag-sticker:** "Wat hoort bij jouw avond? / Was gehört zu deinem Abend?" |
-
-Let op bij frame 5: alleen antwoorden zonder claims delen (zie moderatie in `strategie.md`).
+| 1 | Repost slide 1 | NEW POST · nieuwe post / neuer Post | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
+| 2 | `foto/antiek-badkamer.jpg` | BATH OR NIGHTSTAND? · Bad of nachtkastje? / Badewanne oder Nachttisch? | **Poll:** "Bad / Bad" vs "Nachtkastje / Nachttisch" |
 
 ---
 
-## Dinsdag 8 december 2026: Reel 1, de spray
+## Dinsdag 8 december 2026: Reel 1, Gia
 
-- **Type:** reel (9:16), basis: `docs/assets/spray-reel.mp4` (10,4 s, tekst in beeld is al Engels ingebrand)
-- **Doel:** hoofdproduct laten zien in gebruik; bereik bij niet-volgers.
+- **Type:** reel (9:16), **nieuw te filmen door Gia met de telefoon**, 20–25 s
+- **Format:** oprichter-reel. Script, shotlijst en ondertitels: `reels-scripts.md`, **Reel 1**.
+- **Hook (tekst in beeld, eerste 2 s):** THINGS I STOPPED DOING AFTER 9PM
+- **Cover:** `media-v2/2026-12-08_reel-1_cover.jpg` (voorlopig; liefst een still uit de eigen video)
 - **Tijdstip:** 20:30
-
-> **Let op, opnieuw monteren nodig (eigenaar):** de bestaande video heeft ingebrande tekst
-> ("One last thing before lights out.") en een shot van 3–8 s waarin de spray op het onderbeen wordt
-> ingemasseerd, met bed op de achtergrond. Die tekst en dat shot mogen niet blijven. Kies een van twee:
-> 1. de reel **opnieuw monteren zonder de ingebrande tekst**, met de nieuwe tekst hieronder, en het
->    been-shot vervangen door een nieuw shot: voetzool met sok of plaid, **zonder bed** in beeld; of
-> 2. het shot van 3–8 s **eruit knippen** (dan wordt de reel ca. 5 s) en de ingebrande tekst in het
->    eerste shot afdekken of opnieuw monteren.
-> De reel niet publiceren zolang de oude ingebrande tekst of het been-shot met bed erin zit.
-
-**Storyboard (na nieuwe montage)**
-
-| Tijd | Shot | Tekst in beeld | Voice-over (optioneel) |
-|---|---|---|---|
-| 0–3 s | Hand houdt de amberkleurige fles vast, lamp op de achtergrond (geen bed in beeld; zo nodig bijsnijden) | Your evening ritual, *in amber glass.* | NL: "Eén laatste ding voor je avondritueel." / DE: "Noch eine Sache für dein Abendritual." |
-| 3–8 s | **Nieuw shot:** hand masseert de spray in op de voetzool, sok of plaid in beeld, zittend op een stoel of bank, **geen bed**. (Of dit shot weglaten, zie hierboven.) | The two ingredients: Dutch spring water. Zechstein magnesium chloride. | NL: "Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride." / DE: "Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid." |
-| 8–10,4 s | Packshot fles op pruim achtergrond | dusk & co. · Magnesium Spray · Shop the evening ritual | — |
-
-- **Cover:** packshot van de fles, of de fles op het nachtkastje (telefoonfoto, lamp aan), met de tekst
-  "Your evening ritual, in amber glass." Geen frame met bed of been als cover.
-- **INCI:** "Twee ingrediënten / The two ingredients" pas publiceren na bevestiging tegen etiket en PIF
-  (zie `merk.md`). Klopt het niet: die tekst en voice-over weglaten.
-- **Muziek:** Instagram-bibliotheek voor zakelijke accounts, rustige piano of ambient (zoek "soft piano"). Volume laag als er voice-over is.
-- **Ondertiteling:** automatische ondertitels aan als er voice-over is; controleren op fouten.
 
 **Caption**
 
 ```
-Your evening ritual, in amber glass.
+Things I stopped doing after 9pm. Wat staat er op jouw lijstje?
 
-Spray 3–5 keer op je voetzolen of benen, masseer zachtjes in en laat intrekken; afspoelen na 20 minuten mag. Twee ingrediënten: Nederlands bronwater en Zechstein-magnesiumchloride. Met de hand afgevuld in amberkleurig glas. Parfumvrij.
+Mijn avond begint met de grote lamp uit en mijn telefoon in de la. Daarna de spray: 3–5 keer op mijn voetzolen, even laten intrekken, sokken aan en een boek. Meer is het niet.
 
 Magnesium Spray, 100 ml: €19,95. Link in bio.
+Gia
 
 — DE —
 
-Sprühe 3–5 Mal auf deine Fußsohlen oder Beine, massiere es sanft ein und lass es einziehen; Abspülen nach 20 Minuten ist möglich. Zwei Zutaten: niederländisches Quellwasser und Zechstein-Magnesiumchlorid. Von Hand abgefüllt in Braunglas. Parfümfrei.
+Dinge, die ich nach 21 Uhr nicht mehr mache. Was steht auf deiner Liste?
+
+Mein Abend beginnt mit großem Licht aus und dem Handy in der Schublade. Danach das Spray: 3–5 Mal auf die Fußsohlen, kurz einziehen lassen, Socken an und ein Buch. Mehr ist es nicht.
 
 Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.
+Gia
 ```
 
-- **CTA:** Link in bio.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #magnesiumspray #parfumvrij`
+- **CTA:** Vertel je lijstje in de reacties / Erzähl es uns in den Kommentaren.
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #metime #feierabend`
 
-**Stories (4 frames)**
+**Stories**
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | Repost reel | Nieuwe reel / Neues Reel | — |
-| 2 | Close-up fles op nachtkastje (telefoonfoto, lamp aan) | Voetzolen of benen? / Fußsohlen oder Beine? | **Poll:** "Voetzolen / Fußsohlen" vs "Benen / Beine" |
-| 3 | Effen crème | Hoeveel ingrediënten zitten er in de spray? / Wie viele Zutaten? | **Quiz:** 1 / **2** (juist) / 5 |
-| 4 | Antwoord-frame, spray.webp | 2: Aqua, Magnesium Chloride | **Link-sticker** "Shop de spray" → `vkoolbhb.github.io/dusk-and-co` |
-
-Let op: de caption ("Twee ingrediënten" / "Zwei Zutaten") en de quiz in frame 3–4 ("2: Aqua, Magnesium Chloride") pas
-publiceren na bevestiging van de INCI tegen etiket en PIF (zie `merk.md`). Niet bevestigd: de ingrediëntenzin
-uit de caption halen en frame 3–4 vervangen door een quiz over de inhoud (50 ml / **100 ml** / 250 ml).
+| 1 | Repost reel (cover) | NEW REEL · nieuwe reel / neues Reel | — |
+| 2 | `foto/waxinelichtjes.jpg` | WHAT DID YOU STOP DOING AFTER 9PM? · Wat doe jij niet meer na 21:00? / Was machst du nach 21 Uhr nicht mehr? | **Vraag-sticker** |
 
 ---
 
-## Woensdag 9 december 2026: herkomst
+## Woensdag 9 december 2026: herkomst (uitleg-carrousel)
 
-- **Type:** carrousel (5 slides)
-- **Doel:** vertrouwen opbouwen met herkomst en handwerk.
+- **Type:** carrousel (6 slides, 4:5)
+- **Format:** uitleg-carrousel; elke slide een witte balk met korte kop en een foto eronder.
+- **Doel:** vertrouwen met herkomst en handwerk.
 - **Tijdstip:** 20:00
-
-**Beeldidee en tekst in beeld**
 
 | Slide | Beeld | Tekst in beeld |
 |---|---|---|
-| 1 | ritual.webp (vlokken boven water) | From the Zechstein source *to your nightstand.* |
-| 2 | Telefoonfoto: handvol vlokken in een keramisch schaaltje, daglicht | 1. Magnesiumchloride, rechtstreeks van de Zechstein-bron in Nederland |
-| 3 | Telefoonfoto: kan/fles Nederlands bronwater naast lege amberkleurige flessen | 2. Gemengd met Nederlands bronwater (spray) |
-| 4 | Telefoonfoto: handen die een fles afvullen of een dop opdraaien, schone werktafel | 3. Met de hand afgevuld, in kleine batches |
-| 5 | Telefoonfoto: ingepakte bestelling op tafel | 4. Zelf ingepakt in Nederland |
+| 1 | `foto/molen-meer.jpg` (molen aan het water; **eigenaar: controleer dat dit Nederland is**, anders vervangen door eigen foto) | **WHERE YOUR EVENING RITUAL COMES FROM. SPOILER: NOT VERY FAR.** |
+| 2 | `docs/assets/ritual.webp` (vlokken boven het bad) | **1. MAGNESIUM CHLORIDE FROM DUTCH SOIL.** |
+| 3 | Effen pruim vlak met maan-icoon (geen glas, geen water schenken) | **2. FOR THE SPRAY: MIXED WITH DUTCH SPRING WATER.** |
+| 4 | effen pruim vlak met maan (voorlopig; vervangen door echte foto met PLNS CHNGD-etiket) | **3. FILLED BY HAND, IN SMALL BATCHES, INTO AMBER GLASS.** |
+| 5 | effen pruim vlak met maan (voorlopig; vervangen door echte foto met PLNS CHNGD-etiket) | **4. THE BATH FLAKES: 1 KG IN A RESEALABLE BAG. FRAGRANCE-FREE, LIKE THE SPRAY.** |
+| 6 | Effen pruim vlak met maan-icoon (**vervangen door foto van een eigen pakket** zodra die er is) | **5. PACKED BY US. IN THE NETHERLANDS.** |
 
-Opnametip: schone werkplek, haren vast, geen rommel; dit moet laten zien hoe zorgvuldig het gebeurt.
+Slide 3 en 6 zijn bewust effen: nooit een glas, mok of drinken bij magnesium. Slide 6 later vervangen door een
+telefoonfoto van een eigen, ingepakte bestelling (zonder etiketten of logo's van anderen) met dezelfde kop.
 
 **Caption**
 
 ```
-From the Zechstein source to your nightstand.
+Waar komt je avondritueel vandaan? Dichterbij dan je denkt.
 
-Ons magnesiumchloride kopen we rechtstreeks in bij de Zechstein-bron in Nederland. Voor de spray mengen we het met Nederlands bronwater en vullen we elke fles met de hand af, in kleine batches. Daarna pakken we je bestelling zelf in.
+1. Ons magnesiumchloride komt uit de Nederlandse bodem.
+2. Voor de spray wordt het gemengd met Nederlands bronwater.
+3. Elke fles wordt met de hand afgevuld, in kleine batches, in amberkleurig glas.
+4. De badvlokken: 1 kg in een hersluitbare zak. Net als de spray parfumvrij.
+5. Je bestelling pakken we zelf in, hier in Nederland.
 
-Swipe voor het hele verhaal.
+Bewaar deze post voor als iemand vraagt waar het vandaan komt.
 
 — DE —
 
-Unser Magnesiumchlorid beziehen wir direkt von der Zechstein-Quelle in den Niederlanden. Für das Spray mischen wir es mit niederländischem Quellwasser und füllen jede Flasche in kleinen Chargen von Hand ab. Danach packen wir deine Bestellung selbst.
+Woher kommt dein Abendritual? Näher, als du denkst.
 
-Wische für die ganze Geschichte.
+1. Unser Magnesiumchlorid kommt aus niederländischem Boden.
+2. Für das Spray wird es mit niederländischem Quellwasser gemischt.
+3. Jede Flasche wird in kleinen Chargen von Hand in Braunglas abgefüllt.
+4. Die Badeflocken: 1 kg im wiederverschließbaren Beutel. Wie das Spray parfümfrei.
+5. Deine Bestellung packen wir selbst, hier in den Niederlanden.
+
+Speichere diesen Post für die nächste Frage, woher es kommt.
 ```
 
-- **CTA:** Swipe / Wische; daarna link in bio.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #zechstein #handgemaakt`
+- **CTA:** Bewaar / Speichern; daarna link in bio.
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #madeinthenetherlands #handgemaakt`
+- **Let op:** de kleur van de zak (kraft/crème) is nog niet bevestigd; slide 5 pas plaatsen als het beeld het
+  echte product eerlijk toont.
 
-**Stories (4 frames)**
-
-| Frame | Beeld | Tekst in beeld | Sticker |
-|---|---|---|---|
-| 1 | Repost carrousel | Waar komt het vandaan? / Woher kommt es? | — |
-| 2 | Effen pruim | Waar komt ons magnesiumchloride vandaan? / Woher kommt unser Magnesiumchlorid? | **Quiz:** **Zechstein-bron in Nederland** (juist) / Uit de zee / Uit de bergen |
-| 3 | Telefoonvideo 5 s: rij amberkleurige flessen | Met de hand afgevuld / Von Hand abgefüllt | **Emoji-slider** (maan-emoji): "Benieuwd naar het afvullen? / Neugierig?" |
-| 4 | flakes.webp | Ook in de badvlokken: Zechstein-magnesiumchloride | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
-
----
-
-## Donderdag 10 december 2026: alleen stories (community)
-
-- **Type:** stories (5 frames), geen feed-post
-- **Doel:** interactie, vragen verzamelen voor de FAQ-carrousel in week 2.
+**Stories**
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | Telefoonfoto: lamp aan, kopje thee, boek, fles op nachtkastje | Hoe ziet jouw avond eruit? / Wie sieht dein Abend aus? | — |
-| 2 | Zelfde sfeer, ander hoekje | Lamp of kaars? / Lampe oder Kerze? | **Poll:** "Lamp / Lampe" vs "Kaars / Kerze" |
-| 3 | Effen crème | Hoe laat begint jouw avondritueel? / Wann beginnt dein Abendritual? | **Poll:** "Voor 21:00 / Vor 21 Uhr" vs "Na 21:00 / Nach 21 Uhr" |
-| 4 | Effen pruim | Stel je vraag over dusk & co. / Frag uns etwas | **Vraag-sticker:** "Wat wil je weten? / Was möchtest du wissen?" |
-| 5 | spray.webp + flakes.webp naast elkaar | Spray €19,95 · Flakes €24,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
-
-Vragen over gezondheid, slapen, kramp, enz.: niet beantwoorden in een story; privé het standaardantwoord sturen (zie `strategie.md`).
+| 1 | Repost slide 1 | NEW POST · nieuwe post / neuer Post | — |
+| 2 | `foto/molen-meer.jpg` | QUIZ: WHERE DOES OUR MAGNESIUM CHLORIDE COME FROM? · Waar komt het vandaan? / Woher kommt es? | **Quiz:** **Uit de Nederlandse bodem / Aus niederländischem Boden** (juist) / Uit de zee / Aus dem Meer / Uit de bergen / Aus den Bergen |
 
 ---
 
-## Vrijdag 11 december 2026: Reel 2, het bad
+## Donderdag 10 december 2026: tweet-kaart
 
-- **Type:** reel (9:16), basis: `docs/assets/bath-reel.mp4` (9,5 s, Engelse tekst ingebrand)
-- **Doel:** badvlokken laten zien; vrijdagavond = badavond.
+- **Type:** post (1 beeld, 4:5)
+- **Format:** tweet-kaart van PLNS CHNGD (@plnschngd) op een sfeerfoto (regen op het raam, avond).
 - **Tijdstip:** 20:00
-
-**Storyboard**
-
-| Tijd | Shot | Tekst in beeld (al in video) | Voice-over (optioneel) |
-|---|---|---|---|
-| 0–3 s | Hand met schaaltje vlokken boven het bad, warm licht | My kind *of nightlife.* | — (alleen muziek werkt hier beter) |
-| 3–7 s | Vlokken glijden uit het schaaltje in het water | Warm water. *Mineral flakes.* | NL: "Warm water. Een handvol vlokken." / DE: "Warmes Wasser. Eine Handvoll Flocken." |
-| 7–9,5 s | Packshot zak op roze/terra achtergrond | Magnesium Bath Flakes · Shop the bath ritual | — |
-
-- **Cover:** frame 0–3 s, "My kind of nightlife."
-- **Muziek:** Instagram-bibliotheek voor zakelijke accounts, zacht akoestisch of lo-fi (zoek "acoustic soft" of "lo-fi").
+- **Beeld:** `foto/regen-raam-nacht.jpg`, donker gemaakt, witte kaart in het midden.
+- **Tekst in beeld (tweet):** my evening routine is 10% ritual and 90% negotiating with myself about "one more episode".
 
 **Caption**
 
 ```
-My kind of nightlife.
+Eerlijk is eerlijk. Hoeveel afleveringen is "nog eentje" bij jou?
 
-Vrijdagavond: bad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.
+Ons ritueel: eerst de spray. 3–5 keer op je voetzolen, sokken aan, en dan pas de afstandsbediening. Lukt dat altijd? Nee. Maar het moment is er wel.
+
+— DE —
+
+Mal ehrlich: Wie viele Folgen sind bei dir "nur noch eine"?
+
+Unser Ritual: zuerst das Spray. 3–5 Mal auf die Fußsohlen, Socken an, und erst dann die Fernbedienung. Klappt das immer? Nein. Aber der Moment ist da.
+```
+
+- **CTA:** Reageer met je aantal afleveringen / Schreib es in die Kommentare.
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #metime #feierabend`
+- **Let op voor de controleur:** "Lukt dat altijd? Nee." / "Klappt das immer? Nein." gaat over de gewoonte (eerst de spray, dan pas tv),
+  niet over een effect van het product.
+
+**Stories**
+
+| Frame | Beeld | Tekst in beeld | Sticker |
+|---|---|---|---|
+| 1 | Repost post | NEW POST · nieuwe post / neuer Post | — |
+| 2 | `foto/regen-raam-nacht.jpg` | ONE MORE EPISODE? · Nog eentje? / Noch eine Folge? | **Poll:** "Ja, natuurlijk / Klar" vs "Nee, boek / Nein, Buch" |
+
+---
+
+## Vrijdag 11 december 2026: Reel 2, Virgil
+
+- **Type:** reel (9:16), **nieuw te filmen door Virgil met de telefoon**, 20–25 s
+- **Format:** oprichter-reel. Script: `reels-scripts.md`, **Reel 2**.
+- **Hook (tekst in beeld, eerste 2 s):** FRIDAY NIGHT PLANS: CANCELLED. BATH: RUNNING.
+- **Cover:** `media-v2/2026-12-11_reel-2_cover.jpg` (voorlopig)
+- **Tijdstip:** 20:00
+
+**Caption**
+
+```
+Friday night plans: cancelled. Bath: running. Plans changed.
+
+Bad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.
+
+Lees voor gebruik altijd het etiket.
 
 Magnesium Bath Flakes, 1 kg in een hersluitbare zak: €24,95. Link in bio.
 
 — DE —
 
-Freitagabend: Badewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.
+Freitagabend-Pläne: abgesagt. Badewanne: läuft. Plans changed.
+
+Badewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.
+
+Bitte vor der Anwendung das Etikett lesen.
 
 Magnesium Bath Flakes, 1 kg im wiederverschließbaren Beutel: 24,95 €. Link in der Bio.
 ```
 
 - **CTA:** Link in bio.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #badritueel #badezeit`
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #badritueel #badezeit`
 
-**Stories (4 frames)**
+**Stories**
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | Repost reel | Badavond? / Badeabend? | — |
-| 2 | ritual.webp | Hoe graag wil jij nu in bad? / Wie gern würdest du jetzt baden? | **Emoji-slider** (bad-emoji) |
-| 3 | Effen crème | Hoeveel gram vlokken voor een voetenbad? / Wie viel Gramm für ein Fußbad? | **Quiz:** 10–20 g / **50–100 g** (juist) / 1 kg |
-| 4 | flakes.webp | 1 kg · €24,95 | **Link-sticker** "Shop de vlokken" → `vkoolbhb.github.io/dusk-and-co` |
+| 1 | Repost reel (cover) | NEW REEL · nieuwe reel / neues Reel | — |
+| 2 | `foto/antiek-badkamer.jpg` | HOW BADLY DO YOU WANT A BATH RIGHT NOW? · Hoe graag wil jij nu in bad? / Wie gern würdest du jetzt baden? | **Emoji-slider** (bad-emoji) |
 
 ---
 
-## Zaterdag 12 december 2026: badvlokken gebruiken
+## Zaterdag 12 december 2026: lijstje (green flags)
 
-- **Type:** carrousel (5 slides)
-- **Doel:** tweede product uitleggen; drempel verlagen voor wie nog nooit badvlokken gebruikte.
+- **Type:** post (1 beeld, 4:5)
+- **Format:** lijstje in een tweet-kaart op een sfeerfoto (sokken op een houten vloer).
 - **Tijdstip:** 19:30
+- **Beeld:** `foto/sokken-hout.jpg` (geen mok of drinken: de lijst noemt de spray)
 
-| Slide | Beeld | Tekst in beeld |
-|---|---|---|
-| 1 | flakes.webp | Zo gebruik je de badvlokken / So verwendest du die Badeflocken |
-| 2 | Telefoonfoto: keukenweegschaal met vlokken in een kom | Bad: 250–500 g in warm water / Bad: 250–500 g in warmes Wasser |
-| 3 | Telefoonfoto: teil met warm water, handdoek ernaast | Voetenbad: 50–100 g / Fußbad: 50–100 g |
-| 4 | ritual.webp | Roeren tot opgelost · 20–30 minuten / Umrühren bis aufgelöst · 20–30 Minuten |
-| 5 | Telefoonfoto: zak dichtgedrukt op een plank in de badkamer | Daarna de zak weer goed sluiten · Lees altijd het etiket / Beutel wieder verschließen · Etikett beachten |
+**Tekst in beeld (tweet-kaart)**
+
+```
+green flags in an evening routine:
+
+– the big light is off
+– phone in a drawer (it lives there now)
+– socks that don't match (and don't need to)
+– a book you're actually reading
+– 3–5 sprays on the soles of your feet
+– a candle you actually light
+
+what did we miss?
+```
 
 **Caption**
 
 ```
-Nog nooit met badvlokken gewerkt? Zo doe je het.
+Green flags in een avondritueel. Wat missen we nog? Zet het in de reacties, de beste komen in onze stories.
 
-Bad: 250–500 g in een warm bad.
-Voetenbad: 50–100 g in een teil met warm water.
-Roer tot de vlokken zijn opgelost en neem 20–30 minuten de tijd.
-Sluit de zak daarna weer goed. Lees voor gebruik altijd het etiket.
+— DE —
+
+Green Flags in einem Abendritual. Was fehlt noch? Schreib es in die Kommentare, die besten kommen in unsere Stories.
+```
+
+- **CTA:** Vul aan in de reacties / Ergänze in den Kommentaren.
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #slowliving #callitaday`
+- **Moderatie:** reacties met claims (slapen, stress, kramp …) niet in stories delen; zie `strategie.md`.
+
+**Stories**
+
+| Frame | Beeld | Tekst in beeld | Sticker |
+|---|---|---|---|
+| 1 | Repost post | NEW POST · nieuwe post / neuer Post | — |
+| 2 | `foto/waxinelichtjes.jpg` | ONE GREEN FLAG WE MISSED? · Welke missen we? / Was fehlt? | **Vraag-sticker** |
+
+---
+
+## Zondag 13 december 2026: witte-balk-koppen op foto
+
+- **Type:** post (1 beeld, 4:5)
+- **Format:** witte-balk-koppen op een full-bleed foto, onderbalk met gebruik.
+- **Tijdstip:** 20:00
+- **Beeld:** `foto/antiek-badkamer.jpg` (oude badkamer met bad op pootjes; geen glazen, flessen of merken in beeld)
+
+| Plek | Tekst in beeld |
+|---|---|
+| Koppen (boven) | **THE ONLY MEETING / I ATTEND AFTER 9PM.** |
+| Onderbalk | Warm bath · 250–500 g Magnesium Bath Flakes · 20–30 minutes for yourself |
+
+**Caption**
+
+```
+The only meeting I attend after 9pm.
+
+Agenda: warm bad, 250–500 g badvlokken, roeren tot ze opgelost zijn, 20–30 minuten. Notulen: geen. Lees voor gebruik altijd het etiket.
 
 Magnesium Bath Flakes, 1 kg: €24,95. Link in bio.
 
 — DE —
 
-Noch nie mit Badeflocken gebadet? So geht's.
+Das einzige Meeting, an dem ich nach 21 Uhr teilnehme.
 
-Bad: 250–500 g in ein warmes Bad.
-Fußbad: 50–100 g in eine Schüssel mit warmem Wasser.
-Umrühren, bis sich die Flocken aufgelöst haben, und 20–30 Minuten Zeit nehmen.
-Den Beutel danach wieder gut verschließen. Bitte vor der Anwendung das Etikett lesen.
+Tagesordnung: warmes Bad, 250–500 g Badeflocken, umrühren, bis sie sich aufgelöst haben, 20–30 Minuten. Protokoll: keins. Bitte vor der Anwendung das Etikett lesen.
 
 Magnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.
 ```
 
-- **CTA:** Bewaar deze post / Speichere diesen Post; link in bio.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #magnesiumflakes #voetenbad`
+- **CTA:** Link in bio.
+- **Hashtags:** `#plnschngd #planschanged #avondritueel #abendritual #magnesiumflakes #badezeit`
 
-**Stories (3 frames)**
-
-| Frame | Beeld | Tekst in beeld | Sticker |
-|---|---|---|---|
-| 1 | Repost carrousel | Bewaar voor je volgende badavond / Speichern | — |
-| 2 | Telefoonfoto teil met water | Bad of voetenbad? / Bad oder Fußbad? | **Poll:** "Bad / Bad" vs "Voetenbad / Fußbad" |
-| 3 | flakes.webp | Magnesium Bath Flakes · €24,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
-
----
-
-## Zondag 13 december 2026: Gia & Virgil
-
-- **Type:** post (1 foto, 4:5)
-- **Doel:** gezicht achter het merk; vertrouwen.
-- **Tijdstip:** 20:00
-- **Beeldidee:** telefoonfoto (statief of laten maken) van Gia & Virgil aan de inpaktafel, warme lamp aan,
-  een paar amberkleurige flessen en zakken vlokken voor zich. Liever niet in de camera kijken, gewoon bezig.
-  Willen ze niet in beeld: alleen hun handen die een doos dichtmaken.
-- **Tekst in beeld:** geen (of klein: "Gia & Virgil")
-
-**Caption**
-
-```
-Hoi, wij zijn Gia & Virgil.
-
-We maken de spray zelf: Zechstein-magnesiumchloride en Nederlands bronwater, met de hand afgevuld in kleine batches. Elke bestelling pakken we zelf in, hier in Nederland.
-
-Als we de dag afsluiten, hoort de spray erbij: een paar keer op de voetzolen, even inmasseren. Dat is ons kleine avondritueel. Hoe ziet het jouwe eruit? Vertel het in de reacties.
-
-— DE —
-
-Hallo, wir sind Gia & Virgil.
-
-Das Spray machen wir selbst: Zechstein-Magnesiumchlorid und niederländisches Quellwasser, in kleinen Chargen von Hand abgefüllt. Jede Bestellung packen wir selbst, hier in den Niederlanden.
-
-Wenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstöße auf die Fußsohlen, kurz einmassieren. Das ist unser kleines Abendritual. Wie sieht deins aus? Erzähl es uns in den Kommentaren.
-```
-
-- **CTA:** Vertel je avondritueel in de reacties / Erzähl es uns in den Kommentaren.
-- **Hashtags:** `#duskandco #avondritueel #abendritual #smallbatch #handmade`
-- Reacties modereren: zie `strategie.md`.
-
-**Stories (4 frames)**
+**Stories**
 
 | Frame | Beeld | Tekst in beeld | Sticker |
 |---|---|---|---|
-| 1 | Repost post | Even voorstellen / Kurz vorgestellt | — |
-| 2 | Telefoonvideo: doos dichtplakken | Zelf ingepakt in Nederland / Selbst verpackt in den Niederlanden | — |
-| 3 | Effen crème | Week 1: dank je wel! / Danke! | **Vraag-sticker:** "Waar wil je volgende week meer van zien? / Was möchtest du nächste Woche sehen?" |
-| 4 | hero.webp | Shop · NL gratis vanaf €35 · BE/DE gratis vanaf €49,95 | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
+| 1 | Repost post | NEW POST · nieuwe post / neuer Post | **Link-sticker** "Shop" → `vkoolbhb.github.io/dusk-and-co` |
+| 2 | `foto/vintage-badkamer.jpg` | QUIZ: HOW MANY GRAMS FOR A FULL BATH? · Hoeveel gram voor een bad? / Wie viel Gramm für ein Bad? | **Quiz:** 50 g / **250–500 g** (juist) / 1 kg |

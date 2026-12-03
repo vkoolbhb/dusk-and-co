@@ -1,0 +1,730 @@
+{
+  "account": "@plnschngd",
+  "paden_relatief_aan": "content/instagram/",
+  "status": "concept versie 2, ronde 2: afkeuring regelgeving-controleur verwerkt; wacht op nieuwe controle",
+  "formaten": {
+    "feed": "1080x1350 (4:5)",
+    "story_en_cover": "1080x1920 (9:16)"
+  },
+  "uitleg": {
+    "formats": "kennis/concept-blauwdruk.md: witte balk met stelling, witte-balk-koppen op foto, tweet-kaart, lijstje, uitleg-carrousel, oprichter-reels",
+    "fotos": "foto/ (CC0 via Openverse, zie foto/LICENTIES.md); productfoto's uit docs/assets en templates/bron",
+    "optioneel": "media-v2/optioneel/ = alleen gebruiken als de voorwaarde in week-2.md klopt (The Evening Set live).",
+    "reels": "Reels worden gefilmd door Gia & Virgil volgens reels-scripts.md; covers hier zijn voorlopig.",
+    "stories": "Per dag 2 frames; sticker zelf toevoegen in Instagram op de lege plek.",
+    "archief": "media/ = versie 1 (archief)"
+  },
+  "posts": [
+    {
+      "datum": "2026-12-07",
+      "dag": "maandag",
+      "tijd": "20:00",
+      "type": "carrousel",
+      "format": "witte balk met stelling + 2 productslides",
+      "titel": "Launch: stelling + de twee producten",
+      "bestanden": [
+        "media-v2/2026-12-07_ma_post-1.jpg",
+        "media-v2/2026-12-07_ma_post-2.jpg",
+        "media-v2/2026-12-07_ma_post-3.jpg"
+      ],
+      "caption": "The evening is the only part of the day nobody else has booked.\n\nDaarom zijn wij PLNS CHNGD — Plans Changed. We maken twee dingen voor dat stuk van de dag: een magnesiumspray voor op je nachtkastje en magnesium-badvlokken voor in bad of voetenbad.\n\nOns magnesiumchloride komt uit de Nederlandse bodem. De spray wordt gemaakt met Nederlands bronwater en met de hand afgevuld, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.\n\nMagnesium Spray, 100 ml: €19,95\nMagnesium Bath Flakes, 1 kg: €24,95\nVerzending NL €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.\n\nSwipe voor de twee. Shop via de link in bio.\nGia & Virgil\n\n— DE —\n\nDer Abend ist der einzige Teil des Tages, den sonst niemand verplant hat.\n\nDeshalb gibt es PLNS CHNGD — Plans Changed. Wir machen zwei Dinge für diesen Teil des Tages: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne oder ein Fußbad.\n\nUnser Magnesiumchlorid kommt aus niederländischem Boden. Das Spray wird mit niederländischem Quellwasser hergestellt und in kleinen Chargen von Hand abgefüllt. Parfümfrei. Jede Bestellung packen wir selbst.\n\nMagnesium Spray, 100 ml: 19,95 €\nMagnesium Bath Flakes, 1 kg: 24,95 €\nVersand nach Deutschland und Belgien 9,95 €, kostenlos ab 49,95 €.\n\nWische für beide. Zum Shop über den Link in der Bio.\nGia & Virgil",
+      "caption_nl": "The evening is the only part of the day nobody else has booked.\n\nDaarom zijn wij PLNS CHNGD — Plans Changed. We maken twee dingen voor dat stuk van de dag: een magnesiumspray voor op je nachtkastje en magnesium-badvlokken voor in bad of voetenbad.\n\nOns magnesiumchloride komt uit de Nederlandse bodem. De spray wordt gemaakt met Nederlands bronwater en met de hand afgevuld, in kleine batches. Parfumvrij. Elke bestelling pakken we zelf in.\n\nMagnesium Spray, 100 ml: €19,95\nMagnesium Bath Flakes, 1 kg: €24,95\nVerzending NL €6,95, gratis vanaf €35. België en Duitsland €9,95, gratis vanaf €49,95.\n\nSwipe voor de twee. Shop via de link in bio.\nGia & Virgil",
+      "caption_de": "Der Abend ist der einzige Teil des Tages, den sonst niemand verplant hat.\n\nDeshalb gibt es PLNS CHNGD — Plans Changed. Wir machen zwei Dinge für diesen Teil des Tages: ein Magnesiumspray für deinen Nachttisch und Magnesium-Badeflocken für die Badewanne oder ein Fußbad.\n\nUnser Magnesiumchlorid kommt aus niederländischem Boden. Das Spray wird mit niederländischem Quellwasser hergestellt und in kleinen Chargen von Hand abgefüllt. Parfümfrei. Jede Bestellung packen wir selbst.\n\nMagnesium Spray, 100 ml: 19,95 €\nMagnesium Bath Flakes, 1 kg: 24,95 €\nVersand nach Deutschland und Belgien 9,95 €, kostenlos ab 49,95 €.\n\nWische für beide. Zum Shop über den Link in der Bio.\nGia & Virgil",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#slowliving"
+      ],
+      "opmerkingen": [
+        "Slide 2 en 3: Effen pruim vlak met maan (voorlopig, oude productfoto toonde het oude etiket): vervangen door echte foto met PLNS CHNGD-etiket.",
+        "Slide 1: Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "[ALLEEN BIJ LAUNCH-AANBOD] extra regel onder de prijzen in de caption: zie launch-aanbod.md.",
+        "Pas posten als de shop echt kan verkopen (zie strategie.md \"Vóór de eerste post\")."
+      ]
+    },
+    {
+      "datum": "2026-12-07",
+      "type": "stories",
+      "titel": "Stories 2026-12-07",
+      "bestanden": [
+        "media-v2/stories/2026-12-07_story-1.jpg",
+        "media-v2/stories/2026-12-07_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Bath or nightstand? · Bad of nachtkastje? / Badewanne oder Nachttisch?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-08",
+      "dag": "dinsdag",
+      "tijd": "20:30",
+      "type": "reel",
+      "format": "oprichter-reel (Gia)",
+      "titel": "Reel 1: Things I stopped doing after 9pm",
+      "bestanden": [
+        "(nog te filmen, zie reels-scripts.md Reel 1)"
+      ],
+      "cover": "media-v2/2026-12-08_reel-1_cover.jpg",
+      "caption": "Things I stopped doing after 9pm. Wat staat er op jouw lijstje?\n\nMijn avond begint met de grote lamp uit en mijn telefoon in de la. Daarna de spray: 3–5 keer op mijn voetzolen, even laten intrekken, sokken aan en een boek. Meer is het niet.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.\nGia\n\n— DE —\n\nDinge, die ich nach 21 Uhr nicht mehr mache. Was steht auf deiner Liste?\n\nMein Abend beginnt mit großem Licht aus und dem Handy in der Schublade. Danach das Spray: 3–5 Mal auf die Fußsohlen, kurz einziehen lassen, Socken an und ein Buch. Mehr ist es nicht.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.\nGia",
+      "caption_nl": "Things I stopped doing after 9pm. Wat staat er op jouw lijstje?\n\nMijn avond begint met de grote lamp uit en mijn telefoon in de la. Daarna de spray: 3–5 keer op mijn voetzolen, even laten intrekken, sokken aan en een boek. Meer is het niet.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.\nGia",
+      "caption_de": "Dinge, die ich nach 21 Uhr nicht mehr mache. Was steht auf deiner Liste?\n\nMein Abend beginnt mit großem Licht aus und dem Handy in der Schublade. Danach das Spray: 3–5 Mal auf die Fußsohlen, kurz einziehen lassen, Socken an und ein Buch. Mehr ist es nicht.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.\nGia",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#metime",
+        "#feierabend"
+      ],
+      "opmerkingen": [
+        "Cover is voorlopig (sfeerfoto); liefst vervangen door een still uit de eigen video met dezelfde witte tekstkaders.",
+        "Muziek alleen uit de Instagram-bibliotheek voor zakelijke accounts."
+      ]
+    },
+    {
+      "datum": "2026-12-08",
+      "type": "stories",
+      "titel": "Stories 2026-12-08",
+      "bestanden": [
+        "media-v2/stories/2026-12-08_story-1.jpg",
+        "media-v2/stories/2026-12-08_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de reel; link-sticker volgens week-md",
+        "story-2": "Vraag-sticker op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "What did you stop doing after 9pm? · Wat doe jij niet meer na 21:00? / Was machst du nach 21 Uhr nicht mehr?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-09",
+      "dag": "woensdag",
+      "tijd": "20:00",
+      "type": "carrousel",
+      "format": "uitleg-carrousel (herkomst)",
+      "titel": "Herkomst: where your evening ritual comes from",
+      "bestanden": [
+        "media-v2/2026-12-09_wo_post-1.jpg",
+        "media-v2/2026-12-09_wo_post-2.jpg",
+        "media-v2/2026-12-09_wo_post-3.jpg",
+        "media-v2/2026-12-09_wo_post-4.jpg",
+        "media-v2/2026-12-09_wo_post-5.jpg",
+        "media-v2/2026-12-09_wo_post-6.jpg"
+      ],
+      "caption": "Waar komt je avondritueel vandaan? Dichterbij dan je denkt.\n\n1. Ons magnesiumchloride komt uit de Nederlandse bodem.\n2. Voor de spray wordt het gemengd met Nederlands bronwater.\n3. Elke fles wordt met de hand afgevuld, in kleine batches, in amberkleurig glas.\n4. De badvlokken: 1 kg in een hersluitbare zak. Net als de spray parfumvrij.\n5. Je bestelling pakken we zelf in, hier in Nederland.\n\nBewaar deze post voor als iemand vraagt waar het vandaan komt.\n\n— DE —\n\nWoher kommt dein Abendritual? Näher, als du denkst.\n\n1. Unser Magnesiumchlorid kommt aus niederländischem Boden.\n2. Für das Spray wird es mit niederländischem Quellwasser gemischt.\n3. Jede Flasche wird in kleinen Chargen von Hand in Braunglas abgefüllt.\n4. Die Badeflocken: 1 kg im wiederverschließbaren Beutel. Wie das Spray parfümfrei.\n5. Deine Bestellung packen wir selbst, hier in den Niederlanden.\n\nSpeichere diesen Post für die nächste Frage, woher es kommt.",
+      "caption_nl": "Waar komt je avondritueel vandaan? Dichterbij dan je denkt.\n\n1. Ons magnesiumchloride komt uit de Nederlandse bodem.\n2. Voor de spray wordt het gemengd met Nederlands bronwater.\n3. Elke fles wordt met de hand afgevuld, in kleine batches, in amberkleurig glas.\n4. De badvlokken: 1 kg in een hersluitbare zak. Net als de spray parfumvrij.\n5. Je bestelling pakken we zelf in, hier in Nederland.\n\nBewaar deze post voor als iemand vraagt waar het vandaan komt.",
+      "caption_de": "Woher kommt dein Abendritual? Näher, als du denkst.\n\n1. Unser Magnesiumchlorid kommt aus niederländischem Boden.\n2. Für das Spray wird es mit niederländischem Quellwasser gemischt.\n3. Jede Flasche wird in kleinen Chargen von Hand in Braunglas abgefüllt.\n4. Die Badeflocken: 1 kg im wiederverschließbaren Beutel. Wie das Spray parfümfrei.\n5. Deine Bestellung packen wir selbst, hier in den Niederlanden.\n\nSpeichere diesen Post für die nächste Frage, woher es kommt.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#madeinthenetherlands",
+        "#handgemaakt"
+      ],
+      "opmerkingen": [
+        "Slide 2: Productbeeld (docs/assets of templates/bron) lijkt gestileerd/AI: AI-label van Instagram aanzetten; vervangen door echte productfoto zodra beschikbaar (kleur zak nog bevestigen).",
+        "Slide 4 en 5: Effen pruim vlak met maan (voorlopig, oude productfoto toonde het oude etiket): vervangen door echte foto met PLNS CHNGD-etiket.",
+        "Slide 1: Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product. Eigenaar: controleer dat de molenfoto Nederland is, anders vervangen.",
+        "Slide 3 en 6 zijn effen vlakken (nooit glas, mok of drinken bij magnesium). Slide 6 later vervangen door een foto van een eigen pakket.",
+        "Slide 5 pas met foto plaatsen als het beeld de echte zak eerlijk toont."
+      ]
+    },
+    {
+      "datum": "2026-12-09",
+      "type": "stories",
+      "titel": "Stories 2026-12-09",
+      "bestanden": [
+        "media-v2/stories/2026-12-09_story-1.jpg",
+        "media-v2/stories/2026-12-09_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Quiz op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Quiz: where does our magnesium chloride come from? · Waar komt het vandaan? / Woher kommt es?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-10",
+      "dag": "donderdag",
+      "tijd": "20:00",
+      "type": "post",
+      "format": "tweet-kaart",
+      "titel": "Tweet: one more episode",
+      "bestanden": [
+        "media-v2/2026-12-10_do_post-1.jpg"
+      ],
+      "caption": "Eerlijk is eerlijk. Hoeveel afleveringen is \"nog eentje\" bij jou?\n\nOns ritueel: eerst de spray. 3–5 keer op je voetzolen, sokken aan, en dan pas de afstandsbediening. Lukt dat altijd? Nee. Maar het moment is er wel.\n\n— DE —\n\nMal ehrlich: Wie viele Folgen sind bei dir \"nur noch eine\"?\n\nUnser Ritual: zuerst das Spray. 3–5 Mal auf die Fußsohlen, Socken an, und erst dann die Fernbedienung. Klappt das immer? Nein. Aber der Moment ist da.",
+      "caption_nl": "Eerlijk is eerlijk. Hoeveel afleveringen is \"nog eentje\" bij jou?\n\nOns ritueel: eerst de spray. 3–5 keer op je voetzolen, sokken aan, en dan pas de afstandsbediening. Lukt dat altijd? Nee. Maar het moment is er wel.",
+      "caption_de": "Mal ehrlich: Wie viele Folgen sind bei dir \"nur noch eine\"?\n\nUnser Ritual: zuerst das Spray. 3–5 Mal auf die Fußsohlen, Socken an, und erst dann die Fernbedienung. Klappt das immer? Nein. Aber der Moment ist da.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#metime",
+        "#feierabend"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product."
+      ]
+    },
+    {
+      "datum": "2026-12-10",
+      "type": "stories",
+      "titel": "Stories 2026-12-10",
+      "bestanden": [
+        "media-v2/stories/2026-12-10_story-1.jpg",
+        "media-v2/stories/2026-12-10_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "One more episode? · Nog eentje? / Noch eine Folge?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-11",
+      "dag": "vrijdag",
+      "tijd": "20:00",
+      "type": "reel",
+      "format": "oprichter-reel (Virgil)",
+      "titel": "Reel 2: Friday night plans: cancelled",
+      "bestanden": [
+        "(nog te filmen, zie reels-scripts.md Reel 2)"
+      ],
+      "cover": "media-v2/2026-12-11_reel-2_cover.jpg",
+      "caption": "Friday night plans: cancelled. Bath: running. Plans changed.\n\nBad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.\n\nLees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg in een hersluitbare zak: €24,95. Link in bio.\n\n— DE —\n\nFreitagabend-Pläne: abgesagt. Badewanne: läuft. Plans changed.\n\nBadewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.\n\nBitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg im wiederverschließbaren Beutel: 24,95 €. Link in der Bio.",
+      "caption_nl": "Friday night plans: cancelled. Bath: running. Plans changed.\n\nBad vol warm water, 250–500 g badvlokken erin, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Geen bad? 50–100 g in een voetenbad kan ook.\n\nLees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg in een hersluitbare zak: €24,95. Link in bio.",
+      "caption_de": "Freitagabend-Pläne: abgesagt. Badewanne: läuft. Plans changed.\n\nBadewanne mit warmem Wasser, 250–500 g Badeflocken hinein, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Keine Badewanne? 50–100 g in einem Fußbad geht auch.\n\nBitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg im wiederverschließbaren Beutel: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#badritueel",
+        "#badezeit"
+      ],
+      "opmerkingen": [
+        "Cover is voorlopig (sfeerfoto); liefst vervangen door een still uit de eigen video met dezelfde witte tekstkaders."
+      ]
+    },
+    {
+      "datum": "2026-12-11",
+      "type": "stories",
+      "titel": "Stories 2026-12-11",
+      "bestanden": [
+        "media-v2/stories/2026-12-11_story-1.jpg",
+        "media-v2/stories/2026-12-11_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de reel; link-sticker volgens week-md",
+        "story-2": "Emoji-slider op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "How badly do you want a bath right now? · Hoe graag wil jij nu in bad? / Wie gern würdest du jetzt baden?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-12",
+      "dag": "zaterdag",
+      "tijd": "19:30",
+      "type": "post",
+      "format": "lijstje in tweet-kaart",
+      "titel": "Green flags in an evening routine",
+      "bestanden": [
+        "media-v2/2026-12-12_za_post-1.jpg"
+      ],
+      "caption": "Green flags in een avondritueel. Wat missen we nog? Zet het in de reacties, de beste komen in onze stories.\n\n— DE —\n\nGreen Flags in einem Abendritual. Was fehlt noch? Schreib es in die Kommentare, die besten kommen in unsere Stories.",
+      "caption_nl": "Green flags in een avondritueel. Wat missen we nog? Zet het in de reacties, de beste komen in onze stories.",
+      "caption_de": "Green Flags in einem Abendritual. Was fehlt noch? Schreib es in die Kommentare, die besten kommen in unsere Stories.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#slowliving",
+        "#callitaday"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "Reacties met claims niet delen (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-12",
+      "type": "stories",
+      "titel": "Stories 2026-12-12",
+      "bestanden": [
+        "media-v2/stories/2026-12-12_story-1.jpg",
+        "media-v2/stories/2026-12-12_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Vraag-sticker op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "One green flag we missed? · Welke missen we? / Was fehlt?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-13",
+      "dag": "zondag",
+      "tijd": "20:00",
+      "type": "post",
+      "format": "witte-balk-koppen op foto",
+      "titel": "The only meeting I attend after 9pm",
+      "bestanden": [
+        "media-v2/2026-12-13_zo_post-1.jpg"
+      ],
+      "caption": "The only meeting I attend after 9pm.\n\nAgenda: warm bad, 250–500 g badvlokken, roeren tot ze opgelost zijn, 20–30 minuten. Notulen: geen. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.\n\n— DE —\n\nDas einzige Meeting, an dem ich nach 21 Uhr teilnehme.\n\nTagesordnung: warmes Bad, 250–500 g Badeflocken, umrühren, bis sie sich aufgelöst haben, 20–30 Minuten. Protokoll: keins. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "caption_nl": "The only meeting I attend after 9pm.\n\nAgenda: warm bad, 250–500 g badvlokken, roeren tot ze opgelost zijn, 20–30 minuten. Notulen: geen. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.",
+      "caption_de": "Das einzige Meeting, an dem ich nach 21 Uhr teilnehme.\n\nTagesordnung: warmes Bad, 250–500 g Badeflocken, umrühren, bis sie sich aufgelöst haben, 20–30 Minuten. Protokoll: keins. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumflakes",
+        "#badezeit"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product."
+      ]
+    },
+    {
+      "datum": "2026-12-13",
+      "type": "stories",
+      "titel": "Stories 2026-12-13",
+      "bestanden": [
+        "media-v2/stories/2026-12-13_story-1.jpg",
+        "media-v2/stories/2026-12-13_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Quiz op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Quiz: how many grams for a full bath? · Hoeveel gram voor een bad? / Wie viel Gramm für ein Bad?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-14",
+      "dag": "maandag",
+      "tijd": "20:00",
+      "type": "carrousel",
+      "format": "uitleg-carrousel (gebruik spray)",
+      "titel": "3–5 sprays: the whole tutorial",
+      "bestanden": [
+        "media-v2/2026-12-14_ma_post-1.jpg",
+        "media-v2/2026-12-14_ma_post-2.jpg",
+        "media-v2/2026-12-14_ma_post-3.jpg",
+        "media-v2/2026-12-14_ma_post-4.jpg",
+        "media-v2/2026-12-14_ma_post-5.jpg",
+        "media-v2/2026-12-14_ma_post-6.jpg"
+      ],
+      "caption": "3–5 sprays. Dat is de hele handleiding.\n\n1. Spray 3–5 keer op je voetzolen of benen. Wissel van plek.\n2. Laat intrekken, daarna pas je sokken aan.\n3. Afspoelen na 20 minuten mag.\n\nNiet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren, koel en droog, buiten direct zonlicht. Lees voor gebruik altijd het etiket.\n\nMagnesium Spray, 100 ml, parfumvrij, in amberkleurig glas: €19,95. Link in bio.\n\n— DE —\n\n3–5 Sprühstöße. Das ist die ganze Anleitung.\n\n1. 3–5 Mal auf deine Fußsohlen oder Beine sprühen. Wechsle die Stelle.\n2. Einziehen lassen, erst dann die Socken anziehen.\n3. Abspülen nach 20 Minuten ist möglich.\n\nNicht auf trockener Haut oder kleinen Wunden verwenden. Außerhalb der Reichweite von Kindern aufbewahren, kühl und trocken, ohne direktes Sonnenlicht. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Spray, 100 ml, parfümfrei, in Braunglas: 19,95 €. Link in der Bio.",
+      "caption_nl": "3–5 sprays. Dat is de hele handleiding.\n\n1. Spray 3–5 keer op je voetzolen of benen. Wissel van plek.\n2. Laat intrekken, daarna pas je sokken aan.\n3. Afspoelen na 20 minuten mag.\n\nNiet gebruiken op droge huid of wondjes. Buiten bereik van kinderen bewaren, koel en droog, buiten direct zonlicht. Lees voor gebruik altijd het etiket.\n\nMagnesium Spray, 100 ml, parfumvrij, in amberkleurig glas: €19,95. Link in bio.",
+      "caption_de": "3–5 Sprühstöße. Das ist die ganze Anleitung.\n\n1. 3–5 Mal auf deine Fußsohlen oder Beine sprühen. Wechsle die Stelle.\n2. Einziehen lassen, erst dann die Socken anziehen.\n3. Abspülen nach 20 Minuten ist möglich.\n\nNicht auf trockener Haut oder kleinen Wunden verwenden. Außerhalb der Reichweite von Kindern aufbewahren, kühl und trocken, ohne direktes Sonnenlicht. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Spray, 100 ml, parfümfrei, in Braunglas: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumspray",
+        "#parfumvrij"
+      ],
+      "opmerkingen": [
+        "Slide 2 en 6: Effen pruim vlak met maan (voorlopig, oude productfoto toonde het oude etiket): vervangen door echte foto met PLNS CHNGD-etiket.",
+        "Slide 1, 3, 4, 5: Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "Waarschuwingen van het bestaande etiket; extra waarschuwingen alleen als ze in het CPSR staan."
+      ]
+    },
+    {
+      "datum": "2026-12-14",
+      "type": "stories",
+      "titel": "Stories 2026-12-14",
+      "bestanden": [
+        "media-v2/stories/2026-12-14_story-1.jpg",
+        "media-v2/stories/2026-12-14_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Quiz op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Quiz: how many sprays? · Hoeveel sprays? / Wie viele Sprühstöße?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-15",
+      "dag": "dinsdag",
+      "tijd": "20:30",
+      "type": "reel",
+      "format": "oprichter-reel (Gia & Virgil)",
+      "titel": "Reel 3: every bottle filled by hand",
+      "bestanden": [
+        "(nog te filmen, zie reels-scripts.md Reel 3)"
+      ],
+      "cover": "media-v2/2026-12-15_reel-3_cover.jpg",
+      "caption": "Every bottle filled by hand. Zo ziet \"small batch\" eruit.\n\nNederlands bronwater en magnesiumchloride uit de Nederlandse bodem. Met de hand afgevuld in amberkleurig glas, dop erop, etiket erop. Daarna pakken we je bestelling zelf in.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.\n\n— DE —\n\nJede Flasche von Hand abgefüllt. So sieht \"Small Batch\" aus.\n\nNiederländisches Quellwasser und Magnesiumchlorid aus niederländischem Boden. Von Hand in Braunglas abgefüllt, Deckel drauf, Etikett drauf. Danach packen wir deine Bestellung selbst.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "caption_nl": "Every bottle filled by hand. Zo ziet \"small batch\" eruit.\n\nNederlands bronwater en magnesiumchloride uit de Nederlandse bodem. Met de hand afgevuld in amberkleurig glas, dop erop, etiket erop. Daarna pakken we je bestelling zelf in.\n\nMagnesium Spray, 100 ml: €19,95. Link in bio.",
+      "caption_de": "Jede Flasche von Hand abgefüllt. So sieht \"Small Batch\" aus.\n\nNiederländisches Quellwasser und Magnesiumchlorid aus niederländischem Boden. Von Hand in Braunglas abgefüllt, Deckel drauf, Etikett drauf. Danach packen wir deine Bestellung selbst.\n\nMagnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#smallbatch",
+        "#handgemaakt"
+      ],
+      "opmerkingen": [
+        "Cover is voorlopig (sfeerfoto); liefst vervangen door een still uit de eigen video met dezelfde witte tekstkaders.",
+        "Cover: Effen pruim vlak met maan (voorlopig, oude productfoto toonde het oude etiket): vervangen door echte foto met PLNS CHNGD-etiket.",
+        "Alleen filmen op de echte productieplek met wie echt afvult; anders wordt \"PACKED BY US. IN THE NETHERLANDS.\" de hoofdboodschap (zie reels-scripts.md).",
+        "Geen leverancierszak, logo of \"Zechstein\" in beeld; etiket in beeld moet het echte etiket zijn."
+      ]
+    },
+    {
+      "datum": "2026-12-15",
+      "type": "stories",
+      "titel": "Stories 2026-12-15",
+      "bestanden": [
+        "media-v2/stories/2026-12-15_story-1.jpg",
+        "media-v2/stories/2026-12-15_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de reel; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "More behind the scenes? · Wat wil je zien? / Was möchtest du sehen?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-16",
+      "dag": "woensdag",
+      "tijd": "20:00",
+      "type": "post",
+      "format": "witte balk met stelling",
+      "titel": "Our grandparents ended the day with a warm bath",
+      "bestanden": [
+        "media-v2/2026-12-16_wo_post-1.jpg"
+      ],
+      "varianten": {
+        "[ALLEEN ALS THE EVENING SET LIVE IS] slide 2": "media-v2/optioneel/2026-12-16_wo_post-2_evening-set.jpg",
+        "[ALLEEN MET MODEL RELEASE] slide 1 met persoon": "media-v2/optioneel/2026-12-16_wo_post-1_met-persoon.jpg"
+      },
+      "caption": "Onze grootouders sloten de dag af met een warm bad en een boek. Wij met drie uur scrollen, en dan vinden we de avond kort.\n\nVanavond andersom? Bad vol warm water, 250–500 g badvlokken, 20–30 minuten, telefoon in een andere kamer. Boek mag. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.\n\n— DE —\n\nUnsere Großeltern haben den Tag mit einem warmen Bad und einem Buch beendet. Wir mit drei Stunden Scrollen, und dann wundern wir uns, warum der Abend so kurz ist.\n\nHeute mal andersrum? Badewanne mit warmem Wasser, 250–500 g Badeflocken, 20–30 Minuten, Handy in einem anderen Zimmer. Buch erlaubt. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "caption_nl": "Onze grootouders sloten de dag af met een warm bad en een boek. Wij met drie uur scrollen, en dan vinden we de avond kort.\n\nVanavond andersom? Bad vol warm water, 250–500 g badvlokken, 20–30 minuten, telefoon in een andere kamer. Boek mag. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.",
+      "caption_de": "Unsere Großeltern haben den Tag mit einem warmen Bad und einem Buch beendet. Wir mit drei Stunden Scrollen, und dann wundern wir uns, warum der Abend so kurz ist.\n\nHeute mal andersrum? Badewanne mit warmem Wasser, 250–500 g Badeflocken, 20–30 Minuten, Handy in einem anderen Zimmer. Buch erlaubt. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#badritueel",
+        "#slowliving"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "Slide 2 (Evening Set) alleen als de set op de site en in Shopify staat; dan ook de extra alinea uit week-2.md in de caption. Slide 2: Effen pruim vlak met maan (voorlopig, oude productfoto toonde het oude etiket): vervangen door echte foto met PLNS CHNGD-etiket.",
+        "\"Separately €44,90\" alleen als gewone vergelijking; niet doorstrepen, geen \"korting\"."
+      ]
+    },
+    {
+      "datum": "2026-12-16",
+      "type": "stories",
+      "titel": "Stories 2026-12-16",
+      "bestanden": [
+        "media-v2/stories/2026-12-16_story-1.jpg",
+        "media-v2/stories/2026-12-16_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Bath person or foot-bath person? · Bad of voetenbad? / Bad oder Fußbad?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-17",
+      "dag": "donderdag",
+      "tijd": "20:00",
+      "type": "post",
+      "format": "lijstje in tweet-kaart",
+      "titel": "Red flags in an evening routine",
+      "bestanden": [
+        "media-v2/2026-12-17_do_post-1.jpg"
+      ],
+      "caption": "Red flags in een avondritueel. Wees eerlijk: hoeveel herken je er? En wat missen we nog?\n\n— DE —\n\nRed Flags in einem Abendritual. Sei ehrlich: Wie viele kennst du? Und was fehlt noch?",
+      "caption_nl": "Red flags in een avondritueel. Wees eerlijk: hoeveel herken je er? En wat missen we nog?",
+      "caption_de": "Red Flags in einem Abendritual. Sei ehrlich: Wie viele kennst du? Und was fehlt noch?",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#metime",
+        "#callitaday"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "Reacties met claims niet delen (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-17",
+      "type": "stories",
+      "titel": "Stories 2026-12-17",
+      "bestanden": [
+        "media-v2/stories/2026-12-17_story-1.jpg",
+        "media-v2/stories/2026-12-17_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Vraag-sticker op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Your biggest evening red flag? · Jouw grootste red flag? / Deine größte Red Flag?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-18",
+      "dag": "vrijdag",
+      "tijd": "20:00",
+      "type": "reel",
+      "format": "oprichter-reel (Gia)",
+      "titel": "Reel 4: no bathtub? a tub of warm water counts",
+      "bestanden": [
+        "(nog te filmen, zie reels-scripts.md Reel 4)"
+      ],
+      "cover": "media-v2/2026-12-18_reel-4_cover.jpg",
+      "caption": "No bathtub? A tub of warm water counts.\n\n50–100 g badvlokken in een voetenbad met warm water, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Plaid erbij, boek erbij. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.\n\n— DE —\n\nKeine Badewanne? Eine Schüssel warmes Wasser zählt auch.\n\n50–100 g Badeflocken in ein Fußbad mit warmem Wasser, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Decke dazu, Buch dazu. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "caption_nl": "No bathtub? A tub of warm water counts.\n\n50–100 g badvlokken in een voetenbad met warm water, roeren tot ze opgelost zijn, en 20–30 minuten voor jezelf. Plaid erbij, boek erbij. Lees voor gebruik altijd het etiket.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Link in bio.",
+      "caption_de": "Keine Badewanne? Eine Schüssel warmes Wasser zählt auch.\n\n50–100 g Badeflocken in ein Fußbad mit warmem Wasser, umrühren, bis sie sich aufgelöst haben, und 20–30 Minuten Zeit für dich. Decke dazu, Buch dazu. Bitte vor der Anwendung das Etikett lesen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#voetenbad",
+        "#fußbad"
+      ],
+      "opmerkingen": [
+        "Cover is voorlopig (sfeerfoto); liefst vervangen door een still uit de eigen video met dezelfde witte tekstkaders."
+      ]
+    },
+    {
+      "datum": "2026-12-18",
+      "type": "stories",
+      "titel": "Stories 2026-12-18",
+      "bestanden": [
+        "media-v2/stories/2026-12-18_story-1.jpg",
+        "media-v2/stories/2026-12-18_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de reel; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Foot bath: book or series? · Boek of serie? / Buch oder Serie?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-19",
+      "dag": "zaterdag",
+      "tijd": "19:30",
+      "type": "post",
+      "format": "tweet-kaart",
+      "titel": "December be like",
+      "bestanden": [
+        "media-v2/2026-12-19_za_post-1.jpg"
+      ],
+      "caption": "December is prachtig. En vol. Plan één avond waar niemand iets van je wil: bad of voetenbad, badvlokken erin, 20–30 minuten. Lees voor gebruik altijd het etiket.\n\nCadeautje voor iemand die ook een avond nodig heeft? Levertijd Nederland 3–5 werkdagen, België en Duitsland 3–7 werkdagen. Levering vóór kerst kunnen we niet beloven.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Magnesium Spray, 100 ml: €19,95. Link in bio.\n\n— DE —\n\nDer Dezember ist schön. Und voll. Plan einen Abend, an dem niemand etwas von dir will: Badewanne oder Fußbad, Badeflocken hinein, 20–30 Minuten. Bitte vor der Anwendung das Etikett lesen.\n\nEin Geschenk für jemanden, der auch einen Abend braucht? Lieferzeit nach Deutschland und Belgien 3–7 Werktage. Eine Lieferung vor Weihnachten können wir nicht versprechen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "caption_nl": "December is prachtig. En vol. Plan één avond waar niemand iets van je wil: bad of voetenbad, badvlokken erin, 20–30 minuten. Lees voor gebruik altijd het etiket.\n\nCadeautje voor iemand die ook een avond nodig heeft? Levertijd Nederland 3–5 werkdagen, België en Duitsland 3–7 werkdagen. Levering vóór kerst kunnen we niet beloven.\n\nMagnesium Bath Flakes, 1 kg: €24,95. Magnesium Spray, 100 ml: €19,95. Link in bio.",
+      "caption_de": "Der Dezember ist schön. Und voll. Plan einen Abend, an dem niemand etwas von dir will: Badewanne oder Fußbad, Badeflocken hinein, 20–30 Minuten. Bitte vor der Anwendung das Etikett lesen.\n\nEin Geschenk für jemanden, der auch einen Abend braucht? Lieferzeit nach Deutschland und Belgien 3–7 Werktage. Eine Lieferung vor Weihnachten können wir nicht versprechen.\n\nMagnesium Bath Flakes, 1 kg: 24,95 €. Magnesium Spray, 100 ml: 19,95 €. Link in der Bio.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#magnesiumflakes",
+        "#metime"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "Zin \"Levering vóór kerst kunnen we niet beloven\" laten staan; geen kerstbelofte toevoegen."
+      ]
+    },
+    {
+      "datum": "2026-12-19",
+      "type": "stories",
+      "titel": "Stories 2026-12-19",
+      "bestanden": [
+        "media-v2/stories/2026-12-19_story-1.jpg",
+        "media-v2/stories/2026-12-19_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Quiz op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "Quiz: how many days to change your mind? · Hoeveel dagen bedenktijd? / Wie viele Tage Widerrufsfrist?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    },
+    {
+      "datum": "2026-12-20",
+      "dag": "zondag",
+      "tijd": "20:00",
+      "type": "post",
+      "format": "witte-balk-koppen op foto",
+      "titel": "Everyone has a morning routine",
+      "bestanden": [
+        "media-v2/2026-12-20_zo_post-1.jpg"
+      ],
+      "caption": "Everyone has a morning routine. Nobody talks about the evening one.\n\nTwee weken PLNS CHNGD. Dank je wel voor alle reacties en berichten. PLNS CHNGD blijft wat het is: de spray in kleine batches met de hand afgevuld, en alles zelf ingepakt. En jullie avondrituelen blijven we verzamelen.\n\nFijne feestdagen en mooie avonden.\n\n— DE —\n\nAlle reden über ihre Morgenroutine. Niemand über die am Abend.\n\nZwei Wochen PLNS CHNGD. Danke für all eure Kommentare und Nachrichten. PLNS CHNGD bleibt, wie es ist: das Spray in kleinen Chargen von Hand abgefüllt, alles selbst verpackt. Und eure Abendrituale sammeln wir weiter.\n\nSchöne Feiertage und schöne Abende.",
+      "caption_nl": "Everyone has a morning routine. Nobody talks about the evening one.\n\nTwee weken PLNS CHNGD. Dank je wel voor alle reacties en berichten. PLNS CHNGD blijft wat het is: de spray in kleine batches met de hand afgevuld, en alles zelf ingepakt. En jullie avondrituelen blijven we verzamelen.\n\nFijne feestdagen en mooie avonden.",
+      "caption_de": "Alle reden über ihre Morgenroutine. Niemand über die am Abend.\n\nZwei Wochen PLNS CHNGD. Danke für all eure Kommentare und Nachrichten. PLNS CHNGD bleibt, wie es ist: das Spray in kleinen Chargen von Hand abgefüllt, alles selbst verpackt. Und eure Abendrituale sammeln wir weiter.\n\nSchöne Feiertage und schöne Abende.",
+      "hashtags": [
+        "#plnschngd",
+        "#planschanged",
+        "#avondritueel",
+        "#abendritual",
+        "#callitaday",
+        "#slowliving"
+      ],
+      "opmerkingen": [
+        "Sfeerfoto CC0 via Openverse, zie foto/LICENTIES.md. Toont niet ons product.",
+        "[ALLEEN BIJ LAUNCH-AANBOD] laatste-kans-zin alleen in de caption."
+      ]
+    },
+    {
+      "datum": "2026-12-20",
+      "type": "stories",
+      "titel": "Stories 2026-12-20",
+      "bestanden": [
+        "media-v2/stories/2026-12-20_story-1.jpg",
+        "media-v2/stories/2026-12-20_story-2.jpg"
+      ],
+      "caption": null,
+      "caption_nl": null,
+      "caption_de": null,
+      "hashtags": [],
+      "stickers": {
+        "story-1": "repost van de post; link-sticker volgens week-md",
+        "story-2": "Poll op de lege plek midden/onder"
+      },
+      "tekst_in_beeld": {
+        "story-2": "What do you want in January? · Wat wil je in januari zien? / Was möchtest du im Januar sehen?"
+      },
+      "opmerkingen": [
+        "Antwoorden met claims niet delen; privé standaardantwoord (strategie.md)."
+      ]
+    }
+  ]
+}

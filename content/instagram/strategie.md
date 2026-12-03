@@ -1,4 +1,4 @@
-# Instagram-strategie @duskandcoeu (launch, december 2026)
+# Instagram-strategie PLNS CHNGD @plnschngd (launch, december 2026)
 
 > Status: concept, nog niet goedgekeurd door de `regelgeving-controleur`.
 > Alle feiten komen uit `kennis/merk.md`. Staat iets er niet in, dan gebruiken we het niet.
@@ -7,21 +7,21 @@
 
 Dit zijn geen contentkeuzes, maar dingen die de eigenaar moet regelen of bevestigen:
 
-1. **Account claimen:** @duskandcoeu was op 1 december 2026 nog vrij (zie `merk.md`). Zet het om naar
-   een **zakelijk account**, categorie **"Schoonheid, cosmetica en persoonlijke verzorging"**
+1. **Account hernoemen:** het bestaande Instagram-account wordt hernoemd naar **@plnschngd**
+   (eigenaar claimt de naam, zie `merk.md`). Zet het om naar een **zakelijk account**, categorie **"Schoonheid, cosmetica en persoonlijke verzorging"**
    (niet "Gezondheid" of "Wellness").
 2. **Shop moet echt kunnen verkopen.** De site toont nu een "private shop preview": betalen en
    bezorgen werken nog niet. Alle oproepen "shop via de link in bio" hebben pas zin als de
    Shopify-winkel live is. Anders: CTA tijdelijk vervangen door "Volg ons, de shop opent binnenkort".
 3. **CPNP-melding voor de nieuwe merknaam** (zie `regelgeving.md` §2: status "nog te bevestigen").
-   Niet verkopen onder Dusk & Co. voordat dit rond is.
+   Niet verkopen onder PLNS CHNGD voordat dit rond is.
 4. **Merkcheck** (TMview, klasse 3) is nog niet gedaan. Even checken vóór je publiek gaat met de naam.
 5. **Productfoto's:** de beelden in `docs/assets/` lijken gestileerde/bewerkte beelden. Laat alleen
    beeld zien dat het echte product eerlijk toont (de kleur van de zak is in `merk.md` nog
    "kraft/crème, nog bevestigen"). Is een beeld met AI gemaakt, gebruik dan het AI-label van Instagram.
 6. **Tijdelijke link:** `vkoolbhb.github.io/dusk-and-co` is een **voorlopige link**. Zodra het eigen
-   domein er is (duskandco.nl vrij; duskandco.com mogelijk begin januari 2027), de link in bio en
-   alle link-stickers aanpassen.
+   domein er is (plnschngd.com/.nl/.eu/.de waren vrij op 2 dec 2026; eigenaar registreert, zie `merk.md`),
+   de link in bio en alle link-stickers aanpassen.
 
 ## Doel
 
@@ -45,9 +45,9 @@ Dit zijn geen contentkeuzes, maar dingen die de eigenaar moet regelen of bevesti
 | Pijler | Wat | Aandeel |
 |---|---|---|
 | Ritueel | Sfeer van de avond: lamp, bad, nachtkastje, "call it a day" | 30% |
-| Herkomst & handgemaakt | Zechstein-bron in Nederland, Nederlands bronwater, spray met de hand gemaakt en afgevuld in kleine batches, zelf ingepakt | 20% |
+| Herkomst & handgemaakt | Magnesiumchloride uit de Nederlandse bodem, Nederlands bronwater, spray met de hand gemaakt en afgevuld in kleine batches, zelf ingepakt | 20% |
 | Product & gebruik | Inhoud, prijs, gebruik (spray 3–5 keer op voetzolen of benen, wissel van plek, laten intrekken, afspoelen na 20 min. mag; vlokken 250–500 g in bad of 50–100 g in voetenbad, 20–30 min.), parfumvrij | 25% |
-| Achter de schermen | Afvullen, etiketten, inpakken, Gia & Virgil | 15% |
+| Achter de schermen | Hoe het product met de hand wordt afgevuld (alleen filmen op de echte productieplek, passief verwoorden), etiketten, inpakken door Gia & Virgil | 15% |
 | Community | Polls, vragen, jullie avondrituelen (alleen zonder claims) | 10% |
 
 ## Postfrequentie
@@ -76,26 +76,32 @@ Waarom:
 
 ## Profiel
 
-- **Gebruikersnaam:** @duskandcoeu
-- **Naam (doorzoekbaar):** `dusk & co. | evening ritual`
+- **Gebruikersnaam:** @plnschngd
+- **Naam (doorzoekbaar):** `PLNS CHNGD | Plans Changed`
 - **Categorie:** Schoonheid, cosmetica en persoonlijke verzorging
 
 ### Bio (max. 150 tekens)
 
-Aanbevolen (Engels, 136 tekens):
+Bovenaan altijd **PLNS CHNGD · Plans Changed** (zo leest en zegt iedereen de naam goed).
+Tekens geteld inclusief de eerste regel en de regelovergang.
+
+Aanbevolen (Engels, 146 tekens):
 
 ```
-The art of winding down. Magnesium spray & bath flakes from the Netherlands. Fragrance-free. Avondritueel · Abendritual · Evening ritual
+PLNS CHNGD · Plans Changed
+The art of winding down. Magnesium spray & bath flakes from the Netherlands. Fragrance-free. Avondritueel · Abendritual
 ```
 
 Alternatieven:
 
-- **EN** (127 tekens):
-  `Evening care from the Netherlands. Magnesium spray & bath flakes for your evening ritual. Fragrance-free. Ships to NL · BE · DE`
-- **NL** (128 tekens):
-  `Magnesiumspray & badvlokken voor je avondritueel. Uit Nederland. Parfumvrij. Spray met de hand afgevuld. Verzending NL · BE · DE`
-- **DE** (143 tekens):
-  `Abendpflege aus den Niederlanden. Magnesiumspray & Badeflocken für dein Abendritual. Parfümfrei. Spray von Hand abgefüllt. Versand NL · BE · DE`
+- **EN** (130 tekens):
+  `PLNS CHNGD · Plans Changed` / `Evening care from the Netherlands. Magnesium spray & bath flakes. Fragrance-free. Ships to NL · BE · DE`
+- **NL** (144 tekens):
+  `PLNS CHNGD · Plans Changed` / `Magnesiumspray & badvlokken voor je avondritueel. Uit Nederland. Parfumvrij. Spray met de hand afgevuld. NL · BE · DE`
+- **DE** (141 tekens):
+  `PLNS CHNGD · Plans Changed` / `Abendpflege aus den Niederlanden. Magnesiumspray & Badeflocken. Parfümfrei. Spray von Hand abgefüllt. NL · BE · DE`
+
+(`/` = nieuwe regel in de bio.)
 
 ### Link in bio
 
@@ -114,7 +120,7 @@ Optioneel in het contactveld van het zakelijke profiel: e-mail vragen@teambhb.nl
 | **Shop** | Spray €19,95 · Flakes €24,95 · The Evening Set €39,95 (los €44,90), met link-sticker. The Evening Set pas toevoegen als de set op de site en in Shopify staat. |
 | **Spray** | Gebruik spray, ingrediënten (Aqua, Magnesium Chloride; pas publiceren na bevestiging tegen etiket/PIF), parfumvrij |
 | **Bath** | Gebruik badvlokken: bad en voetenbad. Waarschuwingen: [Waarschuwingen badvlokken van etiket – door eigenaar aan te leveren] |
-| **Origin** | Zechstein-bron, Nederlands bronwater, handgemaakt, zelf ingepakt |
+| **Origin** | Magnesiumchloride uit de Nederlandse bodem, Nederlands bronwater, handgemaakt, zelf ingepakt |
 | **Shipping** | Verzendkosten, levertijden, retour (14 dagen) |
 | **FAQ** | Antwoorden op vragen uit de vragenstickers (alleen goedgekeurde antwoorden) |
 
@@ -122,14 +128,14 @@ Highlight-covers: effen pruim (#38212e) met een crème (#fbf8f3) maan-icoon (zel
 
 ## Vaste hashtagset
 
-Instagram adviseert 3–5 relevante hashtags per post. Gebruik per post **de 3 vaste + 2 wissel**.
+Instagram adviseert 3–5 relevante hashtags per post. Gebruik per post **de 4 vaste + 1 of 2 wissel** (de merknaam staat er in beide schrijfwijzen in).
 
 **Vast (elke post):**
-`#duskandco #avondritueel #abendritual`
+`#plnschngd #planschanged #avondritueel #abendritual`
 
 **Wissel (kies er 2 die bij de post passen):**
 `#magnesiumspray #magnesiumflakes #eveningritual #badritueel #badezeit #voetenbad #fußbad`
-`#handgemaakt #handmade #smallbatch #madeinthenetherlands #zechstein #parfumvrij #parfümfrei`
+`#handgemaakt #handmade #smallbatch #madeinthenetherlands #parfumvrij #parfümfrei`
 `#selfcare #metime #slowliving #callitaday #feierabend`
 
 **Nooit gebruiken** (claims of verbonden met claim-content; zie `regelgeving.md` §1):
@@ -137,6 +143,7 @@ Instagram adviseert 3–5 relevante hashtags per post. Gebruik per post **de 3 v
 `#musclerecovery #spierherstel #muscle #cramps #kramp #krampf #restlesslegs #recovery #pain`
 `#magnesiumdeficiency #magnesiumtekort #magnesiummangel #transdermal #transdermalmagnesium #detox`
 `#health #gezondheid #gesundheit #wellness #healing #magnesiumoil` (geen olie, en vol claim-content)
+`#zechstein` en het woord "Zechstein" in tekst of beeld: niet gebruiken (besluit eigenaar 2 dec 2026, zie `merk.md`; wacht op schriftelijke toestemming van de leverancier).
 
 ## Woordkeuze in het kort
 
@@ -144,7 +151,7 @@ Instagram adviseert 3–5 relevante hashtags per post. Gebruik per post **de 3 v
 |---|---|
 | avondritueel, moment voor jezelf, de dag afsluiten, call it a day, the art of winding down | beter slapen, tot rust komen, ontspant je spieren, tegen stress |
 | Abendritual, den Tag ausklingen lassen, Feierabend, Zeit für dich | besser schlafen, gegen Stress, entspannt die Muskeln, Mangel ausgleichen |
-| parfumvrij, met de hand afgevuld, Zechstein-bron in Nederland | puur, 100% natuurlijk, chemicaliënvrij, transdermaal, dagelijkse dosis |
+| parfumvrij, met de hand afgevuld, magnesiumchloride uit de Nederlandse bodem | puur, 100% natuurlijk, chemicaliënvrij, transdermaal, dagelijkse dosis |
 | "voor bij je nachtkastje", "voor je het licht uitdoet" | "voor het slapengaan", "slaap lekker" |
 
 "Voor je het licht uitdoet": niet combineren met bed, liggen of benen/kuiten inmasseren in beeld.
@@ -160,6 +167,14 @@ wakker-liggen-scènes. Wel: warm licht, lamp, bad, linnen, handen, amberglas, de
   - DE: "Danke dir! Unsere Produkte sind Kosmetik: Wir machen sie für dein Abendritual und die Pflege deiner Haut. Zu anderen Wirkungen können wir nichts sagen."
 - Stelt iemand een medische vraag: "Daar kunnen we je geen advies over geven. Twijfel je, vraag het dan aan je huisarts." / DE: "Dazu können wir dich nicht beraten. Frag im Zweifel bitte deine Ärztin oder deinen Arzt."
 - Klantposts alleen reposten als er geen claim in tekst, beeld of hashtags staat (een repost = onze eigen claim).
+- **Toestemming eerst:** reacties, antwoorden op vragenstickers of klantposts met naam of @-account alleen delen (in stories,
+  highlights of posts) nadat de persoon via een DM toestemming heeft gegeven. Zonder toestemming: zonder naam, of niet delen.
+- **Verborgen woorden** instellen (Instagram: Instellingen → Privacy → Verborgen woorden → "Reacties verbergen" en
+  "Geavanceerde filter" aan; eigen woordenlijst). Verborgen reacties blijven voor de schrijver zichtbaar; daarna wel
+  het standaardantwoord sturen als het een vraag is. Lijst:
+  `slaap, slapen, sleep, schlaf, schlafen, insomnia, kramp, krampen, cramp, cramps, krampf, stress, spier, spieren, muscle,
+  muskel, restless, restless legs, tekort, magnesiumtekort, mangel, magnesiummangel, deficiency, transdermaal, transdermal,
+  opname, detox, pijn, pain, schmerz, herstel, recovery`
 - Samenwerking met creators: altijd zichtbaar als reclame (#ad / #adv / label "betaald partnerschap")
   en de claimregels meesturen.
 

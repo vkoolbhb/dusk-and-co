@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Generate the Dusk & Co. v2 pages (home, shop, bundles, story) in EN/NL/DE and
+"""Generate the PLNS CHNGD (Plans Changed) v2 pages (home, shop, bundles, story) in EN/NL/DE and
 swap the shared header/footer into product and legal pages."""
 import re, sys
 from pathlib import Path
 
-DOCS = Path('/home/user/dusk-and-co/docs')
+DOCS = Path(__file__).resolve().parent.parent / 'docs'
 LANGS = ['en', 'nl', 'de']
-IG = 'https://www.instagram.com/duskandcoeu/'
+IG = 'https://www.instagram.com/plnschngd/'
 
 def up(lang):
     return '' if lang == 'en' else '../'
@@ -25,21 +25,21 @@ T = {
   skip='Skip to content', locale_names={'en': 'English', 'nl': 'Nederlands', 'de': 'Deutsch'},
   announce='Free shipping from €35 in the Netherlands · from €49.95 to Belgium &amp; Germany',
   open_nav='Open navigation', main_nav='Main navigation', mobile_nav='Mobile navigation', lang_label='Language',
-  home_label='Dusk and Co. home', bag='Bag', bag_label='Open shopping bag',
+  home_label='PLNS CHNGD (Plans Changed) home', bag='Bag', bag_label='Open shopping bag',
   nav_shop='Shop all', nav_bundles='Bundles', nav_story='Our story', nav_news='Newsletter',
   spray='Magnesium Spray', flakes='Magnesium Bath Flakes', set='The Evening Set',
-  spray_alt='Dusk &amp; Co. Magnesium Spray in amber glass',
-  flakes_alt='Dusk &amp; Co. Magnesium Bath Flakes in a resealable pouch',
+  spray_alt='An amber glass bottle of magnesium spray',
+  flakes_alt='Magnesium bath flakes in a resealable pouch',
   tag_spray='For the body', tag_flakes='For the bath', tag_set='Bundle',
   meta_spray='100 ml · Amber glass', meta_flakes='1 kg · Bath or foot soak', meta_set='Spray 100 ml + Bath Flakes 1 kg',
   p_spray='€19.95', p_flakes='€24.95', p_set='€39.95', vat='incl. VAT', compare='Separately €44.90',
   add='Add to bag', add_label='Add {} to bag', details='View details', details_label='See {} details',
   set_intro='The magnesium spray for your bedside and the bath flakes for your bath, together in one set.',
   # home
-  title_home='dusk &amp; co. | Magnesium for your evening ritual',
-  desc_home='Discover small-batch Dutch magnesium body spray and bath flakes with magnesium chloride from Dutch soil for your evening ritual.',
-  hero_alt='An amber Dusk &amp; Co. Magnesium Spray bottle beside a glowing bedside lamp',
-  hero_eyebrow='Dutch magnesium care', hero_h1='The art of <em>winding down.</em>',
+  title_home='PLNS CHNGD (Plans Changed) | Magnesium for your evening ritual',
+  desc_home='Discover small-batch Dutch magnesium body spray and magnesium bath flakes for your evening ritual.',
+  hero_alt='An amber magnesium spray bottle on a stone tray beside a ceramic bowl',
+  hero_eyebrow='Dutch magnesium care', hero_h1='Plans changed. <em>The evening is yours.</em>',
   hero_desc='A magnesium spray for your bedside. Mineral flakes for your bath. Two little ways to call it a day.',
   hero_cta2='Discover the set',
   facts_label='Product details', fact1='Magnesium chloride from Dutch soil', fact2='Fragrance-free', fact3='Made in the Netherlands',
@@ -47,70 +47,70 @@ T = {
   bund_eyebrow='Bundles', bund_h2='Two rituals, <em>one set.</em>',
   set_contents=['1 × Magnesium Spray, 100 ml', '1 × Magnesium Bath Flakes, 1 kg'],
   manifest='Two ingredients. <em>Nothing more.</em>',
-  manifest_note='Magnesium Spray: magnesium chloride from Dutch soil and Dutch spring water. Bath Flakes: magnesium chloride, nothing else.',
+  manifest_note='Magnesium Spray: magnesium chloride from Dutch soil and Dutch spring water. Bath Flakes: magnesium chloride flakes.',
   tiles_eyebrow='Pick your evening.', tile_bed='A bedside night', tile_bath='A bath night',
-  tile_bed_alt='A hand holding an amber bottle of Dusk &amp; Co. Magnesium Spray',
+  tile_bed_alt='A hand holding an amber bottle of magnesium spray',
   tile_bath_alt='Magnesium flakes poured from a ceramic bowl into a warm bath',
   story_eyebrow='Our story', story_h2='From our hands to your <em>nightstand.</em>',
-  story_p='Our two evening essentials start with magnesium chloride from Dutch soil. We mix our spray with Dutch spring water and fill each amber bottle by hand in small batches.',
+  story_p='Our two evening essentials start with magnesium chloride from Dutch soil. Our spray is mixed with Dutch spring water, and each amber bottle is filled by hand in small batches.',
   story_link='Read our story',
-  ig_eyebrow='Instagram', ig_h2='Follow <em>@duskandcoeu</em>', ig_p='Our evening rituals, on Instagram.',
-  ig_label='View @duskandcoeu on Instagram (opens Instagram)', ig_btn='Follow on Instagram',
+  ig_eyebrow='Instagram', ig_h2='Follow <em>@plnschngd</em>', ig_p='Our evening rituals, on Instagram.',
+  ig_label='View @plnschngd on Instagram (opens Instagram)', ig_btn='Follow on Instagram',
   news_eyebrow='Newsletter', news_h2='Newsletter <em>coming soon.</em>', news_p='Until then, you can find us on Instagram.',
-  news_btn='Follow @duskandcoeu',
+  news_btn='Follow @plnschngd',
   # ritual (existing approved)
   rit_alt='Hands scattering magnesium flakes over the surface of a warm bath', rit_watch='Watch the bath ritual',
   rit_eyebrow='The ritual', rit_h2='What kind of <br><em>evening is it?</em>', rit_group='Choose an evening ritual',
   rit_bath='A bath night', rit_bed='A bedside night',
   rit_p='Run a warm bath. Scatter the flakes into the water and swirl until they dissolve. Just here for a foot soak? A basin works beautifully, too.',
-  rit_link='Explore the bath flakes', film_title='The bath ritual', film_close='Close film', film_label='Dusk &amp; Co. evening ritual film',
+  rit_link='Explore the bath flakes', film_title='The bath ritual', film_close='Close film', film_label='PLNS CHNGD evening ritual film',
   # shop page
-  title_shop='Shop all | dusk &amp; co.', desc_shop='Magnesium Spray, Magnesium Bath Flakes and The Evening Set by Dusk &amp; Co.',
+  title_shop='Shop all | PLNS CHNGD', desc_shop='Magnesium Spray, Magnesium Bath Flakes and The Evening Set by PLNS CHNGD.',
   shop_eyebrow='The collection', shop_h1='Shop <em>all.</em>', shop_p='Two evening essentials and one set. Prices include VAT.',
-  shop_ship='Free shipping from €35 in the Netherlands, from €49.95 to Belgium &amp; Germany.', shop_ship_link='Shipping &amp; returns',
+  shop_ship='Shipping €6.95 in the Netherlands (free from €35), €9.95 to Belgium &amp; Germany (free from €49.95). Delivery 3–5 / 3–7 working days.', shop_ship_link='Shipping &amp; returns',
   # bundles page
-  title_bund='Bundles | dusk &amp; co.', desc_bund='The Evening Set: Magnesium Spray and Magnesium Bath Flakes together in one set.',
+  title_bund='Bundles | PLNS CHNGD', desc_bund='The Evening Set: Magnesium Spray and Magnesium Bath Flakes together in one set.',
   bund_page_p='A set is its own product with its own price.',
   inside_h2='What’s <em>inside.</em>', inside_each='Separately',
   # story page
-  title_story='Our story | dusk &amp; co.', desc_story='Dusk &amp; Co. by Gia &amp; Virgil: magnesium chloride from Dutch soil, made by hand with Dutch spring water, made in the Netherlands.',
+  title_story='Our story | PLNS CHNGD', desc_story='PLNS CHNGD (Plans Changed) by Gia &amp; Virgil: magnesium chloride from Dutch soil, made by hand with Dutch spring water, made in the Netherlands.',
   st_h1='From our hands to your <em>nightstand.</em>',
   st_lead='We are Gia &amp; Virgil. We make evening care in the Netherlands: a magnesium spray for your bedside and mineral flakes for your bath.',
   st_ch=[
    ('The source', 'Our magnesium chloride comes from Dutch soil. We buy it directly from the source.'),
-   ('Made by hand', 'We make our spray by hand with Dutch spring water and fill each amber glass bottle ourselves, in small batches. Because so much is done by hand, shipping can sometimes take a little longer.'),
+   ('Made by hand', 'Our spray is made by hand with Dutch spring water and filled by hand into amber glass bottles, in small batches. Because so much is done by hand, shipping can sometimes take a little longer.'),
    ('Packed by us', 'Both the spray and the bath flakes are made in the Netherlands. We pack every order ourselves.'),
-   ('Our ritual', 'When we call it a day, the spray is part of it: a few sprays on the soles of our feet, gently massaged in. That’s our little evening ritual.'),
+   ('Our ritual', 'When we call it a day, the spray is part of it: a few sprays on the soles of our feet, and let it absorb. That’s our little evening ritual.'),
   ],
   st_facts=['Magnesium chloride from Dutch soil', 'Dutch spring water in our spray', 'Fragrance-free', 'Made in the Netherlands'],
-  st_facts_label='At a glance', founders='Founders, dusk &amp; co.', st_cta='Shop all',
+  st_facts_label='At a glance', founders='Founders, PLNS CHNGD', st_cta='Shop all',
   st_img1_alt='Magnesium flakes poured from a ceramic bowl into a warm bath',
-  st_img2_alt='A hand holding an amber bottle of Dusk &amp; Co. Magnesium Spray',
+  st_img2_alt='A hand holding an amber bottle of magnesium spray',
   # footer
-  f_tag='Evening care from the Netherlands.', f_shop='Shop', f_brand='Dusk &amp; Co.', f_help='Help', f_legal='Legal',
+  f_tag='Evening care from the Netherlands.', f_shop='Shop', f_brand='PLNS CHNGD', f_help='Help', f_legal='Legal',
   f_ship='Shipping &amp; returns', f_contact='Contact', contact_href='legal.html#company', f_legalpage='Legal notice',
   f_terms='Terms &amp; conditions', f_privacy='Privacy policy', f_nav='Footer navigation', f_ig='Instagram',
-  f_bottom='Made and sold by Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke · KvK 42028038 · VAT NL856445071B01',
+  f_bottom='Made and sold by Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke, the Netherlands · KvK 42028038 · VAT NL856445071B01',
   bc_home='Home', bc_label='Breadcrumb',
  ),
  'nl': dict(
   skip='Naar de inhoud', locale_names={'en': 'English', 'nl': 'Nederlands', 'de': 'Deutsch'},
   announce='Gratis verzending vanaf € 35 in Nederland · vanaf € 49,95 naar België &amp; Duitsland',
   open_nav='Menu openen', main_nav='Hoofdnavigatie', mobile_nav='Mobiele navigatie', lang_label='Taal',
-  home_label='Dusk &amp; Co. startpagina', bag='Winkelmand', bag_label='Winkelmand openen',
+  home_label='PLNS CHNGD (Plans Changed) startpagina', bag='Winkelmand', bag_label='Winkelmand openen',
   nav_shop='Shop alles', nav_bundles='Bundels', nav_story='Ons verhaal', nav_news='Nieuwsbrief',
   spray='Magnesiumspray', flakes='Magnesium-badvlokken', set='The Evening Set',
-  spray_alt='Dusk &amp; Co. Magnesiumspray in amberkleurig glas',
-  flakes_alt='Dusk &amp; Co. Magnesium-badvlokken in een hersluitbare zak',
+  spray_alt='Een amberkleurige glazen fles magnesiumspray',
+  flakes_alt='Magnesium-badvlokken in een hersluitbare zak',
   tag_spray='Voor het lichaam', tag_flakes='Voor in bad', tag_set='Bundel',
   meta_spray='100 ml · Amberkleurig glas', meta_flakes='1 kg · Bad of voetenbad', meta_set='Spray 100 ml + badvlokken 1 kg',
   p_spray='€ 19,95', p_flakes='€ 24,95', p_set='€ 39,95', vat='incl. btw', compare='Los € 44,90',
   add='In winkelmand', add_label='{} toevoegen aan winkelmand', details='Bekijk details', details_label='Bekijk de details van {}',
   set_intro='De magnesiumspray voor op je nachtkastje en de badvlokken voor in bad, samen in één set.',
-  title_home='dusk &amp; co. | Magnesium voor je avondritueel',
-  desc_home='Ontdek magnesium-bodyspray uit kleine Nederlandse batches en badvlokken met magnesiumchloride uit de Nederlandse bodem voor je avondritueel.',
-  hero_alt='Een amberkleurige fles Dusk &amp; Co. Magnesiumspray naast een brandend nachtlampje',
-  hero_eyebrow='Nederlandse magnesiumverzorging', hero_h1='De kunst van <em>het vertragen.</em>',
+  title_home='PLNS CHNGD (Plans Changed) | Magnesium voor je avondritueel',
+  desc_home='Ontdek magnesium-bodyspray uit kleine Nederlandse batches en magnesium-badvlokken voor je avondritueel.',
+  hero_alt='Een amberkleurige fles magnesiumspray op een stenen plateau naast een keramisch schaaltje',
+  hero_eyebrow='Nederlandse magnesiumverzorging', hero_h1='Plannen veranderd. <em>De avond is van jou.</em>',
   hero_desc='Een magnesiumspray voor op je nachtkastje. Mineraalvlokken voor in bad. Twee kleine manieren om de dag af te sluiten.',
   hero_cta2='Ontdek de set',
   facts_label='Productkenmerken', fact1='Magnesiumchloride uit de Nederlandse bodem', fact2='Parfumvrij', fact3='Gemaakt in Nederland',
@@ -118,65 +118,65 @@ T = {
   bund_eyebrow='Bundels', bund_h2='Twee rituelen, <em>één set.</em>',
   set_contents=['1 × Magnesiumspray, 100 ml', '1 × Magnesium-badvlokken, 1 kg'],
   manifest='Twee ingrediënten. <em>Meer hoeft niet.</em>',
-  manifest_note='Magnesiumspray: magnesiumchloride uit de Nederlandse bodem en Nederlands bronwater. Badvlokken: alleen magnesiumchloride.',
-  tiles_eyebrow='Kies je avond.', tile_bed='Een avond aan de bedrand', tile_bath='Een badavond',
-  tile_bed_alt='Een hand houdt een amberkleurige fles Dusk &amp; Co. Magnesiumspray vast',
+  manifest_note='Magnesiumspray: magnesiumchloride uit de Nederlandse bodem en Nederlands bronwater. Badvlokken: magnesiumchloride-vlokken.',
+  tiles_eyebrow='Kies je avond.', tile_bed='Een avond op de rand van je bed', tile_bath='Een badavond',
+  tile_bed_alt='Een hand houdt een amberkleurige fles magnesiumspray vast',
   tile_bath_alt='Magnesiumvlokken worden uit een keramisch schaaltje in een warm bad gestrooid',
   story_eyebrow='Ons verhaal', story_h2='Van onze handen naar jouw <em>nachtkastje.</em>',
-  story_p='Onze twee avondessentials beginnen met magnesiumchloride uit de Nederlandse bodem. We mengen onze spray met Nederlands bronwater en vullen elke amberkleurige fles met de hand af, in kleine batches.',
+  story_p='Onze twee avondessentials beginnen met magnesiumchloride uit de Nederlandse bodem. De spray wordt gemengd met Nederlands bronwater en elke amberkleurige fles wordt met de hand afgevuld, in kleine batches.',
   story_link='Lees ons verhaal',
-  ig_eyebrow='Instagram', ig_h2='Volg <em>@duskandcoeu</em>', ig_p='Onze avondrituelen, op Instagram.',
-  ig_label='Bekijk @duskandcoeu op Instagram (opent Instagram)', ig_btn='Volg ons op Instagram',
+  ig_eyebrow='Instagram', ig_h2='Volg <em>@plnschngd</em>', ig_p='Onze avondrituelen, op Instagram.',
+  ig_label='Bekijk @plnschngd op Instagram (opent Instagram)', ig_btn='Volg ons op Instagram',
   news_eyebrow='Nieuwsbrief', news_h2='De nieuwsbrief <em>start binnenkort.</em>', news_p='Tot die tijd vind je ons op Instagram.',
-  news_btn='Volg @duskandcoeu',
+  news_btn='Volg @plnschngd',
   rit_alt='Handen strooien magnesiumvlokken over het water van een warm bad', rit_watch='Bekijk het badritueel',
   rit_eyebrow='Het ritueel', rit_h2='Wat voor <br><em>avond wordt het?</em>', rit_group='Kies een avondritueel',
-  rit_bath='Een badavond', rit_bed='Een avond aan de bedrand',
+  rit_bath='Een badavond', rit_bed='Een avond op de rand van je bed',
   rit_p='Laat een warm bad vollopen. Strooi de vlokken in het water en roer tot ze zijn opgelost. Liever alleen een voetenbad? Een teiltje werkt ook prachtig.',
-  rit_link='Ontdek de badvlokken', film_title='Het badritueel', film_close='Film sluiten', film_label='Dusk &amp; Co. film over het avondritueel',
-  title_shop='Shop alles | dusk &amp; co.', desc_shop='Magnesiumspray, Magnesium-badvlokken en The Evening Set van Dusk &amp; Co.',
+  rit_link='Ontdek de badvlokken', film_title='Het badritueel', film_close='Film sluiten', film_label='PLNS CHNGD film over het avondritueel',
+  title_shop='Shop alles | PLNS CHNGD', desc_shop='Magnesiumspray, Magnesium-badvlokken en The Evening Set van PLNS CHNGD.',
   shop_eyebrow='De collectie', shop_h1='Shop <em>alles.</em>', shop_p='Twee avondessentials en één set. Prijzen zijn inclusief btw.',
-  shop_ship='Gratis verzending vanaf € 35 in Nederland, vanaf € 49,95 naar België &amp; Duitsland.', shop_ship_link='Verzending &amp; retour',
-  title_bund='Bundels | dusk &amp; co.', desc_bund='The Evening Set: Magnesiumspray en Magnesium-badvlokken samen in één set.',
+  shop_ship='Verzending € 6,95 in Nederland (gratis vanaf € 35), € 9,95 naar België &amp; Duitsland (gratis vanaf € 49,95). Levertijd 3–5 / 3–7 werkdagen.', shop_ship_link='Verzending &amp; retour',
+  title_bund='Bundels | PLNS CHNGD', desc_bund='The Evening Set: Magnesiumspray en Magnesium-badvlokken samen in één set.',
   bund_page_p='Een set is een eigen product met een eigen prijs.',
   inside_h2='Wat zit <em>erin.</em>', inside_each='Los',
-  title_story='Ons verhaal | dusk &amp; co.', desc_story='Dusk &amp; Co. van Gia &amp; Virgil: magnesiumchloride uit de Nederlandse bodem, met de hand gemaakt met Nederlands bronwater, gemaakt in Nederland.',
+  title_story='Ons verhaal | PLNS CHNGD', desc_story='PLNS CHNGD (Plans Changed) van Gia &amp; Virgil: magnesiumchloride uit de Nederlandse bodem, met de hand gemaakt met Nederlands bronwater, gemaakt in Nederland.',
   st_h1='Van onze handen naar jouw <em>nachtkastje.</em>',
   st_lead='Wij zijn Gia &amp; Virgil. We maken avondverzorging in Nederland: een magnesiumspray voor op je nachtkastje en mineraalvlokken voor in bad.',
   st_ch=[
    ('De bron', 'Ons magnesiumchloride komt uit de Nederlandse bodem. We kopen het rechtstreeks in bij de bron.'),
-   ('Met de hand gemaakt', 'We maken onze spray met de hand, met Nederlands bronwater, en vullen elke amberkleurige glazen fles zelf af, in kleine batches. Omdat we zoveel met de hand doen, kan verzending soms iets langer duren.'),
+   ('Met de hand gemaakt', 'Onze spray wordt met de hand gemaakt met Nederlands bronwater en met de hand afgevuld in amberkleurige glazen flessen, in kleine batches. Omdat we zoveel met de hand doen, kan verzending soms iets langer duren.'),
    ('Zelf ingepakt', 'De spray en de badvlokken worden allebei in Nederland gemaakt. Elke bestelling pakken we zelf in.'),
-   ('Ons ritueel', 'Als we de dag afsluiten, hoort de spray erbij: een paar keer op de voetzolen, even inmasseren. Dat is ons kleine avondritueel.'),
+   ('Ons ritueel', 'Als we de dag afsluiten, hoort de spray erbij: een paar keer op de voetzolen en laat het intrekken. Dat is ons kleine avondritueel.'),
   ],
   st_facts=['Magnesiumchloride uit de Nederlandse bodem', 'Nederlands bronwater in onze spray', 'Parfumvrij', 'Gemaakt in Nederland'],
-  st_facts_label='In het kort', founders='Oprichters, dusk &amp; co.', st_cta='Shop alles',
+  st_facts_label='In het kort', founders='Oprichters, PLNS CHNGD', st_cta='Shop alles',
   st_img1_alt='Magnesiumvlokken worden uit een keramisch schaaltje in een warm bad gestrooid',
-  st_img2_alt='Een hand houdt een amberkleurige fles Dusk &amp; Co. Magnesiumspray vast',
-  f_tag='Avondverzorging uit Nederland.', f_shop='Shop', f_brand='Dusk &amp; Co.', f_help='Hulp', f_legal='Juridisch',
+  st_img2_alt='Een hand houdt een amberkleurige fles magnesiumspray vast',
+  f_tag='Avondverzorging uit Nederland.', f_shop='Shop', f_brand='PLNS CHNGD', f_help='Hulp', f_legal='Juridisch',
   f_ship='Verzending &amp; retour', f_contact='Contact', contact_href='legal.html#company', f_legalpage='Juridische informatie',
   f_terms='Algemene voorwaarden', f_privacy='Privacybeleid', f_nav='Footernavigatie', f_ig='Instagram',
-  f_bottom='Gemaakt en verkocht door Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke · KvK 42028038 · btw NL856445071B01',
+  f_bottom='Gemaakt en verkocht door Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke, Nederland · KvK 42028038 · btw NL856445071B01',
   bc_home='Home', bc_label='Kruimelpad',
  ),
  'de': dict(
   skip='Zum Inhalt springen', locale_names={'en': 'English', 'nl': 'Nederlands', 'de': 'Deutsch'},
-  announce='Kostenloser Versand ab 35 € in die Niederlande · ab 49,95 € nach Belgien &amp; Deutschland',
+  announce='Kostenloser Versand ab 35 € innerhalb der Niederlande · ab 49,95 € nach Belgien &amp; Deutschland',
   open_nav='Menü öffnen', main_nav='Hauptnavigation', mobile_nav='Mobile Navigation', lang_label='Sprache',
-  home_label='Dusk &amp; Co. Startseite', bag='Warenkorb', bag_label='Warenkorb öffnen',
+  home_label='PLNS CHNGD (Plans Changed) Startseite', bag='Warenkorb', bag_label='Warenkorb öffnen',
   nav_shop='Alle Produkte', nav_bundles='Sets', nav_story='Unsere Geschichte', nav_news='Newsletter',
   spray='Magnesiumspray', flakes='Magnesium-Badeflocken', set='The Evening Set',
-  spray_alt='Dusk &amp; Co. Magnesiumspray in bernsteinfarbenem Glas',
-  flakes_alt='Dusk &amp; Co. Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
+  spray_alt='Eine bernsteinfarbene Glasflasche Magnesiumspray',
+  flakes_alt='Magnesium-Badeflocken in einem wiederverschließbaren Beutel',
   tag_spray='Für den Körper', tag_flakes='Für das Bad', tag_set='Set',
   meta_spray='100 ml · Bernsteinfarbenes Glas', meta_flakes='1 kg · Vollbad oder Fußbad', meta_set='Spray 100 ml + Badeflocken 1 kg',
   p_spray='19,95 €', p_flakes='24,95 €', p_set='39,95 €', vat='inkl. MwSt.', compare='Einzeln 44,90 €',
   add='In den Warenkorb', add_label='{} in den Warenkorb legen', details='Details ansehen', details_label='Details zu {} ansehen',
   set_intro='Das Magnesiumspray für deinen Nachttisch und die Badeflocken für dein Bad, zusammen in einem Set.',
-  title_home='dusk &amp; co. | Magnesium für dein Abendritual',
-  desc_home='Entdecke Magnesium-Körperspray aus kleinen niederländischen Chargen und Badeflocken mit Magnesiumchlorid aus niederländischem Boden für dein Abendritual.',
-  hero_alt='Eine bernsteinfarbene Flasche Dusk &amp; Co. Magnesiumspray neben einer leuchtenden Nachttischlampe',
-  hero_eyebrow='Magnesiumpflege aus den Niederlanden', hero_h1='Die Kunst, den Tag <em>ausklingen zu lassen.</em>',
+  title_home='PLNS CHNGD (Plans Changed) | Magnesium für dein Abendritual',
+  desc_home='Entdecke Magnesium-Körperspray aus kleinen niederländischen Chargen und Magnesium-Badeflocken für dein Abendritual.',
+  hero_alt='Eine bernsteinfarbene Flasche Magnesiumspray auf einer Steinplatte neben einer Keramikschale',
+  hero_eyebrow='Magnesiumpflege aus den Niederlanden', hero_h1='Pläne geändert. <em>Der Abend gehört dir.</em>',
   hero_desc='Ein Magnesiumspray für deinen Nachttisch. Mineralflocken für dein Bad. Zwei kleine Rituale für den Feierabend.',
   hero_cta2='Das Set entdecken',
   facts_label='Produktmerkmale', fact1='Magnesiumchlorid aus niederländischem Boden', fact2='Parfümfrei', fact3='Hergestellt in den Niederlanden',
@@ -184,45 +184,45 @@ T = {
   bund_eyebrow='Sets', bund_h2='Zwei Rituale, <em>ein Set.</em>',
   set_contents=['1 × Magnesiumspray, 100 ml', '1 × Magnesium-Badeflocken, 1 kg'],
   manifest='Zwei Zutaten. <em>Mehr braucht es nicht.</em>',
-  manifest_note='Magnesiumspray: Magnesiumchlorid aus niederländischem Boden und niederländisches Quellwasser. Badeflocken: nur Magnesiumchlorid.',
+  manifest_note='Magnesiumspray: Magnesiumchlorid aus niederländischem Boden und niederländisches Quellwasser. Badeflocken: Magnesiumchlorid-Flocken.',
   tiles_eyebrow='Wähle deinen Abend.', tile_bed='Ein Abend am Bett', tile_bath='Ein Badeabend',
-  tile_bed_alt='Eine Hand hält eine bernsteinfarbene Flasche Dusk &amp; Co. Magnesiumspray',
+  tile_bed_alt='Eine Hand hält eine bernsteinfarbene Flasche Magnesiumspray',
   tile_bath_alt='Magnesiumflocken werden aus einer Keramikschale in ein warmes Bad gestreut',
   story_eyebrow='Unsere Geschichte', story_h2='Von unseren Händen auf deinen <em>Nachttisch.</em>',
-  story_p='Unsere zwei Abend-Essentials beginnen mit Magnesiumchlorid aus niederländischem Boden. Wir mischen unser Spray mit niederländischem Quellwasser und füllen jede bernsteinfarbene Flasche in kleinen Chargen von Hand ab.',
+  story_p='Unsere zwei Abend-Essentials beginnen mit Magnesiumchlorid aus niederländischem Boden. Das Spray wird mit niederländischem Quellwasser gemischt und jede Flasche in kleinen Chargen von Hand abgefüllt.',
   story_link='Unsere Geschichte lesen',
-  ig_eyebrow='Instagram', ig_h2='Folge <em>@duskandcoeu</em>', ig_p='Unsere Abendrituale, auf Instagram.',
-  ig_label='@duskandcoeu auf Instagram ansehen (öffnet Instagram)', ig_btn='Auf Instagram folgen',
+  ig_eyebrow='Instagram', ig_h2='Folge <em>@plnschngd</em>', ig_p='Unsere Abendrituale, auf Instagram.',
+  ig_label='@plnschngd auf Instagram ansehen (öffnet Instagram)', ig_btn='Auf Instagram folgen',
   news_eyebrow='Newsletter', news_h2='Der Newsletter <em>startet bald.</em>', news_p='Bis dahin findest du uns auf Instagram.',
-  news_btn='@duskandcoeu folgen',
+  news_btn='@plnschngd folgen',
   rit_alt='Hände streuen Magnesiumflocken auf die Oberfläche eines warmen Bades', rit_watch='Badritual ansehen',
   rit_eyebrow='Das Ritual', rit_h2='Was für ein <br><em>Abend wird es?</em>', rit_group='Wähle ein Abendritual',
   rit_bath='Ein Badeabend', rit_bed='Ein Abend am Bett',
   rit_p='Lass dir ein warmes Bad ein. Streue die Flocken ins Wasser und rühre, bis sie sich aufgelöst haben. Lieber nur ein Fußbad? Eine Schüssel tut es auch wunderbar.',
-  rit_link='Entdecke die Badeflocken', film_title='Das Badritual', film_close='Film schließen', film_label='Dusk &amp; Co. Film zum Abendritual',
-  title_shop='Alle Produkte | dusk &amp; co.', desc_shop='Magnesiumspray, Magnesium-Badeflocken und The Evening Set von Dusk &amp; Co.',
+  rit_link='Entdecke die Badeflocken', film_title='Das Badritual', film_close='Film schließen', film_label='PLNS CHNGD Film zum Abendritual',
+  title_shop='Alle Produkte | PLNS CHNGD', desc_shop='Magnesiumspray, Magnesium-Badeflocken und The Evening Set von PLNS CHNGD.',
   shop_eyebrow='Die Kollektion', shop_h1='Alle <em>Produkte.</em>', shop_p='Zwei Abend-Essentials und ein Set. Alle Preise inkl. MwSt.',
-  shop_ship='Kostenloser Versand ab 35 € in die Niederlande, ab 49,95 € nach Belgien &amp; Deutschland.', shop_ship_link='Versand &amp; Rückgabe',
-  title_bund='Sets | dusk &amp; co.', desc_bund='The Evening Set: Magnesiumspray und Magnesium-Badeflocken zusammen in einem Set.',
+  shop_ship='Versand 6,95 € innerhalb der Niederlande (kostenlos ab 35 €), 9,95 € nach Belgien &amp; Deutschland (kostenlos ab 49,95 €). Lieferzeit 3–5 / 3–7 Werktage.', shop_ship_link='Versand &amp; Rückgabe',
+  title_bund='Sets | PLNS CHNGD', desc_bund='The Evening Set: Magnesiumspray und Magnesium-Badeflocken zusammen in einem Set.',
   bund_page_p='Ein Set ist ein eigenes Produkt mit eigenem Preis.',
   inside_h2='Was <em>drin ist.</em>', inside_each='Einzeln',
-  title_story='Unsere Geschichte | dusk &amp; co.', desc_story='Dusk &amp; Co. von Gia &amp; Virgil: Magnesiumchlorid aus niederländischem Boden, von Hand mit niederländischem Quellwasser hergestellt, hergestellt in den Niederlanden.',
+  title_story='Unsere Geschichte | PLNS CHNGD', desc_story='PLNS CHNGD (Plans Changed) von Gia &amp; Virgil: Magnesiumchlorid aus niederländischem Boden, von Hand mit niederländischem Quellwasser hergestellt, hergestellt in den Niederlanden.',
   st_h1='Von unseren Händen auf deinen <em>Nachttisch.</em>',
   st_lead='Wir sind Gia &amp; Virgil. Wir stellen Abendpflege in den Niederlanden her: ein Magnesiumspray für deinen Nachttisch und Mineralflocken für dein Bad.',
   st_ch=[
-   ('Die Quelle', 'Unser Magnesiumchlorid stammt aus niederländischem Boden. Wir kaufen es direkt an der Quelle ein.'),
-   ('Von Hand gemacht', 'Wir stellen unser Spray von Hand mit niederländischem Quellwasser her und füllen jede bernsteinfarbene Glasflasche selbst ab, in kleinen Chargen. Weil so viel von Hand passiert, kann der Versand manchmal etwas länger dauern.'),
+   ('Der Ursprung', 'Unser Magnesiumchlorid stammt aus niederländischem Boden. Wir beziehen es direkt beim Produzenten.'),
+   ('Von Hand gemacht', 'Unser Spray wird von Hand mit niederländischem Quellwasser hergestellt und von Hand in Braunglasflaschen abgefüllt, in kleinen Chargen. Weil so viel von Hand passiert, kann der Versand manchmal etwas länger dauern.'),
    ('Selbst verpackt', 'Spray und Badeflocken werden beide in den Niederlanden hergestellt. Jede Bestellung packen wir selbst.'),
-   ('Unser Ritual', 'Wenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstöße auf die Fußsohlen, sanft einmassiert. Das ist unser kleines Abendritual.'),
+   ('Unser Ritual', 'Wenn wir den Tag ausklingen lassen, gehört das Spray dazu: ein paar Sprühstöße auf die Fußsohlen und einziehen lassen. Das ist unser kleines Abendritual.'),
   ],
   st_facts=['Magnesiumchlorid aus niederländischem Boden', 'Niederländisches Quellwasser in unserem Spray', 'Parfümfrei', 'Hergestellt in den Niederlanden'],
-  st_facts_label='Auf einen Blick', founders='Gründer, dusk &amp; co.', st_cta='Alle Produkte',
+  st_facts_label='Auf einen Blick', founders='Gründer, PLNS CHNGD', st_cta='Alle Produkte',
   st_img1_alt='Magnesiumflocken werden aus einer Keramikschale in ein warmes Bad gestreut',
-  st_img2_alt='Eine Hand hält eine bernsteinfarbene Flasche Dusk &amp; Co. Magnesiumspray',
-  f_tag='Abendpflege aus den Niederlanden.', f_shop='Shop', f_brand='Dusk &amp; Co.', f_help='Hilfe', f_legal='Rechtliches',
+  st_img2_alt='Eine Hand hält eine bernsteinfarbene Flasche Magnesiumspray',
+  f_tag='Abendpflege aus den Niederlanden.', f_shop='Shop', f_brand='PLNS CHNGD', f_help='Hilfe', f_legal='Rechtliches',
   f_ship='Versand &amp; Rückgabe', f_contact='Kontakt', contact_href='legal.html#impressum', f_legalpage='Impressum &amp; Rechtliches',
   f_terms='AGB', f_privacy='Datenschutz', f_nav='Fußzeilennavigation', f_ig='Instagram',
-  f_bottom='Hergestellt und verkauft von Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke · KvK 42028038 · USt-IdNr. NL856445071B01',
+  f_bottom='Hergestellt und verkauft von Building Healthy Bodies B.V. · De Lelie 4, 0002, 4322 NP Scharendijke, Niederlande · KvK 42028038 · USt-IdNr. NL856445071B01',
   bc_home='Startseite', bc_label='Brotkrümelnavigation',
  ),
 }
@@ -262,7 +262,7 @@ def header(lang, page):
             f'<header class="header"><div class="nav-wrap">'
             f'<button class="menu-button" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="{t["open_nav"]}"><span></span><span></span></button>'
             f'<nav class="desktop-nav" aria-label="{t["main_nav"]}">{nav_links(lang, page)}</nav>'
-            f'<a class="brand" href="{brand_href}" aria-label="{t["home_label"]}">dusk <span>&amp;</span> co.</a>'
+            f'<a class="brand" href="{brand_href}" aria-label="{t["home_label"]}"><span class="brand-mark">PLNS CHNGD</span><span class="brand-sub">Plans Changed</span></a>'
             f'<div class="header-end">{lang_switch(lang, page, "header-lang")}'
             f'<button class="bag-button" data-bag type="button" aria-label="{t["bag_label"]}"><svg class="ui-icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="bag-label">{t["bag"]}</span> <span class="bag-count" data-bag-count>0</span></button></div>'
             f'</div><nav class="mobile-nav" id="mobile-nav" hidden aria-label="{t["mobile_nav"]}">{nav_links(lang, page)}{lang_switch(lang, page, "mobile-lang", tag="span")}</nav></header>')
@@ -275,8 +275,8 @@ def footer(lang, page):
     col = lambda title, links: (f'<div class="footer-col"><h2>{title}</h2><ul>' + ''.join(f'<li><a href="{h}"{x}>{l}</a></li>' for h, l, x in links) + '</ul></div>')
     ext = ' rel="noopener"'
     return (f'<footer class="site-footer"><div class="footer-main">'
-            f'<div class="footer-brand"><a class="brand" href="{brand_href}" aria-label="{t["home_label"]}">dusk <span>&amp;</span> co.</a><p>{t["f_tag"]}</p>'
-            f'<a class="footer-ig" href="{IG}" rel="noopener">{IG_ICON}<span>@duskandcoeu</span></a></div>'
+            f'<div class="footer-brand"><a class="brand" href="{brand_href}" aria-label="{t["home_label"]}"><span class="brand-mark">PLNS CHNGD</span><span class="brand-sub">Plans Changed</span></a><p>{t["f_tag"]}</p>'
+            f'<a class="footer-ig" href="{IG}" rel="noopener">{IG_ICON}<span>@plnschngd</span></a></div>'
             f'<nav class="footer-cols" aria-label="{t["f_nav"]}">'
             + col(t['f_shop'], [('shop.html', t['nav_shop'], ''), ('spray.html', t['spray'], ''), ('flakes.html', t['flakes'], ''), ('evening-set.html', t['set'], ''), ('bundles.html', t['nav_bundles'], '')])
             + col(t['f_brand'], [('story.html', t['nav_story'], ''), (news, t['nav_news'], ''), (IG, t['f_ig'], ext)])
@@ -310,11 +310,11 @@ def card(lang, pid, heading='h3', lazy=True):
     name = t[pid]
     ld = ' loading="lazy"' if lazy else ''
     if pid == 'set':
-        media = (f'<img src="{a}assets/spray.webp" alt="{t["spray_alt"]}" width="887" height="887"{ld}>'
-                 f'<img src="{a}assets/flakes.webp" alt="{t["flakes_alt"]}" width="887" height="887"{ld}>')
+        media = (f'<img src="{a}assets/spray-nolabel.webp" alt="{t["spray_alt"]}" width="887" height="887"{ld}>'
+                 f'<img src="{a}assets/flakes-nolabel.webp" alt="{t["flakes_alt"]}" width="887" height="887"{ld}>')
         mcls = 'card-media split'
     else:
-        media = f'<img src="{a}assets/{pid}.webp" alt="{t[pid + "_alt"]}" width="887" height="887"{ld}>'
+        media = f'<img src="{a}assets/{pid}-nolabel.webp" alt="{t[pid + "_alt"]}" width="887" height="887"{ld}>'
         mcls = 'card-media'
     compare = f'<p class="card-compare">{t["compare"]}</p>' if pid == 'set' else ''
     return (f'<article class="card"><a class="{mcls}" href="{href}" aria-label="{t["details_label"].format(name)}">{media}<span class="card-tag">{t["tag_" + pid]}</span></a>'
@@ -330,8 +330,8 @@ def set_feature(lang, eyebrow_html, heading_tag='h3'):
     items = ''.join(f'<li>{x}</li>' for x in t['set_contents'])
     return (f'<article class="feature">'
             f'<a class="feature-media" href="evening-set.html" aria-label="{t["details_label"].format(t["set"])}">'
-            f'<img class="fm-a" src="{a}assets/spray.webp" alt="{t["spray_alt"]}" width="887" height="887" loading="lazy">'
-            f'<img class="fm-b" src="{a}assets/flakes.webp" alt="{t["flakes_alt"]}" width="887" height="887" loading="lazy"></a>'
+            f'<img class="fm-a" src="{a}assets/spray-nolabel.webp" alt="{t["spray_alt"]}" width="887" height="887" loading="lazy">'
+            f'<img class="fm-b" src="{a}assets/flakes-nolabel.webp" alt="{t["flakes_alt"]}" width="887" height="887" loading="lazy"></a>'
             f'<div class="feature-body">{eyebrow_html}<{heading_tag} class="feature-title"><a href="evening-set.html">{t["set"]}</a></{heading_tag}>'
             f'<p class="feature-intro">{t["set_intro"]}</p><ul class="feature-list">{items}</ul>'
             f'<p class="feature-price">{t["p_set"]} <small>{t["vat"]}</small></p><p class="card-compare">{t["compare"]}</p>'
@@ -345,7 +345,7 @@ def eyebrow(text):
 
 def ig_grid(lang):
     t = T[lang]; a = up(lang)
-    imgs = ['hero.webp', 'still-bath.webp', 'spray.webp', 'ritual.webp', 'still-spray.webp', 'flakes.webp']
+    imgs = ['hero-nightstand-nolabel.webp', 'still-bath.webp', 'spray-nolabel.webp', 'ritual.webp', 'still-spray-nolabel.webp', 'flakes-nolabel.webp']
     tiles = ''.join(f'<span class="ig-tile"><img src="{a}assets/{i}" alt="" loading="lazy" width="400" height="400"></span>' for i in imgs)
     return f'<a class="ig-grid" href="{IG}" rel="noopener" aria-label="{t["ig_label"]}">{tiles}</a>'
 
@@ -353,7 +353,7 @@ def ig_grid(lang):
 def build_home(lang):
     t = T[lang]; a = up(lang)
     main = f'''<main id="main">
-<section class="hero" aria-labelledby="hero-title"><img class="hero-image" src="{a}assets/hero.webp" width="1774" height="887" alt="{t['hero_alt']}" fetchpriority="high">
+<section class="hero" aria-labelledby="hero-title"><img class="hero-image" src="{a}assets/hero-nightstand-nolabel.webp" width="1370" height="695" alt="{t['hero_alt']}" fetchpriority="high">
 <div class="hero-inner"><div class="hero-copy"><p class="eyebrow hero-label">{t['hero_eyebrow']}</p><h1 id="hero-title"><span class="bar">{t['hero_h1']}</span></h1><p class="hero-desc">{t['hero_desc']}</p>
 <div class="hero-actions"><a class="button button-light" href="shop.html">{t['nav_shop']}</a><a class="text-link light" href="evening-set.html">{t['hero_cta2']} {ARROW}</a></div></div></div></section>
 <ul class="facts" aria-label="{t['facts_label']}"><li>{t['fact1']}</li><li>{t['fact2']}</li><li>{t['fact3']}</li></ul>
@@ -362,12 +362,12 @@ def build_home(lang):
 <section class="section band" id="bundles" aria-labelledby="bundles-title"><div class="wrap"><div class="section-head center">{eyebrow(t['bund_eyebrow'])}<h2 id="bundles-title">{t['bund_h2']}</h2></div>
 {set_feature(lang, eyebrow(t['tag_set']))}</div></section>
 <section class="manifest" aria-label="Manifest"><p class="manifest-line">{t['manifest']}</p><p class="manifest-note">{t['manifest_note']}</p></section>
-<section id="ritual" class="ritual-section" aria-labelledby="ritual-title"><div class="ritual-photo"><img src="{a}assets/ritual.webp" width="1200" height="900" loading="lazy" alt="{t['rit_alt']}"><button class="watch-ritual" type="button" aria-haspopup="dialog"><span class="play-symbol" aria-hidden="true"></span><span>{t['rit_watch']}</span></button></div>
+<section id="ritual" class="ritual-section" aria-labelledby="ritual-title"><div class="ritual-photo"><img src="{a}assets/ritual.webp" width="1200" height="900" loading="lazy" alt="{t['rit_alt']}"></div>
 <div class="ritual-content"><div class="ritual-interior"><p class="eyebrow">{t['rit_eyebrow']}</p><h2 id="ritual-title">{t['rit_h2']}</h2>
 <div class="ritual-switch" aria-label="{t['rit_group']}" role="group"><button type="button" data-ritual="bath" aria-pressed="true">{t['rit_bath']}</button><button type="button" data-ritual="bedside" aria-pressed="false">{t['rit_bed']}</button></div>
 <div id="ritual-panel" aria-live="polite"><p>{t['rit_p']}</p><a href="flakes.html">{t['rit_link']}</a></div></div></div></section>
 <section class="section wrap" aria-labelledby="tiles-title"><div class="section-head center"><h2 id="tiles-title" class="eyebrow-h">{t['tiles_eyebrow']}</h2></div>
-<div class="tiles"><a class="tile" href="spray.html"><img src="{a}assets/still-spray.webp" alt="{t['tile_bed_alt']}" width="720" height="720" loading="lazy"><span class="tile-label"><span class="tile-title bar">{t['tile_bed']}</span><span class="tile-sub">{t['spray']} {ARROW}</span></span></a>
+<div class="tiles"><a class="tile" href="spray.html"><img src="{a}assets/still-spray-nolabel.webp" alt="{t['tile_bed_alt']}" width="720" height="720" loading="lazy"><span class="tile-label"><span class="tile-title bar">{t['tile_bed']}</span><span class="tile-sub">{t['spray']} {ARROW}</span></span></a>
 <a class="tile" href="flakes.html"><img src="{a}assets/still-bath.webp" alt="{t['tile_bath_alt']}" width="720" height="720" loading="lazy"><span class="tile-label"><span class="tile-title bar">{t['tile_bath']}</span><span class="tile-sub">{t['flakes']} {ARROW}</span></span></a></div></section>
 <section id="story" class="section wrap story-teaser" aria-labelledby="story-title"><div>{eyebrow(t['story_eyebrow'])}<h2 id="story-title">{t['story_h2']}</h2></div>
 <div class="story-copy"><p>{t['story_p']}</p><p class="signature">Gia &amp; Virgil <span>{t['founders']}</span></p><a class="text-link" href="story.html">{t['story_link']} {ARROW}</a></div></section>
@@ -375,9 +375,8 @@ def build_home(lang):
 {ig_grid(lang)}</div></section>
 <section id="newsletter" class="newsletter" aria-labelledby="news-title"><div class="newsletter-inner">{eyebrow(t['news_eyebrow'])}<h2 id="news-title">{t['news_h2']}</h2><p>{t['news_p']}</p>
 <a class="button button-light" href="{IG}" rel="noopener">{IG_ICON}{t['news_btn']}</a></div></section>
-</main>
-<dialog class="film-dialog" aria-labelledby="film-heading"><div class="film-heading"><h2 id="film-heading">{t['film_title']}</h2><button type="button" aria-label="{t['film_close']}">×</button></div><video preload="none" playsinline controls aria-label="{t['film_label']}"></video></dialog>'''
-    return page(lang, 'index.html', t['title_home'], t['desc_home'], main, preload='assets/hero.webp')
+</main>'''
+    return page(lang, 'index.html', t['title_home'], t['desc_home'], main, preload='assets/hero-nightstand-nolabel.webp')
 
 
 def page_head(eb, h1, p):
@@ -395,7 +394,7 @@ def build_shop(lang):
 
 def build_bundles(lang):
     t = T[lang]; a = up(lang)
-    small = lambda pid, href: (f'<a class="inside-item" href="{href}"><img src="{a}assets/{pid}.webp" alt="{t[pid + "_alt"]}" width="887" height="887" loading="lazy">'
+    small = lambda pid, href: (f'<a class="inside-item" href="{href}"><img src="{a}assets/{pid}-nolabel.webp" alt="{t[pid + "_alt"]}" width="887" height="887" loading="lazy">'
                                f'<span class="inside-name">{t[pid]}</span><span class="inside-meta">{t["meta_" + pid]} · {t["inside_each"]} {t["p_" + pid]}</span></a>')
     main = (f'<main id="main">{page_head(t["nav_bundles"], t["bund_h2"], t["bund_page_p"])}'
             f'<section class="section wrap tight" id="collection" aria-label="{t["set"]}">{set_feature(lang, eyebrow(t["tag_set"]), "h2")}</section>'
@@ -409,12 +408,12 @@ def build_story(lang):
     chapters = ''.join(f'<li class="chapter"><span class="chapter-no" aria-hidden="true">0{i}</span><h2>{h}</h2><p>{p}</p></li>' for i, (h, p) in enumerate(t['st_ch'], 1))
     facts = ''.join(f'<li>{f}</li>' for f in t['st_facts'])
     main = (f'<main id="main"><header class="story-hero"><div class="wrap story-hero-inner">{eyebrow(t["story_eyebrow"])}<h1><span class="bar">{t["st_h1"]}</span></h1><p class="lead">{t["st_lead"]}</p></div>'
-            f'<img class="story-hero-img" src="{a}assets/hero.webp" width="1774" height="887" alt="{t["hero_alt"]}" fetchpriority="high"></header>'
+            f'<img class="story-hero-img" src="{a}assets/hero-nightstand-nolabel.webp" width="1370" height="695" alt="{t["hero_alt"]}" fetchpriority="high"></header>'
             f'<section class="section wrap story-body" aria-label="{t["story_eyebrow"]}"><ol class="chapters">{chapters}</ol>'
-            f'<div class="story-images"><img src="{a}assets/still-bath.webp" alt="{t["st_img1_alt"]}" width="720" height="720" loading="lazy"><img src="{a}assets/still-spray.webp" alt="{t["st_img2_alt"]}" width="720" height="720" loading="lazy"></div></section>'
+            f'<div class="story-images"><img src="{a}assets/still-bath.webp" alt="{t["st_img1_alt"]}" width="720" height="720" loading="lazy"><img src="{a}assets/still-spray-nolabel.webp" alt="{t["st_img2_alt"]}" width="720" height="720" loading="lazy"></div></section>'
             f'<section class="section band" aria-labelledby="facts-title"><div class="wrap story-facts"><h2 id="facts-title" class="eyebrow-h">{t["st_facts_label"]}</h2><ul>{facts}</ul>'
             f'<p class="signature">Gia &amp; Virgil <span>{t["founders"]}</span></p><a class="button button-dark" href="shop.html">{t["st_cta"]}</a></div></section></main>')
-    return page(lang, 'story.html', t['title_story'], t['desc_story'], main, preload='assets/hero.webp')
+    return page(lang, 'story.html', t['title_story'], t['desc_story'], main, preload='assets/hero-nightstand-nolabel.webp')
 
 
 def swap_chrome(path, lang, name, with_header=True):
@@ -434,7 +433,7 @@ def fix_breadcrumb(html, lang, name):
     else:
         repl = f'<a href="shop.html">{t["nav_shop"]}</a>'
     html, n = re.subn(r'<a href="index\.html#(?:collection|bundles)">[^<]*</a>', repl, html, count=1)
-    assert n == 1, name
+    assert n == 1 or repl in html, name
     return html
 
 

@@ -70,17 +70,17 @@ document.querySelector('.ritual-switch').addEventListener('click', e => {
 const ritualMedia = {
   bath: {
     image: siteAsset('assets/ritual.webp'), alt: siteText.rituals.bath.alt,
-    title: siteText.rituals.bath.title, file: siteAsset('assets/bath-reel.mp4'), button: siteText.rituals.bath.button
+    title: siteText.rituals.bath.title, file: '' /* film paused: old label/text in video */, button: siteText.rituals.bath.button
   },
   bedside: {
-    image: siteAsset('assets/hero-nightstand.webp'), alt: siteText.rituals.bedside.alt,
-    title: siteText.rituals.bedside.title, file: siteAsset('assets/spray-reel.mp4'), button: siteText.rituals.bedside.button
+    image: siteAsset('assets/hero-nightstand-nolabel.webp'), alt: siteText.rituals.bedside.alt,
+    title: siteText.rituals.bedside.title, file: '', button: siteText.rituals.bedside.button
   }
 };
 const ritualPhoto = document.querySelector('.ritual-photo img');
 const filmButton = document.querySelector('.watch-ritual');
 const filmDialog = document.querySelector('.film-dialog');
-const filmPlayer = filmDialog.querySelector('video');
+const filmPlayer = filmDialog?.querySelector('video');
 let currentRitual = 'bath';
 function displayRitualMedia(key) {
   currentRitual = key;
@@ -88,9 +88,12 @@ function displayRitualMedia(key) {
   ritualPhoto.src = item.image;
   ritualPhoto.alt = item.alt;
   ritualPhoto.style.objectPosition = key === 'bedside' ? '88% center' : 'center';
-  filmButton.style.display = item.file ? '' : 'none';
-  filmButton.lastElementChild.textContent = item.button;
+  if (filmButton) {
+    filmButton.style.display = item.file ? '' : 'none';
+    filmButton.lastElementChild.textContent = item.button;
+  }
 }
+if (filmButton && filmDialog) {
 filmButton.addEventListener('click', () => {
   const item = ritualMedia[currentRitual];
   if (!item.file) return;
@@ -102,6 +105,7 @@ filmButton.addEventListener('click', () => {
 filmDialog.querySelector('button').addEventListener('click', () => filmDialog.close());
 filmDialog.addEventListener('close', () => { filmPlayer.pause(); filmPlayer.removeAttribute('src'); filmPlayer.load(); });
 filmDialog.addEventListener('click', e => { if (e.target === filmDialog) filmDialog.close(); });
+}
 }
 // Product pages: subtle fade-in of the "How to use" steps (skipped with reduced motion; visible without JS).
 (() => {
